@@ -1,0 +1,384 @@
+// Runtime theme overrides.
+// Imported via main_v2.scss after s3d2_colors.scss.
+// When [data-theme="dark|light|brand"] is set on <html>,
+// these blocks override the CSS custom properties defined in s3d2_colors.scss.
+
+@use "s3d2_theme_vars" as dark;
+@use "s3d2_theme_vars_light" as light;
+@use "s3d2_theme_vars_brand" as brand;
+
+// ─── Dark theme ───────────────────────────────────────────────────────────────
+:root[data-theme="dark"] {
+    /*Accent*/
+    --s3d2-color-accent-700: #{dark.$s3d2-color-accent-700};
+    --s3d2-color-accent-800: #{dark.$s3d2-color-accent-800};
+    --s3d2-color-accent-900: #{dark.$s3d2-color-accent-900};
+    --s3d2-color-accent-800-hover-overlays-transparent-16: #{dark.$s3d2-color-accent-800-hover-overlays-transparent-16};
+    --s3d2-color-accent-800-hover-overlays-transparent-72: #{dark.$s3d2-color-accent-800-hover-overlays-transparent-72};
+    --s3d2-color-brand-700: #{dark.$s3d2-color-brand-700};
+    --s3d2-color-brand-800: #{dark.$s3d2-color-brand-800};
+    --s3d2-color-brand-900: #{dark.$s3d2-color-brand-900};
+    /*Gray*/
+    --s3d2-color-gray-100: #{dark.$s3d2-color-gray-100};
+    --s3d2-color-gray-200: #{dark.$s3d2-color-gray-200};
+    --s3d2-color-gray-300: #{dark.$s3d2-color-gray-300};
+    --s3d2-color-gray-400: #{dark.$s3d2-color-gray-400};
+    --s3d2-color-gray-500: #{dark.$s3d2-color-gray-500};
+    --s3d2-color-gray-600: #{dark.$s3d2-color-gray-600};
+    --s3d2-color-gray-700: #{dark.$s3d2-color-gray-700};
+    --s3d2-color-gray-800: #{dark.$s3d2-color-gray-800};
+    --s3d2-color-gray-900: #{dark.$s3d2-color-gray-900};
+    --s3d2-color-gray-independent-900: #{dark.$s3d2-color-gray-independent-900};
+    --s3d2-color-gray-independent-200: #{dark.$s3d2-color-gray-independent-200};
+    --s3d2-hover-color-to-dark-bg-button: #{dark.$s3d2-hover-color-to-dark-bg-button};
+    /*Special*/
+    --s3d2-color-special-200-transparent-72: #{dark.$s3d2-color-special-200-transparent-72};
+    --s3d2-color-special-bg-overlays-transparent-80: #{dark.$s3d2-color-special-bg-overlays-transparent-80};
+    /*Effect*/
+    --s3d2-color-effect-900-transparent-24: #{dark.$s3d2-color-effect-900-transparent-24};
+    --s3d2-color-effect-900-transparent-40: #{dark.$s3d2-color-effect-900-transparent-40};
+    /*Semantic*/
+    --s3d2-color-semantic-success: #{dark.$s3d2-color-semantic-success};
+    --s3d2-color-semantic-success-transparent-20: #{dark.$s3d2-color-semantic-success-transparent-20};
+    --s3d2-color-semantic-success-transparent-40: #{dark.$s3d2-color-semantic-success-transparent-40};
+    --s3d2-color-semantic-danger: #{dark.$s3d2-color-semantic-danger};
+    /*Surface – Gray*/
+    --s3d2-color-surface-gray-100: #{dark.$s3d2-color-surface-gray-100};
+    --s3d2-color-surface-gray-200: #{dark.$s3d2-color-surface-gray-200};
+    --s3d2-color-surface-gray-200-transparent-10: #{dark.$s3d2-color-surface-gray-200-transparent-10};
+    --s3d2-color-surface-gray-200-transparent-72: #{dark.$s3d2-color-surface-gray-200-transparent-72};
+    --s3d2-color-surface-gray-200-transparent-80: #{dark.$s3d2-color-surface-gray-200-transparent-80};
+    --s3d2-color-surface-gray-200-transparent-88: #{dark.$s3d2-color-surface-gray-200-transparent-88};
+    --s3d2-color-surface-gray-300: #{dark.$s3d2-color-surface-gray-300};
+    --s3d2-color-surface-gray-400: #{dark.$s3d2-color-surface-gray-400};
+    --s3d2-color-surface-gray-400-transparent-88: #{dark.$s3d2-color-surface-gray-400-transparent-88};
+    --s3d2-color-surface-gray-500: #{dark.$s3d2-color-surface-gray-500};
+    --s3d2-color-surface-gray-600: #{dark.$s3d2-color-surface-gray-600};
+    --s3d2-color-surface-gray-700: #{dark.$s3d2-color-surface-gray-700};
+    --s3d2-color-surface-gray-900: #{dark.$s3d2-color-surface-gray-900};
+    --s3d2-color-surface-gray-900-transparent-10: #{dark.$s3d2-color-surface-gray-900-transparent-10};
+    --s3d2-color-surface-gray-900-transparent-20: #{dark.$s3d2-color-surface-gray-900-transparent-20};
+    --s3d2-color-surface-gray-900-transparent-60: #{dark.$s3d2-color-surface-gray-900-transparent-60};
+    --s3d2-color-surface-gray-900-transparent-80: #{dark.$s3d2-color-surface-gray-900-transparent-80};
+    /*Surface – Accent*/
+    --s3d2-color-surface-accent-700: #{dark.$s3d2-color-surface-accent-700};
+    --s3d2-color-surface-accent-800: #{dark.$s3d2-color-surface-accent-800};
+    /*Surface – Semantic*/
+    --s3d2-color-surface-semantic-success: #{dark.$s3d2-color-surface-semantic-success};
+    --s3d2-color-surface-semantic-success-transparent-20: #{dark.$s3d2-color-surface-semantic-success-transparent-20};
+    --s3d2-color-surface-semantic-success-transparent-60: #{dark.$s3d2-color-surface-semantic-success-transparent-60};
+    --s3d2-color-surface-semantic-warning-transparent-16: #{dark.$s3d2-color-surface-semantic-warning-transparent-16};
+    /*Border – Gray*/
+    --s3d2-color-border-gray-200: #{dark.$s3d2-color-border-gray-200};
+    --s3d2-color-border-gray-200-transparent-10: #{dark.$s3d2-color-border-gray-200-transparent-10};
+    --s3d2-color-border-gray-400: #{dark.$s3d2-color-border-gray-400};
+    --s3d2-color-border-gray-500: #{dark.$s3d2-color-border-gray-500};
+    --s3d2-color-border-gray-600: #{dark.$s3d2-color-border-gray-600};
+    --s3d2-color-border-gray-600-transparent-40: #{dark.$s3d2-color-border-gray-600-transparent-40};
+    --s3d2-color-border-gray-700: #{dark.$s3d2-color-border-gray-700};
+    --s3d2-color-border-gray-900: #{dark.$s3d2-color-border-gray-900};
+    --s3d2-color-border-gray-900-transparent-10: #{dark.$s3d2-color-border-gray-900-transparent-10};
+    --s3d2-color-border-gray-200-transparent-20: #{dark.$s3d2-color-border-gray-200-transparent-20};
+    /*Border – Accent*/
+    --s3d2-color-border-accent-800: #{dark.$s3d2-color-border-accent-800};
+    --s3d2-color-border-accent-900: #{dark.$s3d2-color-border-accent-900};
+    /*Border – Semantic*/
+    --s3d2-color-border-semantic-warning: #{dark.$s3d2-color-border-semantic-warning};
+    --s3d2-color-border-semantic-danger: #{dark.$s3d2-color-border-semantic-danger};
+    /*Text – Gray*/
+    --s3d2-color-text-gray-200: #{dark.$s3d2-color-text-gray-200};
+    --s3d2-color-text-gray-400: #{dark.$s3d2-color-text-gray-400};
+    --s3d2-color-text-gray-500: #{dark.$s3d2-color-text-gray-500};
+    --s3d2-color-text-gray-600: #{dark.$s3d2-color-text-gray-600};
+    --s3d2-color-text-gray-700: #{dark.$s3d2-color-text-gray-700};
+    --s3d2-color-text-gray-800: #{dark.$s3d2-color-text-gray-800};
+    --s3d2-color-text-gray-900: #{dark.$s3d2-color-text-gray-900};
+    /*Text – Accent*/
+    --s3d2-color-text-accent-800: #{dark.$s3d2-color-text-accent-800};
+    /*Text – Semantic*/
+    --s3d2-color-text-semantic-warning: #{dark.$s3d2-color-text-semantic-warning};
+    --s3d2-color-text-semantic-danger: #{dark.$s3d2-color-text-semantic-danger};
+    /*Icon – Gray*/
+    --s3d2-color-icon-gray-200: #{dark.$s3d2-color-icon-gray-200};
+    --s3d2-color-icon-gray-400: #{dark.$s3d2-color-icon-gray-400};
+    --s3d2-color-icon-gray-600: #{dark.$s3d2-color-icon-gray-600};
+    --s3d2-color-icon-gray-700: #{dark.$s3d2-color-icon-gray-700};
+    --s3d2-color-icon-gray-900: #{dark.$s3d2-color-icon-gray-900};
+    /*Icon – Brand*/
+    --s3d2-color-icon-brand-800: #{dark.$s3d2-color-icon-brand-800};
+    /*Icon – Semantic*/
+    --s3d2-color-icon-semantic-warning: #{dark.$s3d2-color-icon-semantic-warning};
+    --s3d2-color-icon-semantic-danger: #{dark.$s3d2-color-icon-semantic-danger};
+    /*Effects*/
+    --s3d2-color-shadow-gray-900: #{dark.$s3d2-color-shadow-gray-900};
+    --s3d2-color-shadow-gray-900-transparent-24: #{dark.$s3d2-color-shadow-gray-900-transparent-24};
+    --s3d2-color-shadow-gray-900-transparent-40: #{dark.$s3d2-color-shadow-gray-900-transparent-40};
+    /*Special – Accent*/
+    --s3d2-color-special-sold-overlays: #{dark.$s3d2-color-special-sold-overlays};
+    --s3d2-color-special-sold-overlays-transparent-16: #{dark.$s3d2-color-special-sold-overlays-transparent-16};
+    --s3d2-color-special-sold-overlays-transparent-72: #{dark.$s3d2-color-special-sold-overlays-transparent-72};
+    /*Special – Gray*/
+    --s3d2-color-special: #{dark.$s3d2-color-special};
+    --s3d2-color-special-bg-overlay: #{dark.$s3d2-color-special-bg-overlay};
+    --s3d2-color-special-surface-gray-900-transparent-20: #{dark.$s3d2-color-special-surface-gray-900-transparent-20};
+    --s3d2-color-special-surface-gray-900-transparent-40: #{dark.$s3d2-color-special-surface-gray-900-transparent-40};
+    /*Background*/
+    --bg-image: #{dark.$bg-image};
+}
+
+// ─── Light theme ──────────────────────────────────────────────────────────────
+// :root[data-theme="light"] {
+//     /*Accent*/
+//     --s3d2-color-accent-700: #{light.$s3d2-color-accent-700};
+//     --s3d2-color-accent-800: #{light.$s3d2-color-accent-800};
+//     --s3d2-color-accent-900: #{light.$s3d2-color-accent-900};
+//     --s3d2-color-accent-800-hover-overlays-transparent-16: #{light.$s3d2-color-accent-800-hover-overlays-transparent-16};
+//     --s3d2-color-accent-800-hover-overlays-transparent-72: #{light.$s3d2-color-accent-800-hover-overlays-transparent-72};
+//     --s3d2-color-brand-700: #{light.$s3d2-color-brand-700};
+//     --s3d2-color-brand-800: #{light.$s3d2-color-brand-800};
+//     --s3d2-color-brand-900: #{light.$s3d2-color-brand-900};
+//     /*Gray*/
+//     --s3d2-color-gray-100: #{light.$s3d2-color-gray-100};
+//     --s3d2-color-gray-200: #{light.$s3d2-color-gray-200};
+//     --s3d2-color-gray-300: #{light.$s3d2-color-gray-300};
+//     --s3d2-color-gray-400: #{light.$s3d2-color-gray-400};
+//     --s3d2-color-gray-500: #{light.$s3d2-color-gray-500};
+//     --s3d2-color-gray-600: #{light.$s3d2-color-gray-600};
+//     --s3d2-color-gray-700: #{light.$s3d2-color-gray-700};
+//     --s3d2-color-gray-800: #{light.$s3d2-color-gray-800};
+//     --s3d2-color-gray-900: #{light.$s3d2-color-gray-900};
+//     --s3d2-color-gray-independent-900: #{light.$s3d2-color-gray-independent-900};
+//     --s3d2-color-gray-independent-200: #{light.$s3d2-color-gray-independent-200};
+//     --s3d2-hover-color-to-dark-bg-button: #{light.$s3d2-hover-color-to-dark-bg-button};
+//     /*Special*/
+//     --s3d2-color-special-200-transparent-72: #{light.$s3d2-color-special-200-transparent-72};
+//     --s3d2-color-special-bg-overlays-transparent-80: #{light.$s3d2-color-special-bg-overlays-transparent-80};
+//     /*Effect*/
+//     --s3d2-color-effect-900-transparent-24: #{light.$s3d2-color-effect-900-transparent-24};
+//     --s3d2-color-effect-900-transparent-40: #{light.$s3d2-color-effect-900-transparent-40};
+//     /*Semantic*/
+//     --s3d2-color-semantic-success: #{light.$s3d2-color-semantic-success};
+//     --s3d2-color-semantic-success-transparent-20: #{light.$s3d2-color-semantic-success-transparent-20};
+//     --s3d2-color-semantic-success-transparent-40: #{light.$s3d2-color-semantic-success-transparent-40};
+//     --s3d2-color-semantic-danger: #{light.$s3d2-color-semantic-danger};
+//     /*Surface – Gray*/
+//     --s3d2-color-surface-gray-100: #{light.$s3d2-color-surface-gray-100};
+//     --s3d2-color-surface-gray-200: #{light.$s3d2-color-surface-gray-200};
+//     --s3d2-color-surface-gray-200-transparent-10: #{light.$s3d2-color-surface-gray-200-transparent-10};
+//     --s3d2-color-surface-gray-200-transparent-72: #{light.$s3d2-color-surface-gray-200-transparent-72};
+//     --s3d2-color-surface-gray-200-transparent-80: #{light.$s3d2-color-surface-gray-200-transparent-80};
+//     --s3d2-color-surface-gray-200-transparent-88: #{light.$s3d2-color-surface-gray-200-transparent-88};
+//     --s3d2-color-surface-gray-300: #{light.$s3d2-color-surface-gray-300};
+//     --s3d2-color-surface-gray-400: #{light.$s3d2-color-surface-gray-400};
+//     --s3d2-color-surface-gray-400-transparent-88: #{light.$s3d2-color-surface-gray-400-transparent-88};
+//     --s3d2-color-surface-gray-500: #{light.$s3d2-color-surface-gray-500};
+//     --s3d2-color-surface-gray-600: #{light.$s3d2-color-surface-gray-600};
+//     --s3d2-color-surface-gray-700: #{light.$s3d2-color-surface-gray-700};
+//     --s3d2-color-surface-gray-900: #{light.$s3d2-color-surface-gray-900};
+//     --s3d2-color-surface-gray-900-transparent-10: #{light.$s3d2-color-surface-gray-900-transparent-10};
+//     --s3d2-color-surface-gray-900-transparent-20: #{light.$s3d2-color-surface-gray-900-transparent-20};
+//     --s3d2-color-surface-gray-900-transparent-60: #{light.$s3d2-color-surface-gray-900-transparent-60};
+//     --s3d2-color-surface-gray-900-transparent-80: #{light.$s3d2-color-surface-gray-900-transparent-80};
+//     /*Surface – Accent*/
+//     --s3d2-color-surface-accent-700: #{light.$s3d2-color-surface-accent-700};
+//     --s3d2-color-surface-accent-800: #{light.$s3d2-color-surface-accent-800};
+//     /*Surface – Semantic*/
+//     --s3d2-color-surface-semantic-success: #{light.$s3d2-color-surface-semantic-success};
+//     --s3d2-color-surface-semantic-success-transparent-20: #{light.$s3d2-color-surface-semantic-success-transparent-20};
+//     --s3d2-color-surface-semantic-success-transparent-60: #{light.$s3d2-color-surface-semantic-success-transparent-60};
+//     --s3d2-color-surface-semantic-warning-transparent-16: #{light.$s3d2-color-surface-semantic-warning-transparent-16};
+//     /*Border – Gray*/
+//     --s3d2-color-border-gray-200: #{light.$s3d2-color-border-gray-200};
+//     --s3d2-color-border-gray-200-transparent-10: #{light.$s3d2-color-border-gray-200-transparent-10};
+//     --s3d2-color-border-gray-400: #{light.$s3d2-color-border-gray-400};
+//     --s3d2-color-border-gray-500: #{light.$s3d2-color-border-gray-500};
+//     --s3d2-color-border-gray-600: #{light.$s3d2-color-border-gray-600};
+//     --s3d2-color-border-gray-600-transparent-40: #{light.$s3d2-color-border-gray-600-transparent-40};
+//     --s3d2-color-border-gray-700: #{light.$s3d2-color-border-gray-700};
+//     --s3d2-color-border-gray-900: #{light.$s3d2-color-border-gray-900};
+//     --s3d2-color-border-gray-900-transparent-10: #{light.$s3d2-color-border-gray-900-transparent-10};
+//     --s3d2-color-border-gray-200-transparent-20: #{light.$s3d2-color-border-gray-200-transparent-20};
+//     /*Border – Accent*/
+//     --s3d2-color-border-accent-800: #{light.$s3d2-color-border-accent-800};
+//     --s3d2-color-border-accent-900: #{light.$s3d2-color-border-accent-900};
+//     /*Border – Semantic*/
+//     --s3d2-color-border-semantic-warning: #{light.$s3d2-color-border-semantic-warning};
+//     --s3d2-color-border-semantic-danger: #{light.$s3d2-color-border-semantic-danger};
+//     /*Text – Gray*/
+//     --s3d2-color-text-gray-200: #{light.$s3d2-color-text-gray-200};
+//     --s3d2-color-text-gray-400: #{light.$s3d2-color-text-gray-400};
+//     --s3d2-color-text-gray-500: #{light.$s3d2-color-text-gray-500};
+//     --s3d2-color-text-gray-600: #{light.$s3d2-color-text-gray-600};
+//     --s3d2-color-text-gray-700: #{light.$s3d2-color-text-gray-700};
+//     --s3d2-color-text-gray-800: #{light.$s3d2-color-text-gray-800};
+//     --s3d2-color-text-gray-900: #{light.$s3d2-color-text-gray-900};
+//     /*Text – Accent*/
+//     --s3d2-color-text-accent-800: #{light.$s3d2-color-text-accent-800};
+//     /*Text – Semantic*/
+//     --s3d2-color-text-semantic-warning: #{light.$s3d2-color-text-semantic-warning};
+//     --s3d2-color-text-semantic-danger: #{light.$s3d2-color-text-semantic-danger};
+//     /*Icon – Gray*/
+//     --s3d2-color-icon-gray-200: #{light.$s3d2-color-icon-gray-200};
+//     --s3d2-color-icon-gray-400: #{light.$s3d2-color-icon-gray-400};
+//     --s3d2-color-icon-gray-600: #{light.$s3d2-color-icon-gray-600};
+//     --s3d2-color-icon-gray-700: #{light.$s3d2-color-icon-gray-700};
+//     --s3d2-color-icon-gray-900: #{light.$s3d2-color-icon-gray-900};
+//     /*Icon – Brand*/
+//     --s3d2-color-icon-brand-800: #{light.$s3d2-color-icon-brand-800};
+//     /*Icon – Semantic*/
+//     --s3d2-color-icon-semantic-warning: #{light.$s3d2-color-icon-semantic-warning};
+//     --s3d2-color-icon-semantic-danger: #{light.$s3d2-color-icon-semantic-danger};
+//     /*Effects*/
+//     --s3d2-color-shadow-gray-900: #{light.$s3d2-color-shadow-gray-900};
+//     --s3d2-color-shadow-gray-900-transparent-24: #{light.$s3d2-color-shadow-gray-900-transparent-24};
+//     --s3d2-color-shadow-gray-900-transparent-40: #{light.$s3d2-color-shadow-gray-900-transparent-40};
+//     /*Special – Accent*/
+//     --s3d2-color-special-sold-overlays: #{light.$s3d2-color-special-sold-overlays};
+//     --s3d2-color-special-sold-overlays-transparent-16: #{light.$s3d2-color-special-sold-overlays-transparent-16};
+//     --s3d2-color-special-sold-overlays-transparent-72: #{light.$s3d2-color-special-sold-overlays-transparent-72};
+//     /*Special – Gray*/
+//     --s3d2-color-special: #{light.$s3d2-color-special};
+//     --s3d2-color-special-bg-overlay: #{light.$s3d2-color-special-bg-overlay};
+//     --s3d2-color-special-surface-gray-900-transparent-20: #{light.$s3d2-color-special-surface-gray-900-transparent-20};
+//     --s3d2-color-special-surface-gray-900-transparent-40: #{light.$s3d2-color-special-surface-gray-900-transparent-40};
+//     /*Background*/
+//     --bg-image: #{light.$bg-image};
+// }
+
+// ─── Brand theme (explicit, same values as the :root defaults) ────────────────
+:root[data-theme="brand"] {
+    /*Accent*/
+    --s3d2-color-accent-700: #{brand.$s3d2-color-accent-700};
+    --s3d2-color-accent-800: #{brand.$s3d2-color-accent-800};
+    --s3d2-color-accent-900: #{brand.$s3d2-color-accent-900};
+    --s3d2-color-accent-800-hover-overlays-transparent-16: #{brand.$s3d2-color-accent-800-hover-overlays-transparent-16};
+    --s3d2-color-accent-800-hover-overlays-transparent-72: #{brand.$s3d2-color-accent-800-hover-overlays-transparent-72};
+    --s3d2-color-brand-700: #{brand.$s3d2-color-brand-700};
+    --s3d2-color-brand-800: #{brand.$s3d2-color-brand-800};
+    --s3d2-color-brand-900: #{brand.$s3d2-color-brand-900};
+    /*Gray*/
+    --s3d2-color-gray-100: #{brand.$s3d2-color-gray-100};
+    --s3d2-color-gray-200: #{brand.$s3d2-color-gray-200};
+    --s3d2-color-gray-300: #{brand.$s3d2-color-gray-300};
+    --s3d2-color-gray-400: #{brand.$s3d2-color-gray-400};
+    --s3d2-color-gray-500: #{brand.$s3d2-color-gray-500};
+    --s3d2-color-gray-600: #{brand.$s3d2-color-gray-600};
+    --s3d2-color-gray-700: #{brand.$s3d2-color-gray-700};
+    --s3d2-color-gray-800: #{brand.$s3d2-color-gray-800};
+    --s3d2-color-gray-900: #{brand.$s3d2-color-gray-900};
+    --s3d2-color-gray-independent-900: #{brand.$s3d2-color-gray-independent-900};
+    --s3d2-color-gray-independent-200: #{brand.$s3d2-color-gray-independent-200};
+    --s3d2-hover-color-to-dark-bg-button: #{brand.$s3d2-hover-color-to-dark-bg-button};
+    /*Special*/
+    --s3d2-color-special-200-transparent-72: #{brand.$s3d2-color-special-200-transparent-72};
+    --s3d2-color-special-bg-overlays-transparent-80: #{brand.$s3d2-color-special-bg-overlays-transparent-80};
+    /*Effect*/
+    --s3d2-color-effect-900-transparent-24: #{brand.$s3d2-color-effect-900-transparent-24};
+    --s3d2-color-effect-900-transparent-40: #{brand.$s3d2-color-effect-900-transparent-40};
+    /*Semantic*/
+    --s3d2-color-semantic-success: #{brand.$s3d2-color-semantic-success};
+    --s3d2-color-semantic-success-transparent-20: #{brand.$s3d2-color-semantic-success-transparent-20};
+    --s3d2-color-semantic-success-transparent-40: #{brand.$s3d2-color-semantic-success-transparent-40};
+    --s3d2-color-semantic-danger: #{brand.$s3d2-color-semantic-danger};
+    /*Surface – Gray*/
+    --s3d2-color-surface-gray-100: #{brand.$s3d2-color-surface-gray-100};
+    --s3d2-color-surface-gray-200: #{brand.$s3d2-color-surface-gray-200};
+    --s3d2-color-surface-gray-200-transparent-10: #{brand.$s3d2-color-surface-gray-200-transparent-10};
+    --s3d2-color-surface-gray-200-transparent-72: #{brand.$s3d2-color-surface-gray-200-transparent-72};
+    --s3d2-color-surface-gray-200-transparent-80: #{brand.$s3d2-color-surface-gray-200-transparent-80};
+    --s3d2-color-surface-gray-200-transparent-88: #{brand.$s3d2-color-surface-gray-200-transparent-88};
+    --s3d2-color-surface-gray-300: #{brand.$s3d2-color-surface-gray-300};
+    --s3d2-color-surface-gray-400: #{brand.$s3d2-color-surface-gray-400};
+    --s3d2-color-surface-gray-400-transparent-88: #{brand.$s3d2-color-surface-gray-400-transparent-88};
+    --s3d2-color-surface-gray-500: #{brand.$s3d2-color-surface-gray-500};
+    --s3d2-color-surface-gray-600: #{brand.$s3d2-color-surface-gray-600};
+    --s3d2-color-surface-gray-700: #{brand.$s3d2-color-surface-gray-700};
+    --s3d2-color-surface-gray-900: #{brand.$s3d2-color-surface-gray-900};
+    --s3d2-color-surface-gray-900-transparent-10: #{brand.$s3d2-color-surface-gray-900-transparent-10};
+    --s3d2-color-surface-gray-900-transparent-20: #{brand.$s3d2-color-surface-gray-900-transparent-20};
+    --s3d2-color-surface-gray-900-transparent-60: #{brand.$s3d2-color-surface-gray-900-transparent-60};
+    --s3d2-color-surface-gray-900-transparent-80: #{brand.$s3d2-color-surface-gray-900-transparent-80};
+    /*Surface – Accent*/
+    --s3d2-color-surface-accent-700: #{brand.$s3d2-color-surface-accent-700};
+    --s3d2-color-surface-accent-800: #{brand.$s3d2-color-surface-accent-800};
+    /*Surface – Semantic*/
+    --s3d2-color-surface-semantic-success: #{brand.$s3d2-color-surface-semantic-success};
+    --s3d2-color-surface-semantic-success-transparent-20: #{brand.$s3d2-color-surface-semantic-success-transparent-20};
+    --s3d2-color-surface-semantic-success-transparent-60: #{brand.$s3d2-color-surface-semantic-success-transparent-60};
+    --s3d2-color-surface-semantic-warning-transparent-16: #{brand.$s3d2-color-surface-semantic-warning-transparent-16};
+    /*Border – Gray*/
+    --s3d2-color-border-gray-200: #{brand.$s3d2-color-border-gray-200};
+    --s3d2-color-border-gray-200-transparent-10: #{brand.$s3d2-color-border-gray-200-transparent-10};
+    --s3d2-color-border-gray-400: #{brand.$s3d2-color-border-gray-400};
+    --s3d2-color-border-gray-500: #{brand.$s3d2-color-border-gray-500};
+    --s3d2-color-border-gray-600: #{brand.$s3d2-color-border-gray-600};
+    --s3d2-color-border-gray-600-transparent-40: #{brand.$s3d2-color-border-gray-600-transparent-40};
+    --s3d2-color-border-gray-700: #{brand.$s3d2-color-border-gray-700};
+    --s3d2-color-border-gray-900: #{brand.$s3d2-color-border-gray-900};
+    --s3d2-color-border-gray-900-transparent-10: #{brand.$s3d2-color-border-gray-900-transparent-10};
+    --s3d2-color-border-gray-200-transparent-20: #{brand.$s3d2-color-border-gray-200-transparent-20};
+    /*Border – Accent*/
+    --s3d2-color-border-accent-800: #{brand.$s3d2-color-border-accent-800};
+    --s3d2-color-border-accent-900: #{brand.$s3d2-color-border-accent-900};
+    /*Border – Semantic*/
+    --s3d2-color-border-semantic-warning: #{brand.$s3d2-color-border-semantic-warning};
+    --s3d2-color-border-semantic-danger: #{brand.$s3d2-color-border-semantic-danger};
+    /*Text – Gray*/
+    --s3d2-color-text-gray-200: #{brand.$s3d2-color-text-gray-200};
+    --s3d2-color-text-gray-400: #{brand.$s3d2-color-text-gray-400};
+    --s3d2-color-text-gray-500: #{brand.$s3d2-color-text-gray-500};
+    --s3d2-color-text-gray-600: #{brand.$s3d2-color-text-gray-600};
+    --s3d2-color-text-gray-700: #{brand.$s3d2-color-text-gray-700};
+    --s3d2-color-text-gray-800: #{brand.$s3d2-color-text-gray-800};
+    --s3d2-color-text-gray-900: #{brand.$s3d2-color-text-gray-900};
+    /*Text – Accent*/
+    --s3d2-color-text-accent-800: #{brand.$s3d2-color-text-accent-800};
+    /*Text – Semantic*/
+    --s3d2-color-text-semantic-warning: #{brand.$s3d2-color-text-semantic-warning};
+    --s3d2-color-text-semantic-danger: #{brand.$s3d2-color-text-semantic-danger};
+    /*Icon – Gray*/
+    --s3d2-color-icon-gray-200: #{brand.$s3d2-color-icon-gray-200};
+    --s3d2-color-icon-gray-400: #{brand.$s3d2-color-icon-gray-400};
+    --s3d2-color-icon-gray-600: #{brand.$s3d2-color-icon-gray-600};
+    --s3d2-color-icon-gray-700: #{brand.$s3d2-color-icon-gray-700};
+    --s3d2-color-icon-gray-900: #{brand.$s3d2-color-icon-gray-900};
+    /*Icon – Brand*/
+    --s3d2-color-icon-brand-800: #{brand.$s3d2-color-icon-brand-800};
+    /*Icon – Semantic*/
+    --s3d2-color-icon-semantic-warning: #{brand.$s3d2-color-icon-semantic-warning};
+    --s3d2-color-icon-semantic-danger: #{brand.$s3d2-color-icon-semantic-danger};
+    /*Effects*/
+    --s3d2-color-shadow-gray-900: #{brand.$s3d2-color-shadow-gray-900};
+    --s3d2-color-shadow-gray-900-transparent-24: #{brand.$s3d2-color-shadow-gray-900-transparent-24};
+    --s3d2-color-shadow-gray-900-transparent-40: #{brand.$s3d2-color-shadow-gray-900-transparent-40};
+    /*Special – Accent*/
+    --s3d2-color-special-sold-overlays: #{brand.$s3d2-color-special-sold-overlays};
+    --s3d2-color-special-sold-overlays-transparent-16: #{brand.$s3d2-color-special-sold-overlays-transparent-16};
+    --s3d2-color-special-sold-overlays-transparent-72: #{brand.$s3d2-color-special-sold-overlays-transparent-72};
+    /*Special – Gray*/
+    --s3d2-color-special: #{brand.$s3d2-color-special};
+    --s3d2-color-special-bg-overlay: #{brand.$s3d2-color-special-bg-overlay};
+    --s3d2-color-special-surface-gray-900-transparent-20: #{brand.$s3d2-color-special-surface-gray-900-transparent-20};
+    --s3d2-color-special-surface-gray-900-transparent-40: #{brand.$s3d2-color-special-surface-gray-900-transparent-40};
+    /*Background*/
+    --bg-image: #{brand.$bg-image};
+}
+
+// ─── Theme-cycle button – icon visibility ─────────────────────────────────────
+// Each .s3d2-theme-icon--X is hidden; only the one matching the active theme shows.
+
+.s3d2-theme-icon {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+    width: 24px;
+    height: 24px;
+}
+
+// Default (no data-theme attr) = brand
+:root:not([data-theme]) .s3d2-theme-icon--brand,
+:root[data-theme="brand"]  .s3d2-theme-icon--brand { display: flex; }
+
+:root[data-theme="dark"]  .s3d2-theme-icon--dark  { display: flex; }
+:root[data-theme="light"] .s3d2-theme-icon--light { display: flex; }

@@ -1,0 +1,196 @@
+.lifestyle-matcher {
+    padding: 100px clamp(20px, 5vw, 60px);
+    background: linear-gradient(180deg, var(--navy) 0%, var(--s3d2-color-surface-gray-300) 100%);
+    transition: opacity .9s ease, transform .9s ease;
+
+    &--hidden {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    &__container {
+        max-width: 900px;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    // ── Header ────────────────────────────────────────────────────────────────
+    &__tag {
+        font-size: 11px;
+        color: var(--gold);
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        margin-bottom: 16px;
+    }
+
+    &__title {
+        font-family: var(--serif);
+        font-size: clamp(32px, 4vw, 56px);
+        color: var(--white1);
+        margin-bottom: 12px;
+    }
+
+    &__subtitle {
+        color: var(--white3);
+        font-size: 15px;
+        line-height: 1.7;
+        max-width: 560px;
+        margin: 0 auto 48px;
+    }
+
+    // ── Quiz panel ────────────────────────────────────────────────────────────
+    &__quiz-panel {
+        background: rgba(255, 255, 255, .03);
+        border: 1px solid rgba(168, 144, 106, .2);
+        border-radius: 20px;
+        padding: 48px 40px;
+    }
+
+    &__progress {
+        display: flex;
+        gap: 6px;
+        justify-content: center;
+        margin-bottom: 36px;
+    }
+
+    &__progress-step {
+        height: 4px;
+        width: 24px;
+        background: rgba(255, 255, 255, .1);
+        transition: width .3s, background .3s;
+
+        &--active,
+        &--done {
+            width: 32px;
+            background: var(--gold);
+        }
+    }
+
+    &__question {
+        font-family: var(--serif);
+        font-size: clamp(20px, 2.5vw, 30px);
+        color: var(--white1);
+        margin-bottom: 36px;
+    }
+
+    &__options {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 16px;
+    }
+
+    &__option-btn {
+        padding: 18px 20px;
+        background: rgba(168, 144, 106, .08);
+        border: 1px solid rgba(168, 144, 106, .25);
+        border-radius: 12px;
+        color: var(--white1);
+        font-size: 15px;
+        font-family: var(--sans);
+        cursor: pointer;
+        transition: background .2s, border-color .2s;
+
+        &:hover {
+            background: rgba(168, 144, 106, .18);
+            border-color: var(--gold);
+        }
+    }
+
+    // ── Results ───────────────────────────────────────────────────────────────
+    &__results-title {
+        font-family: var(--serif);
+        font-size: 22px;
+        color: var(--gold);
+        margin-bottom: 12px;
+    }
+
+    &__results-subtitle {
+        color: var(--white3);
+        font-size: 14px;
+        line-height: 1.7;
+        max-width: 480px;
+        margin: 0 auto 36px;
+    }
+
+    // ── Lead capture panel ────────────────────────────────────────────────────
+    &__lead-panel {
+        background: rgba(255, 255, 255, .03);
+        border: 1px solid rgba(168, 144, 106, .2);
+        border-radius: 20px;
+        padding: 40px 36px;
+        max-width: 480px;
+        margin: 0 auto;
+    }
+
+    &__form-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+        margin-bottom: 14px;
+    }
+
+    &__field {
+        margin-bottom: 14px;
+    }
+
+    &__field-label {
+        font-size: 11px;
+        text-transform: uppercase;
+        color: var(--white3);
+        display: block;
+        margin-bottom: 6px;
+    }
+
+    &__input {
+        font-size: 13px;
+        padding: 12px 14px;
+        border-radius: 10px;
+    }
+
+    &__submit-btn {
+        width: 100%;
+        padding: 14px 0;
+        font-size: 13px;
+    }
+
+    // ── Success ───────────────────────────────────────────────────────────────
+    &__success {
+        text-align: center;
+        padding: 20px 0;
+    }
+
+    &__success-icon {
+        font-size: 44px;
+        margin-bottom: 16px;
+    }
+
+    &__success-title {
+        font-family: var(--serif);
+        font-size: 22px;
+        color: var(--white1);
+        margin-bottom: 8px;
+    }
+
+    &__success-msg {
+        color: var(--white3);
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    // ── Reset button ──────────────────────────────────────────────────────────
+    &__reset-btn {
+        background: transparent;
+        border: 1px solid rgba(255, 255, 255, .2);
+        color: var(--white3);
+        padding: 12px 32px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 14px;
+        margin-top: 24px;
+        transition: border-color .2s;
+
+        &:hover {
+            border-color: rgba(255, 255, 255, .4);
+        }
+    }
+}

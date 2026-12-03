@@ -1,0 +1,2181 @@
+{
+    "SLIDER_MOBILE_FINGER_SWIPE": false,
+    "currency_label": "$",
+    "currency_value": "USD",
+    "languages": "en",
+    "show_prices": true,
+    "show_phoneNumber": "+1 415 555 0167",
+    "hideConstructionProgress": true,
+    "hideDocumentation": true,
+    "hideExterior": true,
+    "hideFinancialTerms": true,
+    "hide_s3dFlybySideChooser": true,
+    "show_smarto_logo":false,
+    "header": {
+        "logo": "/s3d/images/mansion-big-logo-white.png",
+        "menu_selector": "data-open-menu",
+        "menu_selector_default_FAQ": "data-open-menu // виставити це для дефолтного меню модуля, видалити"
+    },
+    "slider_scale_container_logo": "/s3d/images/mansion-big-logo.png",
+    "menu_top_img": "/s3d/images/mansion-big-logo.png",
+    "menu_brochure_link": "/s3d/docs/topnotch-residences-brochure.pdf",
+    "menu_video_link": "/s3d/images/full_1_prob4.mp4",
+    "intro": {
+        "landing": {
+            "_faq": "Контент лендінгу intro (view_type: landing). Будь-який текст можна задати або рядком, або об'єктом мов: {\"en\": \"...\", \"uk\": \"...\"}. Набір мов довільний — беруться ключі, які тут є; якщо для поточної мови значення немає, використовується en, далі — перше наявне.",
+            "_faq_tokens": "У будь-якому тексті працюють підстановки: {unitsCount} — кількість юнітів, {minPrice} — мінімальна ціна, {minBedrooms}/{maxBedrooms} — діапазон спалень, {projectName} — i18n-ключ project_name, {year} — поточний рік.",
+            "_faq_images": "imagesBase — префікс для картинок. Якщо у полі вказано лише ім'я файлу, воно допишеться до imagesBase; абсолютний шлях (/...) чи URL лишаються як є.",
+            "_faq_arrays": "Масиви карток мержаться поелементно, а їх довжина береться звідси: щоб прибрати картку — видали її з масиву, щоб додати — допиши.",
+            "imagesBase": "/s3d/images/intro-v3/",
+            "urgency": {
+                "message": {
+                    "en": "✦   Limited Release — {unitsCount} Exclusive Residences  ·  Now Pre-Selling from {minPrice}   ✦",
+                    "uk": "✦   Обмежена пропозиція — {unitsCount} ексклюзивних резиденцій  ·  Продаж від {minPrice}   ✦"
+                }
+            },
+            "nav": {
+                "logoSrc": "KWEJVx8XhvjwCcbp1OgFmnpQk.png",
+                "logoAlt": {
+                    "en": "{projectName}",
+                    "uk": "{projectName}"
+                },
+                "links": [
+                    {
+                        "label": {
+                            "en": "Residences",
+                            "uk": "Резиденції"
+                        },
+                        "href": "#features"
+                    },
+                    {
+                        "label": {
+                            "en": "Amenities",
+                            "uk": "Простори"
+                        },
+                        "href": "#amenities"
+                    },
+                    {
+                        "label": {
+                            "en": "Location",
+                            "uk": "Локація"
+                        },
+                        "href": "#location"
+                    },
+                    {
+                        "label": {
+                            "en": "Team",
+                            "uk": "Команда"
+                        },
+                        "href": "#team"
+                    }
+                ]
+            },
+            "hero": {
+                "videoSrc": "https://dev-3d-version4-us.smarto.com.ua/wp-content/themes/3d/assets/images-wp/v5 - 123 Ocean.mp4",
+                "imageSrc": "q79TPI2MC7ySEiM72tPcv0Xwl8.webp",
+                "imageAlt": {
+                    "en": "{projectName}",
+                    "uk": "{projectName}"
+                },
+                "address": {
+                    "en": "Addres address address, address address",
+                    "uk": "Адреса, місто, індекс"
+                },
+                "title": {
+                    "en": "Title",
+                    "uk": "Заголовок"
+                },
+                "titleEm": {
+                    "en": "Subtitle.",
+                    "uk": "Підзаголовок."
+                },
+                "description": {
+                    "en": "Lorem amet, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+                    "uk": "Короткий опис проєкту — одне-два речення."
+                },
+                "primaryCta": {
+                    "en": "Schedule a Presentation",
+                    "uk": "Записатись на презентацію"
+                },
+                "secondaryCta": {
+                    "en": "Explore Residences",
+                    "uk": "Переглянути резиденції"
+                },
+                "exploreTarget": "features"
+            },
+            "intro": {
+                "label": {
+                    "en": "Label",
+                    "uk": "Мітка"
+                },
+                "title": {
+                    "en": "Lorem ipsum dolor",
+                    "uk": "Заголовок секції"
+                },
+                "titleEm": {
+                    "en": "Laboris nisi.",
+                    "uk": "Акцент."
+                },
+                "paragraphs": {
+                    "en": [
+                        "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.",
+                        "Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet.",
+                        "Consectetur ad velit."
+                    ],
+                    "uk": [
+                        "Перший абзац опису проєкту.",
+                        "Другий абзац опису проєкту.",
+                        "Третій абзац опису проєкту."
+                    ]
+                },
+                "ctaLabel": {
+                    "en": "Download Fact Sheet",
+                    "uk": "Завантажити брошуру"
+                },
+                "images": [
+                    {
+                        "src": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                        "alt": {
+                            "en": "{projectName}",
+                            "uk": "{projectName}"
+                        }
+                    },
+                    {
+                        "src": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                        "alt": {
+                            "en": "{projectName}",
+                            "uk": "{projectName}"
+                        }
+                    },
+                    {
+                        "src": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                        "alt": {
+                            "en": "{projectName}",
+                            "uk": "{projectName}"
+                        }
+                    }
+                ]
+            },
+            "stats": {
+                "items": [
+                    {
+                        "num": "{unitsCount}",
+                        "label": {
+                            "en": "Text",
+                            "uk": "Резиденцій"
+                        }
+                    },
+                    {
+                        "num": "6",
+                        "label": {
+                            "en": "Text",
+                            "uk": "Поверхів"
+                        }
+                    },
+                    {
+                        "num": "{minBedrooms}–{maxBedrooms}",
+                        "label": {
+                            "en": "Text",
+                            "uk": "Спалень"
+                        }
+                    },
+                    {
+                        "num": "{minPrice}",
+                        "label": {
+                            "en": "Text",
+                            "uk": "Ціна від"
+                        }
+                    }
+                ]
+            },
+            "residences": {
+                "label": {
+                    "en": "Label",
+                    "uk": "Мітка"
+                },
+                "title": {
+                    "en": "Nisl nostra tristique\nCurabitur augue curabitur",
+                    "uk": "Заголовок секції\nу два рядки"
+                },
+                "subtitle": {
+                    "en": "Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur.",
+                    "uk": "Підзаголовок секції резиденцій."
+                },
+                "ctaLabel": {
+                    "en": "Schedule a Presentation",
+                    "uk": "Записатись на презентацію"
+                },
+                "cards": [
+                    {
+                        "imageSrc": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                        "imageAlt": {
+                            "en": "1-2 Bedroom Residence",
+                            "uk": "Резиденція 1–2 спальні"
+                        },
+                        "badge": {
+                            "en": "",
+                            "uk": ""
+                        },
+                        "badgeVariant": "default",
+                        "label": {
+                            "en": "Label · Label",
+                            "uk": "Тип · Поверхи"
+                        },
+                        "title": {
+                            "en": "Subtitle",
+                            "uk": "Підзаголовок"
+                        },
+                        "detail": {
+                            "en": "",
+                            "uk": ""
+                        },
+                        "price": {
+                            "en": "",
+                            "uk": ""
+                        }
+                    },
+                    {
+                        "imageSrc": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                        "imageAlt": {
+                            "en": "2-3 Bedroom Residence",
+                            "uk": "Резиденція 2–3 спальні"
+                        },
+                        "badge": {
+                            "en": "",
+                            "uk": ""
+                        },
+                        "badgeVariant": "default",
+                        "label": {
+                            "en": "Label · Label",
+                            "uk": "Тип · Поверхи"
+                        },
+                        "title": {
+                            "en": "Subtitle",
+                            "uk": "Підзаголовок"
+                        },
+                        "detail": {
+                            "en": "",
+                            "uk": ""
+                        },
+                        "price": {
+                            "en": "",
+                            "uk": ""
+                        }
+                    },
+                    {
+                        "imageSrc": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                        "imageAlt": {
+                            "en": "Three Bedroom Residence",
+                            "uk": "Резиденція 3 спальні"
+                        },
+                        "badge": {
+                            "en": "",
+                            "uk": ""
+                        },
+                        "badgeVariant": "limited",
+                        "label": {
+                            "en": "Label · Label",
+                            "uk": "Тип · Поверхи"
+                        },
+                        "title": {
+                            "en": "Subtitle",
+                            "uk": "Підзаголовок"
+                        },
+                        "detail": {
+                            "en": "",
+                            "uk": ""
+                        },
+                        "price": {
+                            "en": "",
+                            "uk": ""
+                        }
+                    },
+                    {
+                        "imageSrc": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                        "imageAlt": {
+                            "en": "Penthouse",
+                            "uk": "Пентхаус"
+                        },
+                        "badge": {
+                            "en": "",
+                            "uk": ""
+                        },
+                        "badgeVariant": "limited",
+                        "label": {
+                            "en": "Label · Label",
+                            "uk": "Тип · Поверхи"
+                        },
+                        "title": {
+                            "en": "Subtitle",
+                            "uk": "Підзаголовок"
+                        },
+                        "detail": {
+                            "en": "",
+                            "uk": ""
+                        },
+                        "price": {
+                            "en": "",
+                            "uk": ""
+                        }
+                    }
+                ]
+            },
+            "features": {
+                "label": {
+                    "en": "Label",
+                    "uk": "Мітка"
+                },
+                "title": {
+                    "en": "Diam faucibus vehicula",
+                    "uk": "Заголовок секції"
+                },
+                "cells": [
+                    {
+                        "imageSrc": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                        "label": {
+                            "en": "Label",
+                            "uk": "Підпис"
+                        }
+                    },
+                    {
+                        "imageSrc": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                        "label": {
+                            "en": "Label",
+                            "uk": "Підпис"
+                        }
+                    },
+                    {
+                        "imageSrc": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                        "label": {
+                            "en": "Label",
+                            "uk": "Підпис"
+                        }
+                    }
+                ],
+                "items": [
+                    {
+                        "title": {
+                            "en": "Subtitle",
+                            "uk": "Заголовок пункту"
+                        },
+                        "body": {
+                            "en": "Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius tempora aliquam quaerat voluptatem.",
+                            "uk": "Опис пункту."
+                        }
+                    },
+                    {
+                        "title": {
+                            "en": "Subtitle",
+                            "uk": "Заголовок пункту"
+                        },
+                        "body": {
+                            "en": "Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius aliquam quaerat voluptatem.",
+                            "uk": "Опис пункту."
+                        }
+                    },
+                    {
+                        "title": {
+                            "en": "Subtitle",
+                            "uk": "Заголовок пункту"
+                        },
+                        "body": {
+                            "en": "Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non.",
+                            "uk": "Опис пункту."
+                        }
+                    },
+                    {
+                        "title": {
+                            "en": "Subtitle",
+                            "uk": "Заголовок пункту"
+                        },
+                        "body": {
+                            "en": "Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius aliquam.",
+                            "uk": "Опис пункту."
+                        }
+                    },
+                    {
+                        "title": {
+                            "en": "Subtitle",
+                            "uk": "Заголовок пункту"
+                        },
+                        "body": {
+                            "en": "Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius aliquam.",
+                            "uk": "Опис пункту."
+                        }
+                    },
+                    {
+                        "title": {
+                            "en": "Subtitle",
+                            "uk": "Заголовок пункту"
+                        },
+                        "body": {
+                            "en": "Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius aliquam.",
+                            "uk": "Опис пункту."
+                        }
+                    }
+                ]
+            },
+            "designQuote": {
+                "imageSrc": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                "imageAlt": {
+                    "en": "Behind the Design",
+                    "uk": "Про дизайн"
+                },
+                "label": {
+                    "en": "Label",
+                    "uk": "Мітка"
+                },
+                "title": {
+                    "en": "A Nulla\nImperdiet quisque",
+                    "uk": "Заголовок\nу два рядки"
+                },
+                "quote": {
+                    "en": "\"Netus nam tortor, laoreet torquent platea urna. Suscipit fusce dictum phasellus, proin platea neque, nostra aliquam conubia condimentum potenti lacinia rutrum senectus. Velit ac pulvinar, fermentum molestie adipiscing euismod. Ut vel, dapibus mattis vestibulum mollis\"",
+                    "uk": "«Цитата архітектора або дизайнера про проєкт.»"
+                },
+                "cite": {
+                    "en": "Author Name · Source",
+                    "uk": "Ім'я · Бюро"
+                }
+            },
+            "amenities": {
+                "heroImageSrc": "SEZEAIZsIdNz5JFnLXck18CA5ho.webp",
+                "heroImageAlt": {
+                    "en": "{projectName}",
+                    "uk": "{projectName}"
+                },
+                "heroLabel": {
+                    "en": "Label",
+                    "uk": "Мітка"
+                },
+                "heroTitle": {
+                    "en": "Tincidunt",
+                    "uk": "Заголовок"
+                },
+                "heroTitleEm": {
+                    "en": "Turpis",
+                    "uk": "Акцент"
+                },
+                "cards": [
+                    {
+                        "imageSrc": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                        "title": {
+                            "en": "Subtitle",
+                            "uk": "Назва простору"
+                        },
+                        "body": {
+                            "en": "Enim tellus habitasse, turpis hac nisi aliquet. Tellus rutrum dui curabitur, praesent nibh torquent.",
+                            "uk": "Короткий опис простору."
+                        }
+                    },
+                    {
+                        "imageSrc": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                        "title": {
+                            "en": "Subtitle",
+                            "uk": "Назва простору"
+                        },
+                        "body": {
+                            "en": "Morbi hac libero nullam, laoreet ante ullamcorper, ut suspendisse convallis donec aliquam at.",
+                            "uk": "Короткий опис простору."
+                        }
+                    },
+                    {
+                        "imageSrc": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                        "title": {
+                            "en": "Subtitle",
+                            "uk": "Назва простору"
+                        },
+                        "body": {
+                            "en": "Nullam at, volutpat cubilia pellentesque venenatis ut ad pellentesque elementum.",
+                            "uk": "Короткий опис простору."
+                        }
+                    },
+                    {
+                        "imageSrc": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                        "title": {
+                            "en": "Subtitle",
+                            "uk": "Назва простору"
+                        },
+                        "body": {
+                            "en": "Infrared sauna, ice bath, and treatment area wrapped in dark pearl tones — designed for deep reset.",
+                            "uk": "Короткий опис простору."
+                        }
+                    },
+                    {
+                        "imageSrc": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                        "title": {
+                            "en": "Subtitle",
+                            "uk": "Назва простору"
+                        },
+                        "body": {
+                            "en": "Venenatis ultricies accumsan, phasellus proin ut tristique fermentum quis justo.",
+                            "uk": "Короткий опис простору."
+                        }
+                    },
+                    {
+                        "imageSrc": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                        "title": {
+                            "en": "Subtitle",
+                            "uk": "Назва простору"
+                        },
+                        "body": {
+                            "en": "Phasellus mollis, diam urna nisl ullamcorper. Imperdiet mollis potenti nullam, pellentesque.",
+                            "uk": "Короткий опис простору."
+                        }
+                    }
+                ],
+                "items": [
+                    {
+                        "title": {
+                            "en": "Subtitle",
+                            "uk": "Назва простору"
+                        },
+                        "body": {
+                            "en": "Gravida quam, taciti duis ullamcorper. Proin libero torquent sagittis, ante sollicitudin litora, quisque vitae placerat consectetur sem eget hac rhoncus scelerisque varius curae enim fermentum accumsan.",
+                            "uk": "Розгорнутий опис простору."
+                        }
+                    },
+                    {
+                        "title": {
+                            "en": "Subtitle",
+                            "uk": "Назва простору"
+                        },
+                        "body": {
+                            "en": "Gravida quam, taciti duis ullamcorper. Proin libero torquent sagittis, ante sollicitudin litora, quisque vitae placerat consectetur sem eget hac rhoncus scelerisque varius curae enim fermentum accumsan.",
+                            "uk": "Розгорнутий опис простору."
+                        }
+                    },
+                    {
+                        "title": {
+                            "en": "Subtitle",
+                            "uk": "Назва простору"
+                        },
+                        "body": {
+                            "en": "Gravida quam, taciti duis ullamcorper. Proin libero torquent sagittis, ante sollicitudin litora, quisque vitae placerat consectetur sem eget hac rhoncus scelerisque.",
+                            "uk": "Розгорнутий опис простору."
+                        }
+                    },
+                    {
+                        "title": {
+                            "en": "Subtitle",
+                            "uk": "Назва простору"
+                        },
+                        "body": {
+                            "en": "Gravida quam, taciti duis ullamcorper. Proin libero torquent sagittis, ante sollicitudin litora, quisque vitae placerat consectetur sem eget hac rhoncus scelerisque varius curae.",
+                            "uk": "Розгорнутий опис простору."
+                        }
+                    },
+                    {
+                        "title": {
+                            "en": "Subtitle",
+                            "uk": "Назва простору"
+                        },
+                        "body": {
+                            "en": "Gravida quam, taciti duis ullamcorper. Proin libero torquent sagittis, ante sollicitudin litora, quisque vitae placerat consectetur sem eget hac rhoncus scelerisque.",
+                            "uk": "Розгорнутий опис простору."
+                        }
+                    },
+                    {
+                        "title": {
+                            "en": "Subtitle",
+                            "uk": "Назва простору"
+                        },
+                        "body": {
+                            "en": "Gravida quam, taciti duis ullamcorper. Proin libero torquent sagittis, ante sollicitudin litora, quisque vitae placerat consectetur sem eget hac rhoncus scelerisque varius curae.",
+                            "uk": "Розгорнутий опис простору."
+                        }
+                    }
+                ]
+            },
+            "explore": {
+                "label": {
+                    "en": "Label",
+                    "uk": "Мітка"
+                },
+                "title": {
+                    "en": "Title",
+                    "uk": "Заголовок"
+                },
+                "subtitle": {
+                    "en": "Sociosqu gravida, eros ornare ligula torquent ipsum neque. Eu et elementum, massa sem, mi conubia.",
+                    "uk": "Підзаголовок секції турів."
+                },
+                "ctaLabel": {
+                    "en": "Explore Residences →",
+                    "uk": "Переглянути резиденції →"
+                },
+                "ctaAction_faq": "flyby — головна кнопка веде на обліт будинку; tour — відкриває 3D-тур із tourUrl",
+                "ctaAction": "flyby",
+                "tourUrl": "https://apartment-tours.smartorange.com.ua/en/tour/123oceanave-walkway",
+                "cards": [
+                    {
+                        "id": "flyover",
+                        "imageSrc": "q79TPI2MC7ySEiM72tPcv0Xwl8.webp",
+                        "title": {
+                            "en": "Tour Title",
+                            "uk": "Назва туру"
+                        },
+                        "type": {
+                            "en": "3D Tour",
+                            "uk": "3D-тур"
+                        },
+                        "tourUrl": "https://apartment-tours.smartorange.com.ua/wp-json/wp/v2/get-tour-v2?id=9487"
+                    },
+                    {
+                        "id": "walkthrough",
+                        "imageSrc": "q79TPI2MC7ySEiM72tPcv0Xwl8.webp",
+                        "title": {
+                            "en": "Tour Title",
+                            "uk": "Назва туру"
+                        },
+                        "type": {
+                            "en": "3D Tour",
+                            "uk": "3D-тур"
+                        },
+                        "tourUrl": "https://apartment-tours.smartorange.com.ua/wp-json/wp/v2/get-tour-v2?id=9487"
+                    },
+                    {
+                        "id": "amenities",
+                        "imageSrc": "q79TPI2MC7ySEiM72tPcv0Xwl8.webp",
+                        "title": {
+                            "en": "Tour Title",
+                            "uk": "Назва туру"
+                        },
+                        "type": {
+                            "en": "3D Tour",
+                            "uk": "3D-тур"
+                        },
+                        "tourUrl": "https://apartment-tours.smartorange.com.ua/wp-json/wp/v2/get-tour-v2?id=9487"
+                    }
+                ]
+            },
+            "location": {
+                "label": {
+                    "en": "Label",
+                    "uk": "Мітка"
+                },
+                "title": {
+                    "en": "Justo varius commodo",
+                    "uk": "Заголовок секції"
+                },
+                "cards": [
+                    {
+                        "imageSrc": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                        "label": {
+                            "en": "Title",
+                            "uk": "Назва місця"
+                        }
+                    },
+                    {
+                        "imageSrc": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                        "label": {
+                            "en": "Title",
+                            "uk": "Назва місця"
+                        }
+                    },
+                    {
+                        "imageSrc": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                        "label": {
+                            "en": "Title",
+                            "uk": "Назва місця"
+                        }
+                    },
+                    {
+                        "imageSrc": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                        "label": {
+                            "en": "Title",
+                            "uk": "Назва місця"
+                        }
+                    }
+                ],
+                "description": {
+                    "en": "Nisl nostra tristique, curabitur augue curabitur diam convallis. Diam faucibus vehicula elit, nulla imperdiet quisque, justo a varius commodo tincidunt turpis pellentesque. Euismod id diam, ultricies faucibus, pulvinar proin suscipit facilisis nec imperdiet.Dolor fames faucibus, maecenas massa commodo tempus.",
+                    "uk": "Опис локації: чим вона зручна і що поруч."
+                },
+                "distances": [
+                    {
+                        "place": {
+                            "en": "Point",
+                            "uk": "Об'єкт"
+                        },
+                        "dist": {
+                            "en": "time",
+                            "uk": "хв"
+                        }
+                    },
+                    {
+                        "place": {
+                            "en": "Point",
+                            "uk": "Об'єкт"
+                        },
+                        "dist": {
+                            "en": "time",
+                            "uk": "хв"
+                        }
+                    },
+                    {
+                        "place": {
+                            "en": "Point",
+                            "uk": "Об'єкт"
+                        },
+                        "dist": {
+                            "en": "time",
+                            "uk": "хв"
+                        }
+                    },
+                    {
+                        "place": {
+                            "en": "Point",
+                            "uk": "Об'єкт"
+                        },
+                        "dist": {
+                            "en": "time",
+                            "uk": "хв"
+                        }
+                    },
+                    {
+                        "place": {
+                            "en": "Point",
+                            "uk": "Об'єкт"
+                        },
+                        "dist": {
+                            "en": "time",
+                            "uk": "хв"
+                        }
+                    },
+                    {
+                        "place": {
+                            "en": "Point",
+                            "uk": "Об'єкт"
+                        },
+                        "dist": {
+                            "en": "time",
+                            "uk": "хв"
+                        }
+                    }
+                ]
+            },
+            "team": {
+                "label": {
+                    "en": "Label",
+                    "uk": "Мітка"
+                },
+                "title": {
+                    "en": "Maecenas massa\nCommodo tempus",
+                    "uk": "Заголовок\nу два рядки"
+                },
+                "subtitle": {
+                    "en": " Torquent hendrerit ad, malesuada donec, molestie mauris amet est fringilla mi. A adipiscing himenaeos duis, scelerisque tincidunt vehicula ornare mollis.",
+                    "uk": "Підзаголовок секції команди."
+                },
+                "members": [
+                    {
+                        "role": {
+                            "en": "Role",
+                            "uk": "Роль"
+                        },
+                        "firm": {
+                            "en": "Firm",
+                            "uk": "Компанія"
+                        },
+                        "desc": {
+                            "en": "Ultrices augue erat primis, etiam dictum neque ipsum feugiat. Aptent tortor, molestie enim odio nullam. Venenatis ante facilisis.",
+                            "uk": "Опис учасника команди."
+                        }
+                    },
+                    {
+                        "role": {
+                            "en": "Role",
+                            "uk": "Роль"
+                        },
+                        "firm": {
+                            "en": "Firm",
+                            "uk": "Компанія"
+                        },
+                        "desc": {
+                            "en": "Adipiscing orci maecenas, phasellus convallis massa erat. Congue maecenas, tempor augue mi ut. Netus sollicitudin posuere ad.",
+                            "uk": "Опис учасника команди."
+                        }
+                    },
+                    {
+                        "role": {
+                            "en": "Role",
+                            "uk": "Роль"
+                        },
+                        "firm": {
+                            "en": "Firm",
+                            "uk": "Компанія"
+                        },
+                        "desc": {
+                            "en": "Consequat sollicitudin purus, laoreet ad, luctus sociosqu nullam sit praesent. Ut rhoncus lorem, purus nunc, ipsum felis fringilla congue duis.",
+                            "uk": "Опис учасника команди."
+                        }
+                    },
+                    {
+                        "role": {
+                            "en": "Role",
+                            "uk": "Роль"
+                        },
+                        "firm": {
+                            "en": "Firm",
+                            "uk": "Компанія"
+                        },
+                        "desc": {
+                            "en": "Pharetra donec potenti ad, senectus ornare posuere, fringilla elementum mattis curabitur quisque faucibus.  Etiam malesuada facilisis aptent.",
+                            "uk": "Опис учасника команди."
+                        }
+                    }
+                ]
+            },
+            "register": {
+                "label": {
+                    "en": "Label",
+                    "uk": "Мітка"
+                },
+                "title": {
+                    "en": "Risus iaculis luctus",
+                    "uk": "Заголовок"
+                },
+                "titleEm": {
+                    "en": "Pulvinar",
+                    "uk": "Акцент"
+                },
+                "body": {
+                    "en": "Aliquam varius tortor. Interdum fusce nisi, curabitur etiam suspendisse ut convallis. Accumsan laoreet mauris, rhoncus cursus porta ligula velit. Egestas porttitor imperdiet.",
+                    "uk": "Текст запрошення на приватну презентацію."
+                },
+                "ctaLabel": {
+                    "en": "Schedule a Private Presentation",
+                    "uk": "Записатись на приватну презентацію"
+                },
+                "phone": "[phone number]",
+                "phoneHref": "",
+                "fine": {
+                    "en": "Vitae libero amet, integer eros consectetur convallis. Nunc posuere felis ipsum, magna urna orci accumsan fringilla.",
+                    "uk": "Ваші дані лишаються конфіденційними."
+                }
+            },
+            "stickyCta": {
+                "text": {
+                    "en": "{projectName} · {minBedrooms}–{maxBedrooms} Bedrooms from {minPrice}",
+                    "uk": "{projectName} · {minBedrooms}–{maxBedrooms} спалень від {minPrice}"
+                },
+                "ctaLabel": {
+                    "en": "Schedule a Presentation",
+                    "uk": "Записатись на презентацію"
+                }
+            },
+            "footer": {
+                "logoSrc": "mansion-big-logo-white.png",
+                "logoAlt": {
+                    "en": "{projectName}",
+                    "uk": "{projectName}"
+                },
+                "tagline": {
+                    "en": "Rutrum aenean eleifend",
+                    "uk": "Слоган або девелопер"
+                },
+                "copyright": {
+                    "en": "© {year} {projectName}. All Rights Reserved.",
+                    "uk": "© {year} {projectName}. Усі права захищені."
+                },
+                "registerTitle": {
+                    "en": "Register Your\nInterest",
+                    "uk": "Залиште\nзаявку"
+                },
+                "whereNextTitle": {
+                    "en": "Where\nNext?",
+                    "uk": "Куди\nдалі?"
+                },
+                "salesGallery": {
+                    "label": {
+                        "en": "Title",
+                        "uk": "Відділ продажів"
+                    },
+                    "line1": {
+                        "en": "Address address address",
+                        "uk": "Вулиця, будинок"
+                    },
+                    "line2": {
+                        "en": "Address address address, address address",
+                        "uk": "Місто, індекс"
+                    },
+                    "mapsUrl": ""
+                },
+                "project": {
+                    "label": {
+                        "en": "Title",
+                        "uk": "Проєкт"
+                    },
+                    "line1": {
+                        "en": "{projectName}",
+                        "uk": "{projectName}"
+                    },
+                    "line2": {
+                        "en": "Address address address, address address",
+                        "uk": "Місто, індекс"
+                    },
+                    "note": {
+                        "en": "{unitsCount} Exclusive Residences",
+                        "uk": "{unitsCount} ексклюзивних резиденцій"
+                    }
+                },
+                "salesTeam": {
+                    "label": {
+                        "en": "Title",
+                        "uk": "Відділ продажів"
+                    },
+                    "phone": "[phone number]",
+                    "phoneHref": "",
+                    "email": "[email]",
+                    "hours": {
+                        "en": "[Location]: [Work schedule]",
+                        "uk": "Графік роботи"
+                    }
+                },
+                "navLinks": [
+                    {
+                        "label": {
+                            "en": "Residences",
+                            "uk": "Резиденції"
+                        },
+                        "href": "#residences"
+                    },
+                    {
+                        "label": {
+                            "en": "Amenities",
+                            "uk": "Простори"
+                        },
+                        "href": "#amenities"
+                    },
+                    {
+                        "label": {
+                            "en": "Location",
+                            "uk": "Локація"
+                        },
+                        "href": "#location"
+                    },
+                    {
+                        "label": {
+                            "en": "Contact",
+                            "uk": "Контакти"
+                        },
+                        "href": "#team"
+                    }
+                ],
+                "legal": [
+                    {
+                        "label": {
+                            "en": "Terms & Conditions",
+                            "uk": "Умови користування"
+                        },
+                        "href": "#"
+                    },
+                    {
+                        "label": {
+                            "en": "Privacy Policy",
+                            "uk": "Політика конфіденційності"
+                        },
+                        "href": "#"
+                    }
+                ],
+                "ctaLabel": {
+                    "en": "Schedule a Presentation",
+                    "uk": "Записатись на презентацію"
+                },
+                "disclaimer": {
+                    "en": "",
+                    "uk": ""
+                }
+            },
+            "presentation": {
+                "_faq": "Підписи полів форми (кнопки, плейсхолдери) живуть у static/language/{locale}.json — тут лише контент, що змінюється від проєкту до проєкту.",
+                "galleryAddress": {
+                    "en": "320 Inlet Way, Palm Beach Shores, FL 33404",
+                    "uk": "Адреса відділу продажів"
+                },
+                "phone": "",
+                "phoneHref": "",
+                "tourUrl": "https://apartment-tours.smartorange.com.ua/en/tour/123oceanave-walkway",
+                "times": [
+                    "9:00 AM",
+                    "10:30 AM",
+                    "12:00 PM",
+                    "2:00 PM",
+                    "3:30 PM",
+                    "5:00 PM"
+                ],
+                "icsFileName": "presentation.ics",
+                "meetingTypes": [
+                    {
+                        "id": "in-person",
+                        "name": {
+                            "en": "In Person",
+                            "uk": "Особисто"
+                        },
+                        "detail": {
+                            "en": "Visit our sales gallery",
+                            "uk": "Візит у відділ продажів"
+                        },
+                        "mtype": {
+                            "en": "In-Person",
+                            "uk": "Особисто"
+                        },
+                        "mtypeDetail": {
+                            "en": "Sales Gallery",
+                            "uk": "Відділ продажів"
+                        },
+                        "imageSrc": "6uW8iPX63JaVCLFKztZpChlt5kQ.webp"
+                    },
+                    {
+                        "id": "virtual",
+                        "name": {
+                            "en": "Virtual",
+                            "uk": "Онлайн"
+                        },
+                        "detail": {
+                            "en": "Live video walkthrough",
+                            "uk": "Відеозустріч"
+                        },
+                        "mtype": {
+                            "en": "Virtual",
+                            "uk": "Онлайн"
+                        },
+                        "mtypeDetail": {
+                            "en": "Video Call",
+                            "uk": "Відеодзвінок"
+                        },
+                        "imageSrc": "Eq2JbMGPIK7V5J9P8dMv4sZ1k.webp"
+                    }
+                ],
+                "budgetOptions": {
+                    "en": [
+                        "Under $2M",
+                        "$2M–$4M",
+                        "$4M–$7M",
+                        "Over $7M"
+                    ],
+                    "uk": [
+                        "До $2M",
+                        "$2M–$4M",
+                        "$4M–$7M",
+                        "Понад $7M"
+                    ]
+                },
+                "timelineOptions": {
+                    "en": [
+                        "Ready to Buy",
+                        "Within 6 Months",
+                        "6–12 Months",
+                        "12+ Months",
+                        "Just Exploring"
+                    ],
+                    "uk": [
+                        "Готовий купувати",
+                        "Протягом 6 місяців",
+                        "6–12 місяців",
+                        "12+ місяців",
+                        "Просто дивлюсь"
+                    ]
+                }
+            },
+            "factSheet": {
+                "title": {
+                    "en": "Your Fact Sheet Is Ready",
+                    "uk": "Брошура готова"
+                },
+                "description": {
+                    "en": "Download the complete fact sheet, including residence details, pricing, and building specs.",
+                    "uk": "Завантажте повну брошуру з планами, цінами та характеристиками будинку."
+                },
+                "ctaLabel": {
+                    "en": "Schedule a Private Viewing",
+                    "uk": "Записатись на перегляд"
+                },
+                "fine": {
+                    "en": "All information is subject to change without notice.",
+                    "uk": "Інформація може змінюватися без попереднього повідомлення."
+                }
+            },
+            "disclaimer": {
+                "title": {
+                    "en": "[Disclaimers Title]",
+                    "uk": "Правова інформація"
+                },
+                "paragraphs": {
+                    "en": [
+                        "Accumsan morbi suscipit, malesuada lacinia, libero diam condimentum pulvinar convallis eros ornare. Integer elit tempus fusce, lobortis etiam tempor, eros maecenas ornare mollis et ullamcorper cursus. Senectus commodo, platea laoreet phasellus tortor. Fermentum vivamus lorem consequat, class etiam phasellus et nec.",
+                        "Tristique commodo phasellus, facilisis viverra, rutrum vehicula porta vel dui leo nisi. Morbi etiam eleifend nunc, vestibulum diam venenatis, nostra ornare aptent nam egestas lacinia cras vivamus. Id nam eu porta, sem hac congue.",
+                        "Suspendisse tristique consectetur, sociosqu sapien laoreet nisl. Nostra ligula, venenatis pellentesque platea. Molestie posuere velit, tellus habitant, metus tortor diam convallis ornare vestibulum. Habitant class erat, euismod primis, ultricies ligula ut aenean molestie. Taciti primis a, venenatis bibendum tempor ornare. Lacinia diam, praesent cras amet pretium. Leo inceptos arcu, cursus odio, tortor sollicitudin interdum massa euismod orci. Morbi taciti condimentum, habitasse amet."
+                    ],
+                    "uk": [
+                        "Перший абзац правової інформації.",
+                        "Другий абзац правової інформації.",
+                        "Третій абзац правової інформації."
+                    ]
+                },
+                "logo": "/s3d/images/mansion-big-logo-white.png"
+            },
+            "map": {
+                "_faq": "Токен, координати, зум і маркери карти беруться з кореневого блоку map. Тут — лише підписи модалки з маршрутами.",
+                "markerTitle": {
+                    "en": "{projectName} Sales Gallery",
+                    "uk": "{projectName} — відділ продажів"
+                },
+                "markerSubtitle": {
+                    "en": "320 Inlet Way, Palm Beach Shores",
+                    "uk": "Адреса відділу продажів"
+                },
+                "directionsOptions": [
+                    {
+                        "label": {
+                            "en": "From Palm Beach Intl. Airport (PBI)",
+                            "uk": "З аеропорту"
+                        },
+                        "subtitle": {
+                            "en": "~20 min drive",
+                            "uk": "~20 хв авто"
+                        },
+                        "url": "https://www.google.com/maps/dir/Palm+Beach+International+Airport,+West+Palm+Beach,+FL/320+Inlet+Way,+Palm+Beach+Shores,+FL+33404",
+                        "mode": "drive"
+                    },
+                    {
+                        "label": {
+                            "en": "From Palm Beach Executive Airport (LNA)",
+                            "uk": "З другого аеропорту"
+                        },
+                        "subtitle": {
+                            "en": "~15 min drive",
+                            "uk": "~15 хв авто"
+                        },
+                        "url": "https://www.google.com/maps/dir/North+Palm+Beach+County+General+Aviation+Airport,+Lantana,+FL/320+Inlet+Way,+Palm+Beach+Shores,+FL+33404",
+                        "mode": "drive"
+                    },
+                    {
+                        "label": {
+                            "en": "From I-95 (Blue Heron Blvd Exit)",
+                            "uk": "З траси"
+                        },
+                        "subtitle": {
+                            "en": "~10 min drive",
+                            "uk": "~10 хв авто"
+                        },
+                        "url": "https://www.google.com/maps/dir/I-95+%26+Blue+Heron+Blvd,+Riviera+Beach,+FL/320+Inlet+Way,+Palm+Beach+Shores,+FL+33404",
+                        "mode": "drive"
+                    }
+                ]
+            }
+        },
+        "id": "intro",
+        "view_type": "landing",
+        "generalWrapId": ".js-s3d__slideModule",
+        "title_img": "/s3d/images/mansion-big-logo.png",
+        "bg_url": "/images-wp/b85d782264b65e85f8df1cfd9958fd01.png",
+        "video_url": "https://lev.vexos.app/wp-content/themes/3d/assets/images-wp/v1 - LEV landing page video.mp4",
+        "backgrounds": {
+            "day": "https://images.unsplash.com/photo-1534430480872-3498386e7856?w=1920&q=85",
+            "sunset": "https://images.unsplash.com/photo-1486325212027-8081e485255e?w=1920&q=85",
+            "night": "https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=1920&q=85"
+        },
+        "view_type_FAQ": "landing|single",
+        "faq": "Видалити цей об'єкт, якщо не потрібен інтро екран перед обльотом"
+    },
+    "flyby": {
+        "1": {
+            "outside": {
+                "id": "flyby_1_outside",
+                "generalWrapId": "#js-s3d__wrapper",
+                "imageUrl": "server-flybys/",
+                "sd_imageUrl": "server-flybys/",
+                "enableParalax": false,
+                "enableClouds": false,
+                "image_format": "jpg",
+                "defaultTheme": "light",
+                "class": "js-s3d__wrapper",
+                "invert_arrows": false,
+                "SLIDER_MOBILE_FINGER_SWIPE": false,
+                "DISABLE_MOBILE_ZOOM": false,
+                "show_flat_polygons_tooltip": true,
+                "show_flat_polygons_tooltip_key": "area",
+                "numberSlide": {
+                    "min": 0,
+                    "max": 121
+                },
+                "verticalAlign": "center",
+                "horizontalAlign": "center",
+                "video_keyframes": [],
+                "controlPoint": [
+                    1,
+                    19,
+                    36,
+                    57,
+                    77,
+                    96,
+                    113
+                ],
+                "activeSlide": 1,
+                "rotateSpeedDefault": 24,
+                "rotateSpeed": [
+                    {
+                        "min": 79,
+                        "max": 100,
+                        "ms": 40
+                    }
+                ],
+                "frameWithNorthDirection": 100,
+                "mouseSpeed": 0.5,
+                "startDegCompass": 60,
+                "verticalAlig_faq": "top || center || bottom",
+                "horizontalAlign_faq": "left || center || right"
+            },
+            "inside": {
+                "id": "flyby_1_inside",
+                "generalWrapId": "#js-s3d__wrapper",
+                "imageUrl": "images/flyby/2/",
+                "sd_imageUrl": "images/flyby/2/",
+                "enableParalax": false,
+                "enableClouds": false,
+                "image_format": "jpg",
+                "defaultTheme": "light",
+                "class": "js-s3d__wrapper",
+                "SLIDER_MOBILE_FINGER_SWIPE": false,
+                "DISABLE_MOBILE_ZOOM": false,
+                "show_flat_polygons_tooltip": true,
+                "show_flat_polygons_tooltip_key": "area",
+                "numberSlide": {
+                "min": 0,
+                "max": 160
+                },
+                "verticalAlig_faq": "top || center || bottom",
+                "verticalAlign": "top",
+                "horizontalAlign_faq": "left || center || right",
+                "horizontalAlign": "center",
+                "controlPoint": [
+                1,
+                41,
+                81,
+                121
+                ],
+                "activeSlide": 1,
+
+                "rotateSpeedDefault": 15,
+                "rotateSpeed": [
+                {
+                    "min": 79,
+                    "max": 100,
+                    "ms": 15
+                }
+                ],
+                "frameWithNorthDirection": 100,
+                "mouseSpeed": 0.5,
+                "startDegCompass": 60
+            }
+        },
+        "2": {
+        "outside": {
+            "id": "flyby_3_outside",
+            "generalWrapId": "#js-s3d__wrapper",
+            "imageUrl": "images/flyby/3/",
+            "sd_imageUrl": "images/flyby/3/",
+            "enableParalax": false,
+            "enableClouds": false,
+            "image_format": "jpg",
+            "defaultTheme": "light",
+            "class": "js-s3d__wrapper",
+            "SLIDER_MOBILE_FINGER_SWIPE": false,
+            "DISABLE_MOBILE_ZOOM": false,
+            "show_flat_polygons_tooltip": true,
+            "show_flat_polygons_tooltip_key": "area",
+            "numberSlide": {
+            "min": 0,
+            "max": 160
+            },
+            "verticalAlig_faq": "top || center || bottom",
+            "verticalAlign": "top",
+            "horizontalAlign_faq": "left || center || right",
+            "horizontalAlign": "center",
+            "controlPoint": [
+            1,
+            41,
+            81,
+            121
+            ],
+            "activeSlide": 1,
+            "rotateSpeedDefault": 15,
+            "rotateSpeed": [
+            {
+                "min": 79,
+                "max": 100,
+                "ms": 15
+            }
+            ],
+            "frameWithNorthDirection": 100,
+            "mouseSpeed": 0.5,
+            "startDegCompass": 60
+        }
+        }
+    },
+
+    "assotiated_flat_builds_with_flybys": {
+         "1-inside": ["1"],
+        "2-outside": ["2"]
+    },
+    "flyby_finish_dates": [],
+    "infoBoxes": {
+        "general_flyby_button_titles": {
+            "1_outside": "house",
+            "faq": "Можливі підписи для кнопок у інфобоксі обльоту : queue ,villa, house"
+        }
+    },
+    "flat": {
+        "id": "flat",
+        "viewType": "flat",
+        "generalWrapId": ".js-s3d__slideModule",
+        "labelsToShowInInfoBlock": [
+            {
+                "key": "area",
+                "postfix_key": "area_unit",
+                "label": "Flat.information.area"
+            },
+            {
+                "key": "build",
+                "postfix_key": "",
+                "label": "Flat.information.build"
+            },
+            {
+                "key": "floor",
+                "postfix_key": "",
+                "label": "Flat.information.floor"
+            },
+            {
+                "key": "rooms",
+                "postfix_key": "",
+                "label": "Flat.information.rooms"
+            },
+            {
+                "key": "number",
+                "postfix_key": "",
+                "label": "Flat.information.number"
+            }
+        ],
+        "faq_questions": [
+            {
+                "question": {
+                    "en": "Architecture & Space"
+                },
+                "answer": {
+                    "en": "<ul><li>Expansive private terraces designed for al fresco living</li><li>Private elevator arrival to every residence</li><li>Floor-to-ceiling impact-rated windows framing natural light and views</li><li>Open-concept layouts emphasizing light, harmony, and European elegance</li><li>“Amp” Machine in each unit</li></ul>"
+                }
+            },
+            {
+                "question": {
+                    "en": "Kitchens"
+                },
+                "answer": {
+                    "en": "<ul><li>Italian-style kitchens with premium European cabinetry</li><li>Custom Italkraft kitchens and vanities</li><li>Integrated Miele appliance package</li><li>Natural stone countertops and backsplash</li><li>Imported Italian tile and natural wood finishes</li></ul>"
+                }
+            },
+            {
+                "question": {
+                    "en": "Appliances (Miele)"
+                },
+                "answer": {
+                    "en": "<ul><li>Miele wall oven</li><li>Miele Speedoven</li><li>Miele coffee system</li><li>Miele cooktop & ventilation</li><li>Miele refrigerator & freezer</li></ul>"
+                }
+            },
+            {
+                "question": {
+                    "en": "Bathrooms"
+                },
+                "answer": {
+                    "en": "<ul><li>Spa-inspired bathroom design with timeless elegance</li><li>Imported Italian tilework</li><li>Natural stone vanities and finishes</li><li>Graff luxury plumbing fixtures</li><li>Toto toilets throughout</li><li>Electric bidet toilets in all master baths</li><li>Standard Toto toilets in secondary bathrooms</li></ul>"
+                }
+            },
+            {
+                "question": {
+                    "en": "Interior finishes & Craftsmanship"
+                },
+                "answer": {
+                    "en": "<ul><li>European cabinetry and millwork</li><li>Natural stone and Italian tile flooring options</li><li>Warm, refined, contemporary material palette</li><li>High-quality finishes emphasizing craftsmanship and durability</li></ul>"
+                }
+            },
+            {
+                "question": {
+                    "en": "Building quality & Convenience"
+                },
+                "answer": {
+                    "en": "<ul><li>Impact-resistant floor-to-ceiling glazing</li><li>Private, secure elevator access</li><li>Integrated premium appliance technology</li></ul>"
+                }
+            }
+        ],
+        "brands_list": [
+            {
+                "brand": "Appliances",
+                "category": "Appliances",
+                "description": "Your kitchen comes equipped with stainless steel GE® appliances. The Katona model features a 36\" counter depth french door refrigerator with lower freezer, 36\" 4 burner gas cooktop, 30\" speed oven/convection oven combo, and 24\" dishwasher.",
+                "logoUrl": "/s3d/images/brands_logo/appliances.png",
+                "logoAlt": "Appliances logo"
+            },
+            {
+                "brand": "Kohler",
+                "category": "Plumbing fixtures",
+                "description": "All fixtures and finishes are made of high-end, durable metal from Kohler®. From your kitchen to all of your bathrooms. You can expect high quality at a minimum.",
+                "logoUrl": "/s3d/images/brands_logo/kohler.png",
+                "logoAlt": "Kohler logo"
+            },
+            {
+                "brand": "Samsung",
+                "category": "Laundry",
+                "description": "Your Katona home comes equipped with a laundry room complete with full-size front-loading Samsung® washer and dryer.",
+                "logoUrl": "/s3d/images/brands_logo/samsung.png",
+                "logoAlt": "Samsung logo"
+            },
+            {
+                "brand": "TOTO",
+                "category": "Plumbing (Smart)",
+                "description": "Renowned for precision engineering and refined Japanese design, TOTO sets the global standard in luxury bathroom experiences, blending innovation, comfort, and timeless elegance.",
+                "logoUrl": "/s3d/images/brands_logo/toto.png",
+                "logoAlt": "TOTO logo"
+            },
+            {
+                "brand": "Graff",
+                "category": "Plumbing fixtures",
+                "description": "Graff plumbing fixtures combine architectural form with meticulous craftsmanship, delivering sculptural design, superior performance, and enduring material quality throughout kitchens and baths.",
+                "logoUrl": "/s3d/images/brands_logo/graff.png",
+                "logoAlt": "Graff logo"
+            },
+            {
+                "brand": "Miele",
+                "category": "Household appliances",
+                "description": "Synonymous with performance and longevity, Miele appliances are engineered to the highest European standards, offering intuitive technology, exceptional reliability, and understated sophistication.",
+                "logoUrl": "/s3d/images/brands_logo/miele.png",
+                "logoAlt": "Miele logo"
+            },
+            {
+                "brand": "Italkraft",
+                "category": "Designer kitchens and furniture",
+                "description": "Custom-designed Italkraft kitchens embody Italian craftsmanship and modern design excellence, featuring refined materials, seamless functionality, and tailored elegance at the heart of the home.",
+                "logoUrl": "/s3d/images/brands_logo/italkraft.png",
+                "logoAlt": "Italkraft logo"
+            }
+        ],
+        "payment_list": [
+            {
+                "title": {
+                    "en": "Reservation"
+                },
+                "description": {
+                    "en": "Hold 72h, sign reservation"
+                },
+                "percent": {
+                    "en": "10%",
+                    "tr": "10%"
+                },
+                "payment": {
+                    "en": "Payment"
+                },
+                "period": {
+                    "en": "Week 1"
+                }
+            },
+            {
+                "title": {
+                    "en": "Agreement"
+                },
+                "description": {
+                    "en": "Sign SPA, confirm purchase terms"
+                },
+                "percent": {
+                    "en": "20%"
+                },
+                "payment": {
+                    "en": "Payment"
+                },
+                "period": {
+                    "en": "Week 2-4"
+                }
+            },
+            {
+                "title": {
+                    "en": "Foundation"
+                },
+                "description": {
+                    "en": "Groundworks & base structure"
+                },
+                "percent": {
+                    "en": "10%"
+                },
+                "payment": {
+                    "en": "Payment"
+                },
+                "period": {
+                    "en": "Q1 2025"
+                }
+            },
+            {
+                "title": {
+                    "en": "Structure"
+                },
+                "description": {
+                    "en": "Main frame & load-bearing systems"
+                },
+                "percent": {
+                    "en": "20%"
+                },
+                "payment": {
+                    "en": "Payment"
+                },
+                "period": {
+                    "en": "Q3 2026"
+                }
+            },
+            {
+                "title": {
+                    "en": "Facade"
+                },
+                "description": {
+                    "en": "Exterior walls, cladding & glazing"
+                },
+                "percent": {
+                    "en": "20%"
+                },
+                "payment": {
+                    "en": "Payment"
+                },
+                "period": {
+                    "en": "Q1 2027"
+                }
+            }
+        ],
+        "materials_list": [
+            {
+                "image": "/s3d/images/featuresMaterials/plumbing.png",
+                "gallery": [
+                    "https://plus.unsplash.com/premium_photo-1678478035235-e6f55673ac9d?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                    "https://images.unsplash.com/photo-1542855368-ca6ea825bca2?q=80&w=1099&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                    "https://plus.unsplash.com/premium_photo-1669324449986-ea03afd8a522?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                ],
+                "title": {
+                    "en": "Plumbing fixtures"
+                },
+                "subtitle": {
+                    "en": "Used in bathrooms"
+                },
+                "tags": {
+                    "en": [
+                        "Soft-touch finish",
+                        "Easy to clean",
+                        "Fingerprint-resistant",
+                        "Used in kitchens & storage areas",
+                        "Seen in real scale"
+                    ]
+                },
+                "description": {
+                    "en": [
+                        "Matte lacquered cabinetry combines a refined, contemporary appearance with practical everyday performance. The smooth, soft-touch surface creates a uniform matte finish that reduces glare and enhances the depth of color, giving cabinetry a clean and elegant look."
+                    ]
+                },
+                "videoLink": "#"
+            },
+            {
+                "image": "/s3d/images/featuresMaterials/polished.png",
+                "gallery": [
+                    "https://images.unsplash.com/photo-1666344450462-14a5df602532?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                    "https://images.unsplash.com/photo-1563219125-1db796e20ff2?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                    "https://images.unsplash.com/photo-1706629503586-2731f65587ae?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                    "https://images.unsplash.com/photo-1599031628962-1f6755a3b1b5?q=80&w=1042&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                ],
+                "title": {
+                    "en": "Polished porcelain tiles"
+                },
+                "subtitle": {
+                    "en": "Used in bathrooms & hallways"
+                },
+                "tags": {
+                    "en": [
+                        "Durable",
+                        "Water-resistant",
+                        "Premium finish",
+                        "Used in kitchens & storage areas",
+                        "Seen in real scale"
+                    ]
+                },
+                "description": {
+                    "en": [
+                        "Matte lacquered cabinetry combines a refined, contemporary appearance with practical everyday performance. The smooth, soft-touch surface creates a uniform matte finish that reduces glare and enhances the depth of color, giving cabinetry a clean and elegant look.",
+                        "The lacquered coating is designed to be fingerprint-resistant and easy to maintain, making it suitable for high-use areas such as kitchens and storage spaces. Its durable surface helps protect against minor scratches, moisture, and daily wear, ensuring long-lasting visual consistency."
+                    ]
+                },
+                "videoLink": "#"
+            },
+            {
+                "image": "/s3d/images/featuresMaterials/cabinetry.png",
+                "gallery": [
+                    "https://images.unsplash.com/photo-1713514023762-b3995318dc94?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                    "https://images.unsplash.com/photo-1610733374054-59454fe657cd?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                    "https://images.unsplash.com/photo-1601760561441-16420502c7e0?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                    "https://images.unsplash.com/photo-1600422086908-72be2c8f5f3f?q=80&w=686&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                    "https://images.unsplash.com/photo-1620981210415-cfbd9c7e97ff?q=80&w=1507&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                    "https://plus.unsplash.com/premium_photo-1661915960808-877b2b8760cc?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                    "https://images.unsplash.com/photo-1616810559347-257669714c79?q=80&w=627&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                    "https://images.unsplash.com/photo-1713514022505-fb1f65d476a7?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                ],
+                "title": {
+                    "en": "Matte Lacquered Cabinetry"
+                },
+                "subtitle": {
+                    "en": "Used in kitchens & storage areas"
+                },
+                "tags": {
+                    "en": [
+                        "Soft-touch finish",
+                        "Easy to clean",
+                        "Fingerprint-resistant",
+                        "Used in kitchens & storage areas",
+                        "Seen in real scale"
+                    ]
+                },
+                "description": {
+                    "en": [
+                        "Matte lacquered cabinetry combines a refined, contemporary appearance with practical everyday performance. The smooth, soft-touch surface creates a uniform matte finish that reduces glare and enhances the depth of color, giving cabinetry a clean and elegant look.",
+                        "The lacquered coating is designed to be fingerprint-resistant and easy to maintain, making it suitable for high-use areas such as kitchens and storage spaces. Its durable surface helps protect against minor scratches, moisture, and daily wear, ensuring long-lasting visual consistency.",
+                        "Precision-finished edges and seamless joints contribute to a minimal, architectural aesthetic, while the matte texture adds a sense of warmth and tactility. This type of cabinetry integrates effortlessly with modern interiors, complementing both natural materials and metal accents."
+                    ]
+                },
+                "videoLink": "#"
+            },
+            {
+                "image": "/s3d/images/featuresMaterials/matte.png",
+                "gallery": [
+                    "https://images.unsplash.com/photo-1729932989806-9ba0cc0f3465?q=80&w=1175&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                ],
+                "title": {
+                    "en": "Matte Lacquered Cabinetry"
+                },
+                "subtitle": {
+                    "en": "Used in kitchens & storage areas"
+                },
+                "tags": {
+                    "en": [
+                        "Soft-touch finish",
+                        "Easy to clean",
+                        "Fingerprint-resistant",
+                        "Used in kitchens & storage areas",
+                        "Seen in real scale"
+                    ]
+                },
+                "description": {
+                    "en": [
+                        "Matte lacquered cabinetry combines a refined, contemporary appearance with practical everyday performance. The smooth, soft-touch surface creates a uniform matte finish that reduces glare and enhances the depth of color, giving cabinetry a clean and elegant look.",
+                        "The lacquered coating is designed to be fingerprint-resistant and easy to maintain, making it suitable for high-use areas such as kitchens and storage spaces. Its durable surface helps protect against minor scratches, moisture, and daily wear, ensuring long-lasting visual consistency.",
+                        "Precision-finished edges and seamless joints contribute to a minimal, architectural aesthetic, while the matte texture adds a sense of warmth and tactility. This type of cabinetry integrates effortlessly with modern interiors, complementing both natural materials and metal accents.",
+                        "Used in kitchens and storage areas, matte lacquered cabinetry offers a balance between design quality, functionality, and long-term durability."
+                    ]
+                },
+                "videoLink": "#"
+            },
+            {
+                "image": "/s3d/images/featuresMaterials/details.png",
+                "gallery": [
+                    "https://images.unsplash.com/photo-1733999553224-c38b621a5bb3?q=80&w=1025&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                    "https://images.unsplash.com/photo-1645596386876-a74e806e7a79?q=80&w=686&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                    "https://images.unsplash.com/photo-1653182791582-e6bd5ed9917b?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                    "https://images.unsplash.com/photo-1650513260220-5069dc9fe5e4?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                ],
+                "title": {
+                    "en": "Glass & aluminum details"
+                },
+                "tags": {
+                    "en": [
+                        "Soft-touch finish",
+                        "Easy to clean",
+                        "Fingerprint-resistant",
+                        "Used in kitchens & storage areas",
+                        "Seen in real scale"
+                    ]
+                },
+                "description": {
+                    "en": [
+                        "Matte lacquered cabinetry combines a refined, contemporary appearance with practical everyday performance. The smooth, soft-touch surface creates a uniform matte finish that reduces glare and enhances the depth of color, giving cabinetry a clean and elegant look.",
+                        "The lacquered coating is designed to be fingerprint-resistant and easy to maintain, making it suitable for high-use areas such as kitchens and storage spaces. Its durable surface helps protect against minor scratches, moisture, and daily wear, ensuring long-lasting visual consistency.",
+                        "Precision-finished edges and seamless joints contribute to a minimal, architectural aesthetic, while the matte texture adds a sense of warmth and tactility. This type of cabinetry integrates effortlessly with modern interiors, complementing both natural materials and metal accents.",
+                        "Used in kitchens and storage areas, matte lacquered cabinetry offers a balance between design quality, functionality, and long-term durability."
+                    ]
+                },
+                "subtitle": {
+                    "en": "Used in kitchens & storage areas"
+                },
+                "videoLink": "#"
+            }
+        ],
+        "amenities": [
+            {
+                "title": "Amenities",
+                "subtitle": "General courtyard",
+                "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?q=80&w=1920&auto=format&fit=crop",
+                "text": "The central courtyard is designed as a calm, green heart of the residential complex, offering residents a comfortable and well-balanced outdoor environment. Thoughtfully planned pedestrian paths connect different areas of the courtyard, creating convenient routes for walking, relaxing, and everyday movement."
+            },
+            {
+                "title": "Amenities",
+                "subtitle": "Children’s playground",
+                "image": "https://images.unsplash.com/photo-1772209177472-fc37fdfd4484?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                "text": "The children’s playground is designed as a safe and engaging space where kids can play, explore, and interact in a secure environment with modern equipment and soft покрытия."
+            },
+            {
+                "title": "Amenities",
+                "subtitle": "Parking and access",
+                "image": "https://images.unsplash.com/photo-1506521781263-d8422e82f27a?q=80&w=1920&auto=format&fit=crop",
+                "text": "The residential complex offers a well-organized parking system with clearly separated vehicle and pedestrian flows, ensuring safety and удобство for residents."
+            },
+            {
+                "title": "Amenities",
+                "subtitle": "Security system",
+                "image": "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?q=80&w=1920&auto=format&fit=crop",
+                "text": "A comprehensive security system includes video surveillance, controlled access points, and well-lit common areas to provide a safe living environment."
+            },
+            {
+                "title": "Amenities",
+                "subtitle": "Green areas and landscaping",
+                "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1920&auto=format&fit=crop",
+                "text": "The landscaping combines open green lawns, mature trees, and carefully selected plants, creating a harmonious and relaxing environment throughout the complex."
+            },
+            {
+                "title": "Amenities",
+                "subtitle": "Sports and fitness area",
+                "image": "https://images.unsplash.com/photo-1571902943202-507ec2618e8f?q=80&w=1920&auto=format&fit=crop",
+                "text": "Outdoor fitness areas are equipped for strength training and general activity, supporting a healthy and active lifestyle within the residential space."
+            },
+            {
+                "title": "Amenities",
+                "subtitle": "Commercial infrastructure",
+                "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=1920&auto=format&fit=crop",
+                "text": "On-site commercial spaces such as cafes, shops, and services provide everyday convenience within walking distance, enhancing the functionality of the complex."
+            }
+        ],
+        "contact_block_variant": "1",
+        "viewType_faq": "viewType може бути двох видів: flat або villa"
+    },
+    "flat_description_2": {
+        "title": "Share Property",
+        "items": {
+            "facebook": "https://www.facebook.com/sharer/sharer.php?u=https://dorapuig.com/properties/1007-fisher-island-drive-miami-beach-fl-us-33109-f9207bf6dee8f35b6704cc25236b5af5",
+            "twitter": "https://twitter.com/share?url=https://www.dorapuig.com/properties/1007-fisher-island-drive-miami-beach-fl-us-33109-f9207bf6dee8f35b6704cc25236b5af5",
+            "mail": "mailto:?subject=Read More About Fisher Island Mansion No. 7&body=https://www.dorapuig.com/properties/1007-fisher-island-drive-miami-beach-fl-us-33109-f9207bf6dee8f35b6704cc25236b5af5"
+        }
+    },
+    "floor": {
+        "id": "floor",
+        "generalWrapId": ".js-s3d__slideModule",
+        "polygonValueToRender1": "area",
+        "polygonValueToRender2": "i18n--area_unit",
+        "flatPropertiesToShowInFloor": [
+            {
+                "prefix": "currency_label",
+                "key": "_price",
+                "postfix": "",
+                "type": "number",
+                "size": "large"
+            },
+            {
+                "prefix": "currency_label_m2",
+                "key": "price_m2",
+                "type": "number",
+                "postfix": ""
+            }
+        ]
+    },
+    "filter": {
+        "viewType": "card",
+        "subtitle": {
+            "en": "Filter by size, floors, bedrooms, and bathrooms"
+        },
+        "ranges": [
+            {
+                "title_i18n": "Filter.range.area",
+                "title_postfix_i18n": "Filter.range.area_unit",
+                "title_prefix_i18n": false,
+                "delimit_thousands": false,
+                "name": "area",
+                "type": "range"
+            },
+            {
+                "title_i18n": "Filter.range.floor",
+                "title_postfix_i18n": false,
+                "title_prefix_i18n": false,
+                "name": "floor",
+                "type": "range"
+            },
+            {
+                "title_i18n": "Filter.range.price",
+                "title_postfix_i18n": false,
+                "title_prefix_i18n": false,
+                "name": "_price",
+                "type": "range"
+            }
+        ],
+        "checkboxes": [
+            {
+                "title": "Filter.checkboxes.rooms",
+                "type": "checkbox",
+                "needTranslation": false,
+                "translationNS": "Filter.rooms.",
+                "paramaterByWhatWillBeFilter": "rooms"
+            },
+            {
+                "title": "Filter.checkboxes.bathrooms",
+                "type": "checkbox",
+                "needTranslation": false,
+                "translationNS": "Filter.bathrooms.",
+                "paramaterByWhatWillBeFilter": "bathrooms"
+            },
+            {
+                "title": "Filter.list.type",
+                "type": "checkbox",
+                "viewType": "checkbox_with_label",
+                "needTranslation": false,
+                "paramaterByWhatWillBeFilter": "type"
+            }
+        ]
+    },
+    "favourites": {
+        "id": "favourites",
+        "generalWrapId": ".js-s3d__slideModule"
+    },
+    "plannings": {
+        "id": "plannings",
+        "generalWrapId": ".js-s3d__slideModule"
+    },
+    "panorama_view": {
+        "en": "https://apartment-tours.smartorange.com.ua/tour/nef-korukov-locations/"
+    },
+    "menu_tours_list": [
+        {
+            "title": {
+                "en": "Pool",
+                "uk": "Басейн"
+            },
+            "url": "https://apartment-tours.smartorange.com.ua/wp-json/wp/v2/get-tour-v2?id=7447"
+        },
+        {
+            "title": {
+                "en": "Reception",
+                "uk": "Реєстрація"
+            },
+            "url": "https://apartment-tours.smartorange.com.ua/wp-json/wp/v2/get-tour-v2?id=7461"
+        },
+        {
+            "title": {
+                "en": "Beach Walkway",
+                "uk": "Пляжна доріжка"
+            },
+            "url": "https://apartment-tours.smartorange.com.ua/wp-json/wp/v2/get-tour-v2?id=7812"
+        },
+        {
+        "title": {
+            "en": "GROUND FLOOR AMENITIES"
+        },
+        "url": "https://apartment-tours.smartorange.com.ua/en/wp-json/wp/v2/get-tour-v2?id=9249"
+        },
+        {
+        "title": {
+            "en": "6TH LEVEL AMENITIES"
+        },
+        "url": "https://apartment-tours.smartorange.com.ua/en/wp-json/wp/v2/get-tour-v2?id=9286"
+        }
+    ],
+    "pinsInfo": {
+        "video": {
+            "type": "iframe",
+            "position": "center",
+            "title": {
+                "en": "Rooftop",
+                "uk": "Rooftop"
+            },
+            "iframe": "https://lev.vexos.app/images-wp/v1 - LEV landing page video.mp4",
+            "description": {
+                "en": "Rooftop",
+                "uk": "Rooftop"
+            },
+            "img": "/s3d/images/rooftop-poster.jpg",
+            "filter_type": "arrow",
+            "FAQ": "Посилання 'iframe' автоматично буде розпізнавати в  якому тегу в попапі виводити інформацію, якщо це зображення - img, все інше - iframe",
+            "FAQ_2": "Якщо вказати тип text,  за координатами полігона буде виводитися текст, полігон має мати тільки дві точки"
+        },
+        "terrase": {
+            "type": "iframe",
+            "position": "center",
+            "title": {
+                "en": "Rooftop",
+                "uk": "Rooftop"
+            },
+            "iframe": "https://apartment-tours.smartorange.com.ua/tour/eden-terrace/",
+            "description": {
+                "en": "Rooftop",
+                "uk": "Rooftop"
+            },
+            "img": "/s3d/images/rooftop-poster.jpg",
+            "filter_type": "arrow",
+            "FAQ": "Посилання 'iframe' автоматично буде розпізнавати в  якому тегу в попапі виводити інформацію, якщо це зображення - img, все інше - iframe",
+            "FAQ_2": "Якщо вказати тип text,  за координатами полігона буде виводитися текст, полігон має мати тільки дві точки"
+        },
+        "image": {
+            "type": "image",
+            "position": "center",
+            "title": {
+                "en": "Rooftop",
+                "uk": "Rooftop"
+            },
+            "iframe": "",
+            "description": {
+                "en": "Rooftop",
+                "uk": "Rooftop"
+            },
+            "img": "/s3d/images/rooftop-poster.jpg",
+            "filter_type": "arrow",
+            "FAQ": "Посилання 'iframe' автоматично буде розпізнавати в  якому тегу в попапі виводити інформацію, якщо це зображення - img, все інше - iframe",
+            "FAQ_2": "Якщо вказати тип text,  за координатами полігона буде виводитися текст, полігон має мати тільки дві точки"
+        },
+        "parking_2": {
+            "type": "image",
+            "position": "center",
+            "title": {
+                "en": "Main build",
+                "uk": "Main build"
+            },
+            "images_for_slider": [
+                "https://images.unsplash.com/photo-1729932989806-9ba0cc0f3465?q=80&w=1175&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                "https://images.unsplash.com/photo-1610733374054-59454fe657cd?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            ],
+            "iframe": "",
+            "description": {
+                "en": "Main build",
+                "uk": "Main build"
+            },
+            "img": "https://images.unsplash.com/photo-1610733374054-59454fe657cd?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+            "filter_type": "arrow",
+            "FAQ": "Посилання 'iframe' автоматично буде розпізнавати в  якому тегу в попапі виводити інформацію, якщо це зображення - img, все інше - iframe",
+            "FAQ_2": "Якщо вказати тип text, за координатами полігона буде виводитися текст, полігон має мати тільки дві точки"
+        }
+    },
+    "audioAssistant": {
+        "needToInitialize": true,
+        "files": {
+            "flyby_1_outside_1": "/s3d/static/ElevenLabs_Text_to_Speech_audio.mp3",
+            "plannings": "/s3d/static/plannings.mp3"
+        }
+    },
+    "manager_info": {
+        "tel": "+1 805 781 1978",
+        "email": "jmeier@icloud.com",
+        "name": {
+            "en": "Janet Meier",
+            "uk": "Janet Meier"
+        },
+        "img": "/s3d/images/manager-img.png",
+        "img_2": "/s3d/images/image-portrait.png",
+        "position": {
+            "en": "Sales agent",
+            "uk": "Sales agent"
+        },
+        "socials": {
+            "telegram": "#",
+            "viber": "#",
+            "whatsapp": "#",
+            "youtube": "https://www.youtube.com/user/DoraPuig?app=desktop",
+            "twitter": "https://twitter.com/DoraPuig",
+            "tiktok": "#",
+            "facebook": "https://www.facebook.com/dora.puig",
+            "instagram": "https://www.instagram.com/dorapuig/"
+        }
+    },
+    "g_contacts": {
+        "global_number": "+38 067 263 22 22",
+        "email": "Twins.vn.ua@gmail.com",
+        "construction_department": {
+            "google_maps_link": "https://maps.app.goo.gl/GbYpDbfWFtDfFgZU",
+            "text": {
+                "en": "Vinnytsia, Keletska Street"
+            }
+        },
+        "sales_department": {
+            "google_maps_link": "https://maps.app.goo.gl/GbYpDbfWFtDfFgZUA",
+            "text": {
+                "en": "Vinnytsia, Magistratska Street, 82"
+            }
+        },
+        "working_hours": {
+            "weekdays": {
+                "en": "Monday - Friday: 09:00 - 20:00"
+            },
+            "weekends": {
+                "en": "Saturday - Sunday: Flexible schedule"
+            }
+        }
+    },
+    "g_contact_advantaged_list": [
+        {
+            "en": "Personalized Consultation",
+            "uk": "Персональна консультація"
+        }
+    ],
+    "social_media_links": {
+        "facebook": "https://www.facebook.com/dora.puig",
+        "instagram": "https://www.instagram.com/dorapuig/"
+    },
+    "form": {
+        "logo": "/s3d/images/mansion-big-logo.png",
+        "prefered_countries": [
+            "us"
+        ]
+    },
+    "map": {
+        "mapbox_access_token": "pk.eyJ1Ijoic29sb2RhaWV2IiwiYSI6ImNtbGdwbDI2azAwbmczZnNmMmZuZTJqOXYifQ.uREci5iUl5kurGYDL5m7Ug",
+        "default_coordinates": [
+            -80.1373,
+            25.7595
+        ],
+        "default_zoom": 0,
+        "markers": [
+            {
+                "type": "main",
+                "coordinates": [
+                    -80.145158235525,
+                    25.762631397366
+                ],
+                "title": "The Mansions on Fisher Island",
+                "description": "1007 Fisher Island Dr, Miami Beach, FL 33109",
+                "images": [
+                    "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=1200&q=80",
+                    "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=1200&q=80"
+                ]
+            }
+        ]
+    },
+    "project_google_map_location": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d17199.266200193822!2d-80.15217019576157!3d25.76005918764354!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d9b4f8c789a303%3A0xeec2607c3852bfd7!2zRmlzaGVyIElzbGFuZCwg0KTQu9C-0YDQuNC00LAgMzMxMDksINCh0L_QvtC70YPRh9C10L3RliDQqNGC0LDRgtC4INCQ0LzQtdGA0LjQutC4!5e1!3m2!1suk!2sua!4v1761297774459!5m2!1suk!2sua",
+    "markers": [
+        "commercial.svg",
+        "marker.svg",
+        "marker2.svg",
+        "parking.svg",
+        "playground.svg",
+        "shop.svg",
+        "street.svg",
+        "underground.svg",
+        "walking.svg"
+    ],
+    "unit_statuses": {
+        "0": {
+            "label": "Продано",
+            "color": "var(--s3d2-color-text-gray-200)",
+            "background": "var(--color-semantic-warning)"
+        },
+        "1": {
+            "label": "Свободно",
+            "color": "var(--s3d2-color-text-gray-200)",
+            "background": "var(--color-semantic-success)"
+        },
+        "2": {
+            "label": "Резерв",
+            "color": "var(--s3d2-color-text-gray-200)",
+            "background": "var(--color-semantic-warning)"
+        },
+        "3": {
+            "label": "Бронь",
+            "color": "var(--s3d2-color-text-gray-200)",
+            "background": "var(--color-semantic-warning)"
+        },
+        "4": {
+            "label": "Недоступно",
+            "color": "var(--s3d2-color-text-gray-200)",
+            "background": "var(--color-semantic-danger)"
+        },
+        "6": {
+            "label": "Заблокировано",
+            "color": "var(--s3d2-color-text-gray-200)",
+            "background": "var(--color-semantic-danger)"
+        }
+    },
+    "menu_tour_link": "https://apartment-tours.smartorange.com.ua/en/english-mension-fisher-island-lot7/?scene=0",
+    "paymentCalculator": {
+        "addons": [
+            {
+                "id": "parking",
+                "name": "Parking Space",
+                "desc": "Covered garage parking",
+                "price": 35000,
+                "checked": false,
+                "icon": "<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none'><path d='M4.5 6C3.66462 6 3.02543 6.55209 2.6709 7.14258C2.66327 7.15529 2.65588 7.16926 2.64941 7.18262L1.25 10.083L1.22656 10.1377C1.07635 10.5758 1.0001 11.0368 1 11.5V15.5C1 15.9134 1.14079 16.2968 1.42188 16.5781C1.70326 16.8595 2.08638 17 2.5 17H4.0498C4.28142 18.1411 5.29051 19 6.5 19C7.70949 19 8.71858 18.1411 8.9502 17H14.0498C14.2814 18.1411 15.2905 19 16.5 19C17.7095 19 18.7186 18.1411 18.9502 17H20.5C20.9136 17 21.2967 16.8595 21.5781 16.5781C21.8592 16.2968 22 15.9134 22 15.5V12.5C21.9995 11.358 21.1329 10.3741 20.1328 10.1182H20.1338C19.2241 9.86548 18.0908 9.5888 17.1895 9.37598C16.7384 9.26948 16.3436 9.17851 16.0615 9.11426C15.938 9.08613 15.8354 9.06292 15.7598 9.0459C15.7285 9.0124 15.6904 8.97166 15.6475 8.92578C15.5111 8.77999 15.3198 8.57547 15.1006 8.34375C14.6625 7.88061 14.1082 7.30156 13.6533 6.84668L13.6123 6.80957L13.3975 6.64746C12.8791 6.28038 12.2443 6 11.5 6H4.5ZM16.5 15C17.3281 15 17.9995 15.672 18 16.5C18 17.3284 17.3284 18 16.5 18C15.6716 18 15 17.3284 15 16.5C15.0005 15.672 15.6719 15 16.5 15ZM6.5 15C7.32812 15 7.99951 15.672 8 16.5C8 17.3284 7.32843 18 6.5 18C5.67157 18 5 17.3284 5 16.5C5.00049 15.672 5.67188 15 6.5 15ZM11.5 7C12.0415 7 12.5281 7.22819 12.9688 7.57617C13.4093 8.01754 13.9446 8.57733 14.374 9.03125C14.5917 9.2614 14.7825 9.46364 14.918 9.6084C14.9854 9.68049 15.0391 9.73949 15.0762 9.7793C15.0943 9.7988 15.1095 9.81387 15.1191 9.82422C15.1235 9.82893 15.1274 9.83329 15.1299 9.83594L15.1338 9.83984C15.2027 9.9141 15.2927 9.96626 15.3916 9.98828H15.3936C15.3948 9.98855 15.397 9.98967 15.3994 9.99023C15.4044 9.99136 15.4122 9.99297 15.4219 9.99512C15.4418 9.99958 15.4716 10.0061 15.5098 10.0146C15.5866 10.0319 15.6989 10.057 15.8389 10.0889C16.119 10.1527 16.5117 10.2428 16.96 10.3486C17.8584 10.5608 18.976 10.8348 19.8662 11.082L19.8789 11.085C20.4733 11.2336 20.9995 11.8472 21 12.5V15.5C21 15.686 20.9395 15.8024 20.8711 15.8711C20.8025 15.9397 20.6864 16 20.5 16H18.9502C18.7182 14.8593 17.7092 14 16.5 14C15.2908 14 14.2818 14.8593 14.0498 16H8.9502C8.71824 14.8593 7.70918 14 6.5 14C5.29082 14 4.28176 14.8593 4.0498 16H2.5C2.31362 16 2.19752 15.9397 2.12891 15.8711C2.06049 15.8024 2 15.686 2 15.5V11.5C2.0001 11.1554 2.0558 10.8121 2.16504 10.4854L3.53516 7.64551C3.78054 7.24347 4.1393 7 4.5 7H11.5Z' fill='#1A1E21'/></svg>"
+            },
+            {
+                "id": "storage",
+                "name": "Storage Unit",
+                "desc": "Private storage space",
+                "price": 15000,
+                "checked": false,
+                "icon": "<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none'><path d='M4 5.75V18.25L12 23L20 18.25V5.75L12 1L4 5.75ZM19 17.6807L12.5 21.54V10.7832L19 6.92383V17.6807ZM11.5 10.7842V21.54L5 17.6807V6.9248L11.5 10.7842ZM18.5312 6.04004L11.999 9.91797L5.46777 6.04004L12 2.16211L18.5312 6.04004Z' fill='#1A1E21'/></svg>"
+            },
+            {
+                "id": "smartHome",
+                "name": "Smart Home Package",
+                "desc": "Home automation system",
+                "price": 6000,
+                "checked": false,
+                "icon": "<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none'><path d='M8.42871 4.5C7.37331 4.5 6.50025 5.34179 6.5 6.40039V17.5996C6.5 18.6584 7.37316 19.5 8.42871 19.5H15.5713C16.6268 19.5 17.5 18.6584 17.5 17.5996V6.40039C17.4997 5.34179 16.6267 4.5 15.5713 4.5H8.42871ZM15.5713 5.5C16.0935 5.5 16.4997 5.91301 16.5 6.40039V17.5996C16.5 18.0872 16.0937 18.5 15.5713 18.5H8.42871C7.9063 18.5 7.5 18.0872 7.5 17.5996V6.40039C7.50025 5.91301 7.90647 5.5 8.42871 5.5H15.5713ZM12 15.7002C11.724 15.7002 11.5002 15.9243 11.5 16.2002C11.5001 16.4762 11.7239 16.7002 12 16.7002H12.0068C12.2829 16.7002 12.5067 16.4762 12.5068 16.2002C12.5066 15.9243 12.2828 15.7002 12.0068 15.7002H12Z' fill='#1A1E21'/></svg>"
+            }
+        ],
+        "incentives": [
+            {
+                "id": "earlyBuyer",
+                "name": "Early Buyer Discount",
+                "desc": "2% of Unit Price applied",
+                "percent": 2,
+                "checked": false,
+                "icon": "<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none'><path d='M12 3.5C7.30561 3.5 3.50005 7.30562 3.5 12C3.5 16.6944 7.30558 20.5 12 20.5C16.6944 20.5 20.5 16.6944 20.5 12C20.5 7.30562 16.6944 3.5 12 3.5ZM12 4.5C16.1421 4.5 19.5 7.85791 19.5 12C19.5 16.1421 16.1421 19.5 12 19.5C7.85786 19.5 4.5 16.1421 4.5 12C4.50005 7.85791 7.85789 4.5 12 4.5ZM12 6.7002C11.7239 6.7002 11.5 6.92409 11.5 7.2002V12C11.5 12.1894 11.607 12.3626 11.7764 12.4473L14.9766 14.0469C15.2236 14.1704 15.524 14.0702 15.6475 13.8232C15.7706 13.5763 15.6707 13.2758 15.4238 13.1523L12.5 11.6904V7.2002C12.5 6.92409 12.2761 6.7002 12 6.7002Z' fill='#1A1E21'/></svg>"
+            },
+            {
+                "id": "foreignBuyer",
+                "name": "Foreign Buyer Credit",
+                "desc": "0.5% credit applied",
+                "percent": 0.5,
+                "checked": false,
+                "icon": "<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none'><path d='M12 3.5C7.30573 3.5 3.50025 7.30579 3.5 12C3.5 16.6944 7.30558 20.5 12 20.5C16.6944 20.5 20.5 16.6944 20.5 12C20.4998 7.30579 16.6943 3.5 12 3.5ZM19.4814 12.5C19.2497 16.0195 16.5923 18.8759 13.1641 19.4102C14.6986 17.4295 15.5845 15.0153 15.6885 12.5H19.4814ZM8.31152 12.5C8.41548 15.0151 9.3006 17.4296 10.835 19.4102C7.40715 18.8755 4.75025 16.0191 4.51855 12.5H8.31152ZM14.6885 12.5C14.5763 14.99 13.6288 17.3702 12 19.2559C10.3712 17.3702 9.42372 14.99 9.31152 12.5H14.6885ZM13.1641 4.58887C16.5923 5.12301 19.2495 7.98066 19.4814 11.5H15.6885C15.5844 8.98444 14.699 6.56957 13.1641 4.58887ZM12 4.74316C13.6291 6.62883 14.5762 9.00985 14.6885 11.5H9.31152C9.42383 9.00985 10.3708 6.62883 12 4.74316ZM10.835 4.58887C9.30027 6.56948 8.41558 8.98464 8.31152 11.5H4.51855C4.75046 7.98099 7.40719 5.12339 10.835 4.58887Z' fill='#1A1E21'/></svg>"
+            }
+        ],
+        "closingCosts": {
+            "docStampsPercent": 0.7,
+            "titleInsurancePercent": 0.75,
+            "hoaCapitalContribution": 450,
+            "recordingFees": 200
+        },
+        "ownershipCosts": {
+            "propertyTaxPercent": 1.25,
+            "hoaFeesAnnual": 1800,
+            "insuranceAnnual": 4500
+        },
+        "mortgage": {
+            "downPaymentPercent": 20,
+            "downPaymentMin": 5,
+            "downPaymentMax": 90,
+            "interestRate": 6.5,
+            "interestRateMin": 3,
+            "interestRateMax": 12,
+            "loanTerm": 30,
+            "loanTermMin": 10,
+            "loanTermMax": 30
+        },
+        "timeline": {
+            "reservationDeposit": 25000,
+            "contractPercent": 20,
+            "groundbreakingPercent": 10,
+            "topOffPercent": 10,
+            "closingPercent": 60
+        },
+        "contacts": {
+            "phone": "+1 (305) 123-4567"
+        }
+    },
+    "video_view": "/s3d/images/full_1_prob4.mp4",
+    "currency_list": [],
+    "social_media_links_faq": "Якщо строчка пуста, то кнопка не буде відображатися"
+
+}

@@ -1,0 +1,1023 @@
+{
+    "project_name": "[Project name]",
+    "currency_label": "$",
+    "inquire_for_pricing": "Inquire for Pricing",
+    "currency_label_m2": "$t(currency_label) per $t(area_unit)",
+    "area_unit": "sq ft",
+    "unit_statuses": {
+        "0": "Sold",
+        "1": "Available",
+        "2": "Reserved",
+        "3": "Booked",
+        "4": "Inaccessible",
+        "6": "Blocked",
+        "1_tooltip": "Verified as of today. This status may change if another reservation is completed."
+    },
+    "intro": {
+        "discover_btn": "Discover",
+        "availability": "Available {{count}} residences",
+        "subtitle": "Explore $t(project_name) residences",
+        "amenities_tag": "Lifestyle",
+        "amenities_title_prefix": "World-Class",
+        "amenities_title_em": "Amenities",
+        "amenities_subtitle": "Every desire anticipated. Every comfort perfected. Six distinct amenity realms designed to elevate daily living to an art form.",
+        "amenities_discover_btn": "Discover More",
+        "demo_tag": "See It In Action",
+        "demo_title_prefix": "Explore",
+        "demo_title_em": "Vexos",
+        "demo_subtitle": "Watch how Vexos transforms the way you experience real estate. Click to explore the full project.",
+        "demo_cta_btn": "Explore residences →",
+        "neighborhood_tag": "Location",
+        "neighborhood_title_prefix": "The Art of",
+        "neighborhood_title_em": "Living Here",
+        "neighborhood_subtitle": "Steps from the best New York City has to offer — from world-class dining to pristine beachfront — every convenience is within reach.",
+        "neighborhood_walk_label": "Walk Score",
+        "neighborhood_bike_label": "Bike Score",
+        "developer_tag": "The Developer",
+        "developer_title_prefix": "Vexos",
+        "developer_title_em": "Development Group",
+        "developer_subtitle": "Since 1998, Vexos has pioneered ultra-luxury residential development across New York and the Caribbean, delivering $4.2B in world-class architecture.",
+        "developer_timeline_heading": "Construction Timeline",
+        "developer_portfolio_heading": "Signature Portfolio",
+        "developer_palette_heading": "Signature Material Palette",
+        "developer_milestone_in_progress": "In Progress",
+        "construction_tag": "Live Construction",
+        "construction_title": "Progress Report",
+        "construction_status_label": "CONSTRUCTION ACTIVE — LEVEL 14 OF 20",
+        "construction_overall_label": "Overall Completion",
+        "construction_updates_heading": "Latest Updates",
+        "construction_alerts_heading": "Get Construction Alerts",
+        "construction_email_placeholder": "your@email.com",
+        "construction_alert_btn": "Alert Me",
+        "construction_subscribed": "✓ You're subscribed to construction updates",
+        "lifestyle_tag": "AI Residence Matching",
+        "lifestyle_title": "Find Your Perfect Residence",
+        "lifestyle_subtitle": "Answer four questions. Our AI matches you to the residences that align with your lifestyle, investment goals, and vision.",
+        "lifestyle_thank_you_title": "Thank You for Your Answers!",
+        "lifestyle_lead_subtitle": "Leave your details and our team will prepare a personalized selection of residences based on your preferences.",
+        "lifestyle_label_first_name": "First Name",
+        "lifestyle_label_last_name": "Last Name",
+        "lifestyle_label_email": "Email",
+        "lifestyle_label_phone": "Phone",
+        "lifestyle_label_message": "Message (optional)",
+        "lifestyle_placeholder_first_name": "John",
+        "lifestyle_placeholder_last_name": "Doe",
+        "lifestyle_placeholder_email": "your@email.com",
+        "lifestyle_placeholder_phone": "+1 (000) 000-0000",
+        "lifestyle_placeholder_message": "Any additional details...",
+        "lifestyle_submit_btn": "Get My Personalized Selection",
+        "lifestyle_success_title": "Request Sent!",
+        "lifestyle_success_msg": "Our advisor will reach out within 24 hours with a curated selection tailored to your preferences.",
+        "lifestyle_reset_btn": "Retake Quiz",
+        "hero_scroll": "Scroll",
+        "register_or_call": "or call us directly",
+        "footer_get_directions": "Get Directions",
+        "footer_legal_disclaimers": "Legal disclaimers",
+        "pm_section_questions": "A Few Quick Questions",
+        "pm_section_questions_hint": "Help us tailor your presentation to what matters most to you.",
+        "pm_broker_q1": "Are you working with a broker?",
+        "pm_broker_q2": "Do you have an interested client?",
+        "pm_section_details": "Your Details",
+        "pm_submit": "Submit",
+        "pm_next": "Next",
+        "pm_sending": "Sending...",
+        "pm_leave_details": "Leave your details",
+        "pm_leave_details_sub": "Leave your personal details to get the Fact sheet",
+        "pm_title": "Schedule a Private Presentation",
+        "pm_sub": "In-person at our Sales Gallery or via video call.",
+        "pm_back": "Back",
+        "pm_showing_type": "Showing Type",
+        "pm_view_map": "View on Map",
+        "pm_select_date": "Select a Date",
+        "pm_select_time": "Select a Time",
+        "pm_add_guest": "Add a Guest",
+        "pm_add_btn": "+ Add",
+        "pm_confirm_btn": "Confirm Your Presentation",
+        "pm_confirmed_title": "You're Confirmed",
+        "pm_confirmed_line1": "Your private presentation has been scheduled.",
+        "pm_confirmed_line2": "Check your inbox for confirmation details.",
+        "pm_sum_title": "Presentation Summary",
+        "pm_sum_date": "Date",
+        "pm_sum_time": "Time",
+        "pm_confirm_fine": "A confirmation will be sent to your email. A specialist will reach out 24 hours before your presentation.",
+        "pm_add_calendar": "Add to Calendar",
+        "pm_keep_exploring": "Keep Exploring",
+        "pm_talk_now": "Looking to talk with an agent now?",
+        "pm_full_name": "Full Name *",
+        "pm_email": "Email Address *",
+        "pm_phone": "Phone Number *",
+        "pm_guest_name": "Guest Name",
+        "pm_guest_email": "Guest Email",
+        "pm_select_option": "Select an option",
+        "pm_broker_yes": "Yes",
+        "pm_broker_no": "No",
+        "pm_broker_am_broker": "I am a broker",
+        "pm_broker_active_client": "Yes, I have an active client",
+        "pm_broker_exploring": "Exploring on behalf of a client",
+        "pm_broker_previewing": "Just previewing the project",
+        "pm_budget_client": "What is your client's budget range?",
+        "pm_budget_personal": "What is your budget range?",
+        "pm_timeline_client": "What is your client's purchase timeline?",
+        "pm_timeline_personal": "What is your purchase timeline?",
+        "pm_budget_not_determined": "Not yet determined",
+        "pm_timeline_client_ready": "Client ready to purchase now",
+        "pm_timeline_3m": "Within 3 months",
+        "pm_timeline_6m": "Within 6 months",
+        "pm_timeline_exploratory": "Exploratory stage"
+    },
+    "calculator": {
+        "outstanding_balance": "Outstanding balance",
+        "title": "INSTALLMENT PLAN",
+        "area": "Apartment area",
+        "price": "Base price per sq ft",
+        "first": "Down payment",
+        "first_title_amount": "Down payment amount",
+        "term": "Installment period (months)",
+        "info_title": "If an installment term is chosen, a surcharge will be added to the base price:",
+        "info_1": "for 1 year – 6%/m²",
+        "info_2": "for 2 years – 12%/m²",
+        "info_3": "for 3 years – 18%/m²",
+        "month": "Monthly payment",
+        "all": "Total apartment cost (approx.)",
+        "info_4": "Our manager will provide you with more detailed information",
+        "info_5": "+$ 2 000 m²",
+        "info_5_title": "If the down payment is between 30% and 50%, the following is added to the base price:",
+        "form-title": "LET’S TALK",
+        "form-description": "Discover all details at our sales office",
+        "form-ok": "Your message has been sent. The manager will contact you shortly.",
+        "thank-you": "Thank you for your inquiry!",
+        "close": "Close",
+        "name": "Your name:*",
+        "phone": "Your phone:*",
+        "email": "Your email:*",
+        "comment": "Comment:",
+        "button": "Send message",
+        "enter-comment": "Enter your comment",
+        "enter-name": "Enter your name"
+    },
+    "error": {
+        "pdf": "To view the content of the PDF, please change your privacy settings: Go to Settings -> Safari -> Block Pop-ups and turn it off.",
+        "open_pdf": "Open PDF"
+    },
+    "floor_list": {
+        "build": "Build {{build}}",
+        "section": "Section {{section}}"
+    },
+    "infoBox": {
+        "sold": "All residences are sold",
+        "sold_short": "Sold",
+        "flatSold": "Residence sold",
+        "flatClosed": "Sales are not open",
+        "freeObjects": "Available",
+        "notAvailable": "Sold",
+        "price_m2_from": "Price per $t(area_unit):",
+        "from_price": "from {{currency}} {{text}}",
+        "price_from": "Price:",
+        "reviewFlat": "Explore property",
+        "buildReview": "View house",
+        "review": "Review",
+        "finishDate": "Delivery time:",
+        "filter_results": "Filtered {{count}} Residences",
+        "infrastructure_button_iframe": "Explore tour",
+        "infrastructure_button_image": "Explore photo",
+        "infrastructure_button_video": "Explore video",
+        "general": {
+            "button_titles": {
+                "queue": "Explore the Queue",
+                "villa": "Explore villa",
+                "house": "Explore house"
+            }
+        },
+        "freeObjects_short": "AVAIL."
+    },
+    "title": {
+        "genplan": "Masterplan",
+        "flyby_1_outside": "Build 1",
+        "favourites": "Favourites",
+        "plannings": "Plannings"
+    },
+    "load": {
+        "loading-text": "Loading",
+        "loading-text-wait": "Wait a little..."
+    },
+    "menu": {
+        "menu-title": "Menu",
+        "nav": {
+            "1": {
+                "nav-title": "Name",
+                "nav-subtitle": {
+                    "1": "Main",
+                    "2": "About us",
+                    "3": "Residences",
+                    "4": "Gallery",
+                    "5": "Name"
+                }
+            },
+            "2": {
+                "nav-title": "Name",
+                "nav-subtitle": {
+                    "1": "Parking",
+                    "2": "Infrastructure",
+                    "3": "Documents",
+                    "4": "Construction progress",
+                    "5": "News and promotions",
+                    "6": "Contacts"
+                }
+            }
+        }
+    },
+    "ctr": {
+        "nav": {
+            "title": "Menu 3D",
+            "genplan": "Master Plan",
+            "navigation": "Navigation",
+            "tooltip_1": "Build 1",
+            "tooltip_2": "Build 2",
+            "flyby": "Build",
+            "flyby_1_outside": "Master Plan",
+            "flyby_2_outside": "Build 2",
+            "flyby_1_inside": "Build 1",
+            "flyby_2_inside": "Build 2",
+            "plannings": "Plannings",
+            "level": "Level",
+            "floor": "Floor plan",
+            "floor_plans": "Floor plans",
+            "flat": "Residence",
+            "functions": "Functions",
+            "property": "Property",
+            "flat_shot": "Apartments",
+            "back": "Back",
+            "menu": "Menu",
+            "callback": "Inquire Now",
+            "intro": "Intro",
+            "plannings_availability": "Availability",
+            "home": "Home",
+            "masterplan": "Building Overview",
+            "360_orbit": "360 Orbit",
+            "availability": "Availability",
+            "fisher_island": "Master Plan",
+            "mansion": "Mansion",
+            "gallery": "Gallery",
+            "share": "Share",
+            "voice_assistant": "Voice Assistant",
+            "fullscreen": "Full screen"
+        },
+        "share": {
+            "link-copied": "Link copied"
+        },
+        "flybysidechooser": {
+            "outside": "External facade",
+            "inside": "Internal facade"
+        },
+        "menu": {
+            "compass": {
+                "south": "S",
+                "west": "W",
+                "east": "E",
+                "north": "N"
+            },
+            "btn": {
+                "infrastructure": "Infrastructure",
+                "filter": "Filter",
+                "chooseOfApartment": "Unit",
+                "chooseOfFloor": "Level",
+                "repeatHelp": "?"
+            },
+            "hightlightInfrastructure": "Overlay",
+            "build_progress": "Construction progress",
+            "on_the_map": "Location on the map",
+            "on_the_build": "Residences layouts",
+            "callbackFormCall": "Contact the manager"
+        }
+    },
+    "Helper": {
+        "slide-0--title": "Hold and rotate",
+        "slide-1--title": "Filter",
+        "slide-2--title": "Floors or Residences",
+        "slide-3--title": "Use navigation",
+        "title1": "Navigation",
+        "description1": "You can rotate 3D model",
+        "title2": "Instrumens",
+        "description2": "Tools for interacting with the 3D model",
+        "title3": "Filter",
+        "description3": "You can filtered for your parameters",
+        "title4": "Compare",
+        "description5": "You can add plannings to compare",
+        "close": "Skip training",
+        "next": "Next",
+        "gotIt": "Got it!"
+    },
+    "Filter": {
+        "title": "Refine Your Search",
+        "data_changed": "Parameters changed",
+        "list": {
+            "type": "Type",
+            "rooms": "BR",
+            "bathrooms": "BA",
+            "area": "Area",
+            "area_unit": "$t(area_unit)",
+            "price": "Price",
+            "status": "Status",
+            "floor": "Floor",
+            "favourite--add": "Select",
+            "parking_spots": "Parking spots"
+        },
+        "range": {
+            "floor": "Floor",
+            "area": "Size",
+            "price": "Price",
+            "price_m2": "Price per $t(area_unit)",
+            "area_unit": "$t(area_unit)",
+            "price_unit": "$t(currency_label)"
+        },
+        "checkboxes": {
+            "rooms": "Bedrooms",
+            "bathrooms": "Bathrooms",
+            "build": "Build",
+            "type": "Type"
+        },
+        "reset": "Reset filters",
+        "apply": "Apply",
+        "hide": "Hidden filters",
+        "show": "Show filters",
+        "found": "Found",
+        "from": "with",
+        "to": "to",
+        "not-marked-message": "This premise is not marked",
+        "openFilter": "Open filter",
+        "enterUnitNumber": "Enter unit number",
+        "Search by number": "Search by number"
+    },
+    "Flat": {
+        "calculator": "Calculator",
+        "name": "Apartment",
+        "explication": "Explication",
+        "gallery": "Gallery",
+        "virtual_tour": "ROOM TOUR",
+        "floor_plan": "Floor plan",
+        "other_flats_title": "This Residence, but on other floors",
+        "doc_title": "Documentation",
+        "financial_terms_title": "financing terms",
+        "construction_title": "Construction progress",
+        "discount": "Discount",
+        "floor": "floor",
+        "bathroom": "bathroom",
+        "bedrooms": "bedrooms",
+        "beds": "Beds",
+        "baths": "Baths",
+        "garage": "garage",
+        "pools": "pools",
+        "from_window_view": "360 views",
+        "scroll": "Scroll",
+        "see_all_photos": "See all {{count}} photos",
+        "documentation": {
+            "download": "Download"
+        },
+        "explication_data": {
+            "floor_1": "Ground floor",
+            "floor_2": "1st floor",
+            "floor_3": "2nd floor",
+            "floor_4": "Roof",
+            "floor_5": "Top floor",
+            "open_full_plan": "VIEW AS PDF",
+            "tips": "The PDF includes detailed floor plans, dimensions, and specifications for each level."
+        },
+        "floor_planning": "Floorplan & specs",
+        "change_floor": "Change floor:",
+        "same_apartment_type": "Available residences",
+        "same_apartment_type_subtitle": "Availability and pricing may change based on demand.",
+        "same_apartment_type_tips": "Explore currently available residences with up-to-date pricing and layouts.",
+        "buttons": {
+            "with": "3D",
+            "without": "2D",
+            "gallery_btn": "Gallery",
+            "showIn3d": "ON 3D",
+            "view": "View",
+            "windowView": "From window",
+            "compare": "Compare",
+            "addedToCompare": "Added",
+            "addedToCompare_mob": "In compare",
+            "pdf": "PDF",
+            "3dTour": "3D tour",
+            "callback--1": "Contact the manager",
+            "callback--2": "Book an residence",
+            "planning2d": "2D planning",
+            "planning3d": "3D planning",
+            "furnished": "Furnished",
+            "video": "Watch video report"
+        },
+        "timer": {
+            "timer-text": "There is still time to book at this price"
+        },
+        "information": {
+            "title": "Information",
+            "sale": "Status",
+            "build": "House",
+            "number": "Number",
+            "area": "Area",
+            "allArea": "Total area",
+            "life_area": "Living area",
+            "area_unit": "$t(area_unit)",
+            "rooms": "Bedrooms",
+            "rooms_R": "R",
+            "floor": "Floor",
+            "price": "Price",
+            "priceText": " $t(currency_label)",
+            "type": "Type",
+            "section": "Section",
+            "price_m2": "Price $t(area_unit)",
+            "per": "per",
+            "priceHistory": "Price dynamic",
+            "floor_n_desktop": "Floor number",
+            "floor_n_mobile": "Floor №",
+            "viewPlanning": "View Planning",
+            "exterior_area": "Exterior area"
+        },
+        "layout": "Residence overview",
+        "goToFloor": "Floor plate",
+        "flatPlan": "Residence plan",
+        "goToFlat": "Explore property",
+        "hero": {
+            "title": "ATHOS",
+            "subtitle": "Villa",
+            "description": "OUR NEW PROJECT IS IN THE UPSCALE SOUTH MIAMI AREA, IN THE SCENIC HIGH PINES NEIGHBORHOOD, RIGHT IN THE HEART OF CORAL GABLES. THIS AREA IS KNOWN FOR ITS TOP-RATED SCHOOLS AND EXCEPTIONAL QUALITY OF LIFE. "
+        },
+        "faq": {
+            "faqTitle": "FAQ",
+            "faq_question": {
+                "1": "What is the price of the residence?"
+            },
+            "faq_answer": {
+                "1": "The price of the residence is"
+            }
+        },
+        "exterior": {
+            "exteriorTitle": "EXTERIOR OF THE VILLA",
+            "exteriorItemTitle": {
+                "1": "SUNRISE VIEWS: COASTAL LIVING REDEFINED:",
+                "2": "EXCLUSIVE COASTAL RETREATS: YOUR SANCTUARY AWAITS",
+                "3": "OCEANFRONT ELEGANCE: MASTER SUITES WITH VIEWS"
+            },
+            "exteriorItemDescription": {
+                "1": "Wake up to breathtaking sunrise views from your private terrace. Each villa offers an unparalleled vista of the sea, ensuring every morning is spectacular.",
+                "2": "Find your sanctuary in our exclusive coastal retreats. Villas Dumas offers a unique lifestyle with panoramic terraces, chic interiors, and seamless indoor-outdoor living spaces.",
+                "3": "Wake up to the ocean at your doorstep. Our master suites offer stunning sea views, blending luxury with the beauty of nature for an unmatched living experience."
+            },
+            "exteriorContactButton": "Contact the manager"
+        },
+        "manager": {
+            "call_to_action": "Call or message for quick assistance.",
+            "schedule": "Schedule a private consultation with your sales advisor."
+        },
+        "contactUs": {
+            "form_title": "LET'S TALK",
+            "form_description": "Discover all details at our sales office",
+            "contacts_title": "GET IN TOUCH",
+            "contacts_description": "Stay connected — choose your way",
+            "general_title": "CONTACTS",
+            "phone": "Contact phone:",
+            "email": "Our email:",
+            "social": "SOCIAL MEDIA:",
+            "working_hours": {
+                "title": "WORKING HOURS",
+                "weekdays": "Monday - Friday: 09:00 - 20:00",
+                "weekends": "Saturday - Sunday: Flexible schedule"
+            },
+            "departmentTitle": {
+                "1": "Sales Department",
+                "2": "Construction:"
+            },
+            "departmentAddress": {
+                "1": "Vinnytsia, Magistratska Street, 82",
+                "2": "Vinnytsia, Keletska Street"
+            },
+            "departmentAddressLink": "OPEN ON GOOGLE MAPS",
+            "introTitle": "You Don’t Want to Miss This!",
+            "introDescription": "Get exclusive industry news delivered straight to your inbox.",
+            "contactManagerName": "Alex Smith",
+            "contactManagerPosition": "Sales Manager",
+            "contactManagerEmailTitle": "Email:",
+            "ourAdvantages": "ENVISIONING YOURSELF <br/>IN ONE OF OUR RESIDENCES?",
+            "contactAdvantagesItem": {
+                "1": "Personalized Consultation",
+                "2": "Customization Options",
+                "3": "Financing Solutions",
+                "4": "Interior Design Consultation",
+                "5": "Rental Potential"
+            },
+            "contactButton": "CONTACT US TODAY",
+            "bookButton": "Book a meeting"
+        },
+        "virtual_tour_open": "Explore tour",
+        "virtual_tour_close": "Pause",
+        "share": "Share",
+        "brands": {
+            "title": "Specifications",
+            "subtitle": "BRANDS INCLUDED IN YOUR HOME",
+            "description": "Welcome homes are made by way of classic, tried-and-true, stick-built construction. Our homes are not 'modular' homes, nor are they prefabricated; they're built on site. Below, you can find a general overview of the components of the Katona.",
+            "tips": "All specifications are provided for transparency and reference."
+        },
+        "payment": {
+            "title": "Reservation & construction timeline",
+            "description": "Step-by-step timeline showing how the purchase and construction progress over time.",
+            "end_text": "Your sales agent will guide you through each stage.",
+            "tips": "This timeline illustrates key stages of the purchase and construction progress, including payment milestones."
+        },
+        "panorama": {
+            "tips": "View quality and surroundings are key factors in long-term value and rental demand.",
+            "title": "Panorama",
+            "description": "Explore real 360° views from different floors and orientations"
+        },
+        "video": {
+            "tips": "Video highlights the atmosphere and character of the surrounding area.",
+            "title": "Experience the atmosphere in motion",
+            "description": "Experience the atmosphere in motion"
+        },
+        "materials": {
+            "title": "Features & Materials",
+            "subtitle": "Explore finishes, textures, and materials used throughout the residence.",
+            "tips": "Materials shown here represent selected finishes used across the residence. Specifics applications may vary  by unit.",
+            "card_info": "Images are shown at real scale to help better understand texture and surface feel.",
+            "watch_video": "Watch video",
+            "real_scale": {
+                "title": "See in real scale",
+                "tips": "Images are shown at real scale to help better understand texture and surface feel."
+            },
+            "popup": {
+                "lear_more": "Lear more"
+            }
+        },
+        "location": {
+            "title": "Location",
+            "subtitle": "Everything you need — just minutes away",
+            "tips": "This map highlights key destination and approximate travel times from the residence."
+        },
+        "tour": {
+            "title": "Immersive 3D Walkthrough",
+            "subtitle": "Navigate through the apartment in real scale — move freely between rooms, interiors, and outdoor spaces.",
+            "tips": "This interactive 3D walkthrough allows you to explore the apartment, terrace, and surrounding spaces in real scale before making a decision."
+        }
+    },
+    "Floor": {
+        "title-1": "",
+        "changeFloor--": "Change floor:",
+        "title-2": "floor",
+        "title-3": "level",
+        "number_rooms": "Number of Bedrooms",
+        "apps_from": "Residences from",
+        "information": {
+            "title": "Information",
+            "build": "Build",
+            "floor": "Floor",
+            "section": "Section",
+            "price_m2_from": "From $t(currency_label) per $t(area_unit)",
+            "all-flats": "Total residences",
+            "free-flats": "Available",
+            "free-flats--": "Available:",
+            "from": "From",
+            "per_m2": "per $t(area_unit)",
+            "reviewFloor": "Explore floor plan"
+        },
+        "filter": {
+            "1": "1 bedroom",
+            "2": "2 bedrooms",
+            "3": "3 bedrooms",
+            "4": "4 bedrooms",
+            "5": "5 bedrooms",
+            "all": "All rooms",
+            "title-mob": "Bedrooms"
+        },
+        "floor-list": "floors",
+        "goToFloor": "Go to floor"
+    },
+    "Plannings": {
+        "found": "Found",
+        "found--from": "from",
+        "found--with": "with",
+        "found-flats": "flats",
+        "notFound": "But look at these residences",
+        "toggle-title": "Layouts",
+        "toggle-title-btn-cards": "Cards",
+        "toggle-title-btn-list": "List",
+        "toggle-title222": "tytle"
+    },
+    "favourite--title": "Compare",
+    "favourite--added_one": "Compare (added <span class=\"js-s3d__fv-count\"></span> residence)",
+    "favourite--added_other": "Compare (added <span class=\"js-s3d__fv-count\"></span> residences)",
+    "favourite--added-mobile_one": "Compare (added <span class=\"js-s3d__fv-count\"></span>)",
+    "favourite--added-mobile_other": "Compare (added <span class=\"js-s3d__fv-count\"></span>)",
+    "favourite--apartments": "Residences",
+    "favourite--add": "Select",
+    "favourite--empty-title": "Nothing found to compare",
+    "favourite--empty-text": "Choose layouts and add them to the comparison list",
+    "favourite--empty-button": "View Residences",
+    "favourite--show-differences": "only differences",
+    "card--link": "Read more",
+    "card--add_to_compare": "Add to compare",
+    "card--has-vr": "VR tour available",
+    "PopupFlyby": {
+        "title": "Residence",
+        "description": "Planning is in another building. To view it on a 3D model, you need to switch to another block.",
+        "btn": "Change the angle"
+    },
+    "Error-popup": {
+        "title": "An error has occurred",
+        "translate-info": "You will be redirected to the 3D $t(project_name) via",
+        "link": "To the main",
+        "messages": {
+            "not-find-data": "expected data not received",
+            "not-all-required-data-received": "not received all the necessary data",
+            "invalid-url": "incorrect data in url",
+            "failed-request": "failed to load data",
+            "network-error": "network error",
+            "application-error": "application error",
+            "unknown-error": "Unknown error"
+        }
+    },
+    "Send-error-popup": {
+        "success": "error data successfully sent to technical support specialists",
+        "failed": "error data not saved, please notify technical support"
+    },
+    "slider_popup": {
+        "227": "Type MasterFly",
+        "228": "Type 5BR AB",
+        "229": "Type 4BR AB",
+        "230": "Type 4BR AB",
+        "231": "Type 4BR KS",
+        "232": "Type 4BR KS",
+        "233": "Type 4BR SJ",
+        "234": "Type 4BR SJ",
+        "235": "Type 5BR JM",
+        "236": "Type 5BR JM",
+        "239": "Type 5BR KS",
+        "240": "Type 5BR KS",
+        "241": "Type 5BR SJ",
+        "242": "Type 5BR SJ",
+        "default": "Villa"
+    },
+    "builds": {
+        "1": "A",
+        "2": "B",
+        "3": "C",
+        "4": "D",
+        "5": "E"
+    },
+    "rooms": {
+        "1": "1 bedroom",
+        "2": "2 bedrooms",
+        "3": "3 bedrooms",
+        "4": "4 bedrooms",
+        "5": "5 bedrooms"
+    },
+    "rooms-abbreviation": {
+        "1": "1 BR",
+        "2": "2 BR",
+        "3": "3 BR",
+        "4": "4 BR",
+        "5": "5 BR"
+    },
+    "sales": {
+        "0": "Sold",
+        "1": "Available",
+        "2": "Reserved",
+        "3": "Not available",
+        "4": "Sold"
+    },
+    "pins": {
+        "park_trc": "Shop",
+        "video": "Guest parking",
+        "zone": "Guest parking",
+        "walking_zone": "Walking area",
+        "shop_1": "Food store",
+        "playground_playground1": "Playground",
+        "shop_coffee": "Coffee shop",
+        "parking_underground": "Underground parking",
+        "commercial_zone": "Commercial premises",
+        "street_zamarstynivska": "str. Zamarstynivska",
+        "street_shidna": "str. Shidna",
+        "street_kvitova": "str. Kvitova",
+        "tennis_court_description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla nec purus feugiat, vestibulum ligula at, malesuada magna. Nulla nec purus feugiat, vestibulum ligula at, malesuada magna."
+    },
+    "loader": {
+        "load": "Loading preview",
+        "wait_a_little": "Wait a little...",
+        "rotate_warning": "Please keep the phone upright."
+    },
+    "currencies": {
+        "USD": "$",
+        "UAH": "₴",
+        "EUR": "€"
+    },
+    "Dropdown": {
+        "title": "Navigation"
+    },
+    "tutorial": {
+        "step_nav": "Navigation",
+        "step_nav_description": "You can rotate 3D model",
+        "step_interact": "Instruments",
+        "step_interact_description": "Tools for interacting with the 3D model",
+        "ster_filter": "Filter",
+        "ster_filter_description": "You can filtered for your parameters",
+        "step_compare": "Compare",
+        "step_compare_description": "You can add plannings to compare",
+        "step_share": "Share",
+        "step_share_description": "You can copy link to the model",
+        "step_fullscreen": "Fullscreen mode",
+        "step_fullscreen_description": "You can enjoy fullscreen experience using this mode"
+    },
+    "monthes": {
+        "January": "January",
+        "February": "February",
+        "March": "March",
+        "April": "April",
+        "May": "May",
+        "June": "June",
+        "July": "July",
+        "August": "August",
+        "September": "September",
+        "October": "October",
+        "November": "November",
+        "December": "December"
+    },
+    "from": "from",
+    "touchModePopup": {
+        "title": "A touch screen is detected on your device. Please choose the mode of interaction with the module:",
+        "mouse": "Mouse",
+        "touch": "Touch screen",
+        "changeMode": "Change mode to: {{mode}}"
+    },
+    "pdf_error": "Something went wrong...",
+    "pdf_download": "Download",
+    "pdf_ready": "Your PDF is ready",
+    "pdf_preparing": "Preparing...",
+    "SuccessFormPopup": {
+        "title": "Thank you — we're on it!",
+        "subtitle": {
+            "1": "Your request is in good hands.",
+            "2": "We'll make sure your next space feels just right."
+        },
+        "button": "Close message",
+        "text": "We've already started preparing everything needed to make your journey to a new space smooth and exciting."
+    },
+    "asideMenu": {
+        "home": "Home",
+        "building_overview": "Masterplan",
+        "availability": "Availability",
+        "tours": "Tours",
+        "video": "Video",
+        "brochure": "Brochure",
+        "location": "Location",
+        "contact": "Contact"
+    },
+    "infobox": {
+        "available": "Available"
+    },
+    "audioGuide": {
+        "play": "Play",
+        "repeat": "Repeat",
+        "turn_off": "Turn off"
+    },
+    "SmartoTours": {
+        "title": "Virtual tour",
+        "floor": "Floor",
+        "Go to": "Go to",
+        "fullscreen": "Fullscreen",
+        "floor_show_or_hide": "Show/Hide floor plan",
+        "menu": "Menu",
+        "use_gyroscope": "Use accelerometer",
+        "toggle_accelerometer": "Toggle accelerometer",
+        "disable_gyroscope": "Disable accelerometer",
+        "use_camera": "Use camera",
+        "motion_view": "Motion view",
+        "use_phone_motion": "Move your phone to explore"
+    },
+    "Flyby": {
+        "mobile_scale_title_block": {
+            "title_1": "Welcome to The Spinhouse!",
+            "title_2": "Zoom & Rotate!"
+        }
+    },
+    "Reservation": {
+        "reservationPopup": {
+            "Step": "Step",
+            "Success": "Success",
+            "of": "of",
+            "descr": {
+                "1": " Tell Us About You",
+                "2": " Reservation Agreement",
+                "3": " Escrow deposit payment",
+                "4": "We’ll take it from here."
+            }
+        }
+    },
+    "PaymentCalculator": {
+        "addons_title": "Add-ons & Upgrades",
+        "incentives_title": "Developer Incentives",
+        "closing_title": "Estimated Closing Costs",
+        "closing_stamps": "Documentary Stamps",
+        "closing_insurance": "Title Insurance",
+        "closing_hoa": "HOA Capital Contribution",
+        "closing_recording": "Recording Fees",
+        "closing_total": "TOTAL CLOSING COSTS",
+        "annual_title": "Annual Ownership Costs",
+        "annual_taxes": "Property Taxes",
+        "annual_hoa": "HOA Fees",
+        "annual_insurance": "Insurance",
+        "annual_total": "TOTAL ANNUAL COST",
+        "monthly_non_mortgage": "MONTHLY (NON-MORTGAGE)",
+        "mortgage_title": "Mortgage Calculator",
+        "mortgage_down": "Down Payment",
+        "mortgage_interest": "Interest Rate",
+        "mortgage_term": "Loan Term",
+        "mortgage_loan": "Loan Amount",
+        "mortgage_pi": "Principal & Interest",
+        "mortgage_total": "TOTAL MONTHLY PAYMENT",
+        "timeline_title": "Purchase Timeline & Payment Schedule",
+        "timeline_reserve": "Reserve Unit",
+        "timeline_reserve_desc": "Submit refundable deposit to hold your unit",
+        "timeline_contract": "Contract & ID Verification",
+        "timeline_contract_desc": "Sign via DocuSign with ID verification<br>{{percent}}% Due at contract",
+        "timeline_groundbreaking": "Groundbreaking",
+        "timeline_groundbreaking_desc": "{{percent}}% Due at groundbreaking",
+        "timeline_topoff": "Top Off",
+        "timeline_topoff_desc": "{{percent}}% Due at Top Off stage",
+        "timeline_closing": "Closing",
+        "timeline_closing_desc": "Final walkthrough, title company, receive keys<br>{{percent}}% Balance Due at closing",
+        "timeline_total": "TOTAL PURCHASE PRICE",
+        "summary_title": "TOTAL PURCHASE PRICE",
+        "summary_base": "Base Price",
+        "summary_monthly": "Monthly Payment",
+        "summary_with": "with",
+        "summary_down": "down",
+        "summary_reserve": "Reservation Deposit",
+        "summary_reserve_desc": "Fully refundable. Applied toward purchase price.",
+        "summary_btn": "Reserve this Unit",
+        "summary_contact": "Have questions?",
+        "Settings": {
+            "parking": "Parking Space",
+            "parking_desc": "Covered garage parking",
+            "storage": "Storage Unit",
+            "storage_desc": "Private storage space",
+            "smartHome": "Smart Home Package",
+            "smartHome_desc": "Home automation system",
+            "earlyBuyer": "Early Buyer Discount",
+            "earlyBuyer_desc": "2% of Unit Price applied",
+            "foreignBuyer": "Foreign Buyer Credit",
+            "foreignBuyer_desc": "0.5% credit applied"
+        }
+    },
+    "Amenities": {
+        "title": "AMENITIES",
+        "subtitle": "Shared spaces designed for comfort, relaxation, and everyday living.",
+        "see_all_photos": "See all {{count}} photos",
+        "tips": "Designed as an extension of private living, not just common areas.",
+        "learn_more": "LEARN MORE"
+    },
+    "Map": {
+        "location": {
+            "title": "Location",
+            "subtitle": "Explore the surroundings",
+            "tips": "Click on markers to see details",
+            "showFilter": "EXPLORE THE NEIGHBORHOOD",
+            "closeFilter": "Close filter",
+            "enableZoom": "Click to Zoom",
+            "disableZoom": "Stop Zoom",
+            "reCenter": "Re-center",
+            "filterButton": "Filter categories",
+            "noPhotos": "No photos available",
+            "walking": "Walking",
+            "driving": "Driving",
+            "transit": "Transit",
+            "cycling": "Cycling",
+            "driveRoute": "Drive Along Route",
+            "stopRoute": "Stop Route",
+            "openInGoogleMaps": "Open in Google Maps",
+            "minutes": "mins",
+            "hours": "h",
+            "type": {
+                "main": "Main location",
+                "poi": "Point of interest",
+                "club": "Club",
+                "terminal": "Terminal",
+                "parking": "Parking",
+                "shop": "Shopping",
+                "walking": "Walking Area",
+                "entertainment": "Entertainment",
+                "underground": "Metro",
+                "street": "Street",
+                "sport": "Golf Courses",
+                "ports": "Airports & Ports",
+                "marinas": "Marinas",
+                "school": "Schools",
+                "lake": "Parks / Nature"
+            }
+        }
+    },
+    "aiChat": {
+        "welcome": "Hello, how can I help you?",
+        "disclaimer": "AI can make mistakes.",
+        "inputPlaceholder": "Type your message...",
+        "starters": {
+            "budget": "Find by budget",
+            "twoBedroom": "2-bedroom apartments",
+            "aboutComplex": "Tell me about this complex",
+            "contactManager": "Contact manager"
+        },
+        "errors": {
+            "unavailable": "Sorry, I am temporarily unavailable. Please try again later.",
+            "generic": "Sorry, an error occurred. Please try again.",
+            "retry": "Try again",
+            "rateLimited": "You are sending messages a little too fast — give me a minute and try again.",
+            "unavailableWithContact": "The assistant is unavailable right now. You can reach our manager at {contact}.",
+            "badAnswer": "I got confused answering that. Could you rephrase it?",
+            "network": "Connection lost. Check your internet and try again."
+        },
+        "feedback": {
+            "dislikePrompt": "Sorry to hear that. What didn't you like? (optional)",
+            "placeholder": "Tell us more...",
+            "skip": "Skip",
+            "send": "Send",
+            "like": "Helpful answer",
+            "dislike": "Unhelpful answer"
+        },
+        "tooltip": {
+            "enteredFlat": "You entered apartment {number}",
+            "viewingList": "You are viewing the list of apartments",
+            "explore": "Explore",
+            "dismiss": "Dismiss tip"
+        },
+        "questions": {
+            "flatOverview": "Overview of apartment {number}",
+            "complexOverview": "Overview of apartments in this complex"
+        },
+        "status": {
+            "showingSome": "Showing {shown} of {total} matching apartments here.",
+            "linkCopied": "Link copied",
+            "linkCopyFailed": "Could not copy the link"
+        },
+        "mic": {
+            "denied": "No access to microphone. Allow access in your browser settings."
+        },
+        "leadForm": {
+            "name": "Your name",
+            "namePlaceholder": "Name",
+            "phone": "Your phone",
+            "phonePlaceholder": "Phone",
+            "submit": "Send",
+            "sending": "Sending…",
+            "note": "This does not obligate you to buy anything.",
+            "success": "Thank you! Our manager will get in touch shortly.",
+            "error": "Could not send that. Please try again.",
+            "rateLimited": "Too many attempts. Please try again in a minute.",
+            "network": "Connection lost. Check your internet and try again.",
+            "nameRequired": "Please tell me your name",
+            "phoneRequired": "Please enter a phone number we can reach you on"
+        },
+        "buttons": {
+            "location": "Location",
+            "gallery": "Gallery",
+            "brands": "Brands list",
+            "materials": "Features & Materials",
+            "showOnMasterplan": "Show on masterplan",
+            "showFloorsOnMasterplan": "Show floors on masterplan",
+            "showFloorOnMasterplan": "Show floor on masterplan",
+            "masterplan": "Masterplan",
+            "exploreFloorPlan": "Explore floor plan",
+            "exploreApartments": "Explore apartments",
+            "exploreApartmentsList": "Explore apartments list",
+            "exploreApartment": "Explore apartment",
+            "allApartments": "All {count} apartments",
+            "apartmentsList": "Apartments list",
+            "visitFloor": "Visit floor",
+            "visitFloorPage": "Visit floor page",
+            "viewMainPage": "View main page",
+            "addToCompare": "Add flat to compare",
+            "openTour": "Open tour",
+            "openNamedTour": "Open {title}",
+            "exploreNamed": "Explore {title}",
+            "viewLocationOnMap": "View location on map",
+            "viewBrochure": "View brochure",
+            "contactUs": "Contact us",
+            "bookTour": "Book a private tour",
+            "scheduleCall": "Schedule a call",
+            "sendDocuments": "Send me documents",
+            "vipList": "Join VIP list",
+            "moveLeft": "Move left",
+            "moveRight": "Move right",
+            "shareLink": "Send myself the link"
+        },
+        "followups": {
+            "cheaper": "Show cheaper options",
+            "higherFloor": "Higher floor",
+            "resetFilters": "Reset the filters",
+            "whatsNearby": "What's nearby?",
+            "showOnMasterplan": "Show it on the masterplan",
+            "contactManager": "Contact the manager",
+            "sendDocuments": "Send me the documents",
+            "nextRoom": "Next room",
+            "closeTour": "Close the tour",
+            "anotherAngle": "Show another angle",
+            "aboutComplex": "Tell me about this complex"
+        }
+    }
+}

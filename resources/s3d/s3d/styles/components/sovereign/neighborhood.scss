@@ -1,0 +1,145 @@
+.neighborhood {
+    padding: 90px clamp(20px, 4vw, 60px);
+    background: var(--navy);
+    transition: opacity .8s ease, transform .8s ease;
+
+    &--hidden {
+        opacity: 0;
+        transform: translateY(36px);
+    }
+
+    &__container {
+        max-width: 1320px;
+        margin: 0 auto;
+    }
+
+    &__title {
+        font-size: clamp(36px, 5vw, 66px);
+        margin-bottom: 14px;
+    }
+
+    &__subtitle {
+        color: var(--white3);
+        max-width: 520px;
+        line-height: 1.75;
+        margin-bottom: 56px;
+        font-size: 15px;
+    }
+
+    // ── Location cards ────────────────────────────────────────────────────────
+    &__locations {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+        margin-bottom: 60px;
+    }
+
+    &__loc-card {
+        padding: 20px 18px;
+        display: flex;
+        gap: 14px;
+        align-items: center;
+        transition: border-color .3s, background .3s;
+
+        &:hover {
+            border-color: rgba(168, 144, 106, .4);
+            background: rgba(168, 144, 106, .07);
+        }
+    }
+
+    &__loc-icon {
+        font-size: 28px;
+        flex-shrink: 0;
+    }
+
+    &__loc-name {
+        font-weight: 600;
+        font-size: 14px;
+        margin-bottom: 3px;
+    }
+
+    &__loc-dist {
+        font-size: 12px;
+        color: var(--gold);
+    }
+
+    &__loc-time {
+        font-size: 11px;
+        color: var(--white3);
+    }
+
+    // ── Bottom grid: scores + photos ──────────────────────────────────────────
+    &__bottom {
+        display: grid;
+        grid-template-columns: 280px 1fr;
+        gap: 30px;
+        align-items: start;
+    }
+
+    &__scores {
+        padding: 28px;
+        text-align: center;
+    }
+
+    &__score-label {
+        font-size: 10px;
+        text-transform: uppercase;
+        color: var(--gold);
+        margin-bottom: 16px;
+    }
+
+    &__score-value {
+        font-family: var(--serif);
+        line-height: 1;
+
+        &--walk {
+            font-size: 72px;
+            color: var(--green);
+        }
+
+        &--bike {
+            font-size: 40px;
+            color: var(--amber);
+        }
+    }
+
+    &__score-desc {
+        font-size: 12px;
+        color: var(--white3);
+        margin-top: 6px;
+        margin-bottom: 20px;
+    }
+
+    &__score-divider {
+        margin: 16px auto;
+    }
+
+    &__score-bike-label {
+        font-size: 10px;
+        text-transform: uppercase;
+        color: var(--gold);
+        margin-bottom: 10px;
+    }
+
+    // ── Photos ────────────────────────────────────────────────────────────────
+    &__photos {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+        height: 280px;
+    }
+
+    &__photo-wrap {
+        overflow: hidden;
+
+        &--tall {
+            grid-row: 1 / 3;
+        }
+    }
+
+    &__photo {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}

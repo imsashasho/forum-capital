@@ -1,0 +1,669 @@
+{
+  "currency_label": "$",
+  "currency_label_m2": "$t(currency_label) har bir $t(area_unit) uchun",
+  "area_unit": "kv. fut",
+  "unit_statuses": {
+    "0": "Sotilgan",
+    "1": "Mavjud",
+    "2": "Band qilingan",
+    "3": "Bron qilingan",
+    "4": "Kirish imkonsiz",
+    "6": "Bloklangan",
+    "1_tooltip": "Bugungi kunga ko'ra tasdiqlangan. Boshqa bronlash yakunlansa, bu holat o'zgarishi mumkin."
+  },
+  "intro": {
+    "discover_btn": "Kashf qiling",
+    "amenities_tag": "Turmush tarzi",
+    "amenities_title_prefix": "Jahon darajasidagi",
+    "amenities_title_em": "Qulayliklar",
+    "amenities_subtitle": "Har bir istak oldindan ko'zda tutilgan. Har bir qulaylik mukammallashtilgan. Kundalik hayotni san'at darajasiga ko'taradigan oltita noyob qulaylik hududi.",
+    "amenities_discover_btn": "Ko'proq bilib oling",
+    "demo_tag": "Qanday ishlashini ko'ring",
+    "demo_title_prefix": "O'rganing",
+    "demo_title_em": "Vexos",
+    "demo_subtitle": "Vexos ko'chmas mulkni qanday o'zgartirishini tomosha qiling.",
+    "demo_cta_btn": "Rezidensiyalarni o'rganish →",
+    "neighborhood_tag": "Joylashuv",
+    "neighborhood_title_prefix": "Bu yerda",
+    "neighborhood_title_em": "yashash san'ati",
+    "neighborhood_subtitle": "Nyu-York taklif etadigan eng yaxshi narsalardan bir necha qadam narida — barcha qulayliklar qo'l ostida.",
+    "neighborhood_walk_label": "Piyoda ball",
+    "neighborhood_bike_label": "Velosiped ball",
+    "developer_tag": "Quruvchi",
+    "developer_title_prefix": "Vexos",
+    "developer_title_em": "Development Group",
+    "developer_subtitle": "25 yildan ortiq vaqt davomida biz me'morchilik san'ati va insoniy intilishlar kesishgan joylarni yaratib kelmoqdamiz.",
+    "developer_timeline_heading": "Qurilish jadvali",
+    "developer_portfolio_heading": "Tanlangan loyihalar",
+    "developer_palette_heading": "Material palitrasI",
+    "developer_milestone_in_progress": "Jarayonda",
+    "construction_tag": "Jonli qurilish",
+    "construction_title": "Taraqqiyot hisoboti",
+    "construction_status_label": "QURILISH FAOL — 20 DAN 14-QAVAT",
+    "construction_overall_label": "Umumiy bajarilganlik",
+    "construction_updates_heading": "So'nggi yangiliklar",
+    "construction_alerts_heading": "Qurilish haqida ogohlantirishlar olish",
+    "construction_email_placeholder": "sizning@email.com",
+    "construction_alert_btn": "Xabardor qiling",
+    "construction_subscribed": "✓ Siz qurilish yangilanishlariga obuna bo'ldingiz",
+    "lifestyle_tag": "AI Turar joy tanlash",
+    "lifestyle_title": "O'zingizga mos turar joyni toping",
+    "lifestyle_subtitle": "To'rtta savolga javob bering. Bizning AI sizning turmush tarzingiz, investitsiya maqsadlaringiz va tasavvuringizga mos keladigan turar joylarni tanlaydi.",
+    "lifestyle_thank_you_title": "Javoblaringiz uchun rahmat!",
+    "lifestyle_label_first_name": "Ism",
+    "lifestyle_label_last_name": "Familiya",
+    "lifestyle_label_email": "Elektron pochta",
+    "lifestyle_label_phone": "Telefon",
+    "lifestyle_label_message": "Xabar (ixtiyoriy)",
+    "lifestyle_thank_you_title": "Javoblaringiz uchun rahmat!",
+    "lifestyle_lead_subtitle": "Ma'lumotlaringizni qoldiring, jamoamiz afzalliklaringizga asoslanib shaxsiy turar joy tanlovi tayyorlaydi.",
+    "lifestyle_placeholder_first_name": "Alibek",
+    "lifestyle_placeholder_last_name": "Karimov",
+    "lifestyle_placeholder_email": "sizning@email.com",
+    "lifestyle_placeholder_phone": "+998 (00) 000-0000",
+    "lifestyle_placeholder_message": "Qo'shimcha ma'lumotlar...",
+    "lifestyle_submit_btn": "Shaxsiy tanlovimni olish",
+    "lifestyle_success_title": "So'rov yuborildi!",
+    "lifestyle_success_msg": "Maslahatchiimiz 24 soat ichida sizning afzalliklaringizga moslashtirilgan tanlov bilan bog'lanadi.",
+    "lifestyle_reset_btn": "Qayta boshlash"
+  },
+  "calculator": {
+    "outstanding_balance": "Qolgan qarz",
+    "title": "BO'LIB TO'LASH REJASI",
+    "area": "Kvartira maydoni",
+    "price": "Har bir kv. fut uchun asosiy narx",
+    "first": "Boshlang'ich to'lov",
+    "first_title_amount": "Boshlang'ich to'lov miqdori",
+    "term": "Bo'lib to'lash muddati (oylar)",
+    "info_title": "Agar bo'lib to'lash muddati tanlansa, asosiy narxga ustama qo'shiladi:",
+    "info_1": "1 yil uchun – 6%/m²",
+    "info_2": "2 yil uchun – 12%/m²",
+    "info_3": "3 yil uchun – 18%/m²",
+    "month": "Oylik to'lov",
+    "all": "Kvartiraning umumiy qiymati (taxminan)",
+    "info_4": "Menejerimiz sizga batafsil ma'lumot beradi",
+    "info_5": "+$ 2 000 m²",
+    "info_5_title": "Agar boshlang'ich to'lov 30% va 50% orasida bo'lsa, asosiy narxga quyidagilar qo'shiladi:",
+    "form-title": "KELING, GAPLASHAMIZ",
+    "form-description": "Barcha tafsilotlarni savdo ofisimizda bilib oling",
+    "form-ok": "Xabaringiz yuborildi. Menejer tez orada siz bilan bog'lanadi.",
+    "thank-you": "So'rovingiz uchun rahmat!",
+    "close": "Yopish",
+    "name": "Ismingiz:*",
+    "phone": "Telefoningiz:*",
+    "email": "Emailingiz:*",
+    "comment": "Izoh:",
+    "button": "Xabarni yuborish",
+    "enter-comment": "Izohingizni kiriting",
+    "enter-name": "Ismingizni kiriting"
+  },
+  "error": {
+    "pdf": "PDF tarkibini ko'rish uchun maxfiylik sozlamalarini o'zgartiring: Sozlamalar -> Safari -> Qalqib chiquvchi oynalarni bloklash va uni o'chiring.",
+    "open_pdf": "PDFni ochish"
+  },
+  "floor_list": { "build": "Bino {{build}}", "section": "Seksiya {{section}}" },
+  "infoBox": {
+    "sold": "Barcha rezidensiyalar sotilgan",
+    "sold_short": "Sot.",
+    "flatSold": "Rezidensiya sotilgan",
+    "flatClosed": "Savdolar ochiq emas",
+    "freeObjects": "Mavjud",
+    "notAvailable": "Sotilgan",
+    "price_m2_from": "$t(area_unit) uchun narx:",
+    "from_price": "{{currency}} {{text}} dan",
+    "price_from": "Narxi:",
+    "reviewFlat": "Mulkni ko'rish",
+    "buildReview": "Uyni ko'rish",
+    "review": "Ko'rib chiqish",
+    "finishDate": "Topshirish vaqti:",
+    "filter_results": "{{count}} ta rezidensiya saralandi",
+    "infrastructure_button_iframe": "Turni ko'rish",
+    "infrastructure_button_image": "Rasmni ko'rish",
+    "infrastructure_button_video": "Videoni ko'rish",
+    "general": {
+      "button_titles": {
+        "queue": "Navbatni ko'rish",
+        "villa": "Villani ko'rish",
+        "house": "Uyni ko'rish"
+      }
+    },
+    "freeObjects_short": "MAV."
+  },
+  "title": {
+    "genplan": "Eden",
+    "flyby_1_outside": "Bino 1",
+    "favourites": "Sevimlilar",
+    "plannings": "Rejalar"
+  },
+  "load": { "loading-text": "Yuklanmoqda", "loading-text-wait": "Biroz kuting..." },
+  "menu": {
+    "menu-title": "Menyu",
+    "nav": {
+      "1": {
+        "nav-title": "Nomi",
+        "nav-subtitle": {
+          "1": "Asosiy",
+          "2": "Biz haqimizda",
+          "3": "Rezidensiyalar",
+          "4": "Galereya",
+          "5": "Nomi"
+        }
+      },
+      "2": {
+        "nav-title": "Nomi",
+        "nav-subtitle": {
+          "1": "Turargoh",
+          "2": "Infratuzilma",
+          "3": "Hujjatlar",
+          "4": "Qurilish jarayoni",
+          "5": "Yangiliklar va aksiyalar",
+          "6": "Kontaktlar"
+        }
+      }
+    }
+  },
+  "ctr": {
+    "nav": {
+      "title": "3D Menyu",
+      "genplan": "Eden",
+      "navigation": "Navigatsiya",
+      "tooltip_1": "Bino 5",
+      "tooltip_2": "Bino 7",
+      "flyby": "Bino",
+      "flyby_1_outside": "Bino 1",
+      "flyby_2_outside": "Bino 2",
+      "flyby_1_inside": "Bino 5",
+      "flyby_2_inside": "Bino 7",
+      "plannings": "Rejalar",
+      "level": "Daraja",
+      "floor": "Qavat rejasi",
+      "floor_plans": "Qavat rejalari",
+      "flat": "Rezidensiya",
+      "functions": "Funksiyalar",
+      "property": "Mulk",
+      "flat_shot": "Kvartiralar",
+      "back": "Orqaga",
+      "menu": "Menyu",
+      "callback": "Hoziroq so'rang",
+      "intro": "Kirish",
+      "plannings_availability": "Mavjudligi",
+      "home": "Uy",
+      "masterplan": "Bino ko'rinishi",
+      "360_orbit": "360 daraja",
+      "availability": "Mavjudligi",
+      "fisher_island": "Fisher Island",
+      "mansion": "Mansion",
+      "share": "Ulash",
+      "voice_assistant": "Ovozli yordamchi",
+      "fullscreen": "To'liq ekran"
+    },
+    "share": { "link-copied": "Havola nusxalandi" },
+    "flybysidechooser": { "outside": "Tashqi fasad", "inside": "Ichki fasad" },
+    "menu": {
+      "compass": { "south": "S", "west": "W", "east": "E", "north": "N" },
+      "btn": {
+        "infrastructure": "Infratuzilma",
+        "filter": "Filtr",
+        "chooseOfApartment": "Unit",
+        "chooseOfFloor": "Daraja",
+        "repeatHelp": "?"
+      },
+      "hightlightInfrastructure": "Qatlam",
+      "build_progress": "Qurilish jarayoni",
+      "on_the_map": "Xaritadagi joylashuvi",
+      "on_the_build": "Rezidensiyalar tartibi",
+      "callbackFormCall": "Menejer bilan bog'lanish"
+    }
+  },
+  "Helper": {
+    "slide-0--title": "Ushlab turing va aylantiring",
+    "slide-1--title": "Filtr",
+    "slide-2--title": "Qavatlar yoki Rezidensiyalar",
+    "slide-3--title": "Navigatsiyadan foydalaning",
+    "title1": "Navigatsiya",
+    "description1": "3D modelni aylantirishingiz mumkin",
+    "title2": "Asboblar",
+    "description2": "3D model bilan ishlash asboblari",
+    "title3": "Filtr",
+    "description3": "Parametrlaringiz bo'yicha saralashingiz mumkin",
+    "title4": "Taqqoslash",
+    "description5": "Taqqoslash uchun rejalarni qo'shishingiz mumkin",
+    "close": "O'rgatishni o'tkazib yuborish",
+    "next": "Keyingisi",
+    "gotIt": "Tushundim!"
+  },
+  "Filter": {
+    "title": "Qidiruvni aniqlashtiring",
+    "data_changed": "Parametrlar o'zgardi",
+    "list": {
+      "type": "Turi",
+      "rooms": "Yotoqxonalar",
+      "bathrooms": "Vanna xonalari",
+      "area": "Maydon",
+      "area_unit": "$t(area_unit)",
+      "price": "Narxi",
+      "status": "Holati",
+      "floor": "Qavat",
+      "favourite--add": "Tanlash",
+      "parking_spots": "To'xtash joylari"
+    },
+    "range": {
+      "floor": "Qavat",
+      "area": "Hajmi",
+      "price": "Narxi",
+      "price_m2": "$t(area_unit) uchun narx",
+      "area_unit": "$t(area_unit)",
+      "price_unit": "$t(currency_label)"
+    },
+    "checkboxes": {
+      "rooms": "Yotoqxonalar",
+      "bathrooms": "Vanna xonalari",
+      "build": "Bino",
+      "type": "Turi"
+    },
+    "reset": "Filtrlarni tiklash",
+    "apply": "Qo'llash",
+    "hide": "Filtrlarni yashirish",
+    "show": "Filtrlarni ko'rsatish",
+    "found": "Topildi",
+    "from": "dan",
+    "to": "gacha",
+    "not-marked-message": "Bu joy belgilanmagan",
+    "openFilter": "Filtrni ochish",
+    "enterUnitNumber": "Unit raqamini kiriting",
+    "Search by number": "Raqam bo'yicha qidirish"
+  },
+  "Flat": {
+    "calculator": "Kalkulyator",
+    "name": "Kvartira",
+    "explication": "Eksplikatsiya",
+    "gallery": "Galereya",
+    "virtual_tour": "XONA TURI",
+    "floor_plan": "QAVATNI TANLASH",
+    "other_flats_title": "Ushbu rezidensiya boshqa qavatlarda",
+    "doc_title": "Hujjatlar",
+    "financial_terms_title": "moliyalashtirish shartlari",
+    "construction_title": "Qurilish jarayoni",
+    "video": "Video taqdimot",
+    "discount": "Chegirma",
+    "floor": "qavat",
+    "bathroom": "vanna xonasi",
+    "bedrooms": "yotoqxonalar",
+    "garage": "garaj",
+    "pools": "basseynlar",
+    "from_window_view": "360 daraja ko'rinish",
+    "scroll": "Aylantirish",
+    "documentation": { "download": "Yuklab olish" },
+    "see_all_photos": "Barcha {{count}} ta rasmni ko'rish",
+    "explication_data": {
+      "floor_1": "Birinchi qavat",
+      "floor_2": "2-qavat",
+      "floor_3": "3-qavat",
+      "floor_4": "Tom",
+      "floor_5": "Yuqori qavat",
+      "open_full_plan": "PDF KO'RINISHIDA"
+    },
+    "floor_planning": "Qavat rejasi va texnik xususiyatlari",
+    "change_floor": "Qavatni o'zgartirish:",
+    "same_apartment_type": "Mavjud rezidensiyalar",
+    "same_apartment_type_subtitle": "Mavjudlik va narxlar talabga qarab o'zgarishi mumkin.",
+    "same_apartment_type_tips": "Hozirgi mavjud rezidensiyalarni ko'ring.",
+    "buttons": {
+      "with": "3D",
+      "without": "2D",
+      "gallery_btn": "Galereya",
+      "showIn3d": "3Dda ko'rish",
+      "view": "Ko'rish",
+      "windowView": "Derazadan",
+      "compare": "Taqqoslash",
+      "addedToCompare": "Taqqoslashga qo'shildi",
+      "addedToCompare_mob": "Taqqoslashda",
+      "pdf": "PDF",
+      "3dTour": "3D tur",
+      "callback--1": "Menejer bilan bog'lanish",
+      "callback--2": "Rezidensiyani bron qilish",
+      "planning2d": "2D rejalashtirish",
+      "planning3d": "3D rejalashtirish",
+      "furnished": "Jihozlangan",
+      "video": "Videoni ko'rish"
+    },
+    "timer": { "timer-text": "Ushbu narxda bron qilishga hali vaqt bor" },
+    "information": {
+      "title": "Ma'lumot",
+      "sale": "Holati",
+      "build": "Uy",
+      "number": "Raqami",
+      "area": "Maydoni",
+      "allArea": "Umumiy maydon",
+      "life_area": "Yashash maydoni",
+      "area_unit": "$t(area_unit)",
+      "rooms": "Yotoqxonalar",
+      "rooms_R": "X",
+      "floor": "Qavat",
+      "price": "Narxi",
+      "priceText": " $t(currency_label)",
+      "type": "Turi",
+      "section": "Seksiya",
+      "price_m2": "$t(area_unit) narxi",
+      "per": "uchun",
+      "priceHistory": "Narx dinamikasi",
+      "floor_n_desktop": "Qavat raqami",
+      "floor_n_mobile": "Qavat №",
+      "viewPlanning": "Rejani ko'rish",
+      "exterior_area": "Tashqi maydon"
+    },
+    "goToFloor": "Qavat rejasi",
+    "flatPlan": "Rezidensiya rejasi",
+    "goToFlat": "Mulkni ko'rish",
+    "hero": {
+      "title": "ATHOS",
+      "subtitle": "Villa",
+      "description": "BIZNING YANGI LOYIHAMIZ JANUBIY MAYAMI HUDUDIDA, CORAL GABLES MARKAZIDA JOY LASHGAN."
+    },
+    "faq": {
+      "faqTitle": "Ko'p beriladigan savollar",
+      "faq_question": { "1": "Rezidensiya narxi qancha?" },
+      "faq_answer": { "1": "Rezidensiya narxi" }
+    },
+    "exterior": {
+      "exteriorTitle": "VILLANING TASHQI KO'RINISHI",
+      "exteriorItemTitle": {
+        "1": "TONG KO'RINISHI: SOHILDA YASHASH",
+        "2": "EKSKLYUZIV SOHIL BO'YI",
+        "3": "OKEAN BO'YIDAGI NAFISLIK"
+      },
+      "exteriorItemDescription": {
+        "1": "O'z shaxsiy terrasangizda hayratlanarli tong ko'rinishidan bahra oling.",
+        "2": "Eksklyuziv sohil bo'yidagi maskanlarimizdan joy toping.",
+        "3": "Okean ko'rinishi bilan uyg'oning."
+      },
+      "exteriorContactButton": "Menejer bilan bog'lanish"
+    },
+    "manager": {
+      "call_to_action": "Tezkor yordam uchun qo'ng'iroq qiling yoki xabar yuboring.",
+      "schedule": "Savdo maslahatchisi bilan uchrashuv belgilang."
+    },
+    "contactUs": {
+      "form_title": "KELING, GAPLASHAMIZ",
+      "form_description": "Barcha tafsilotlarni savdo ofisimizda bilib oling",
+      "contacts_title": "BOG'LANING",
+      "contacts_description": "Aloqada bo'ling — o'zingizga qulay usulni tanlang",
+      "general_title": "KONTAKTLAR",
+      "phone": "Aloqa telefoni:",
+      "email": "Bizning email:",
+      "social": "IJTIMOIY TARMOQLAR:",
+      "working_hours": {
+        "title": "ISH VAQTI",
+        "weekdays": "Dushanba - Juma: 09:00 - 20:00",
+        "weekends": "Shanba - Yakshanba: Moslashuvchan jadval"
+      },
+      "departmentTitle": { "1": "Savdo bo'limi", "2": "Qurilish:" },
+      "departmentAddress": {
+        "1": "Vinnitsa, Magistratskaya ko'chasi, 82",
+        "2": "Vinnitsa, Keletska ko'chasi"
+      },
+      "departmentAddressLink": "GOOGLE XARITADA OCHISH",
+      "introTitle": "Buni o'tkazib yubormang!",
+      "introDescription": "Eksklyuziv yangiliklarni emailingizga oling.",
+      "contactManagerName": "Aleks Smit",
+      "contactManagerPosition": "Savdo menejeri",
+      "contactManagerEmailTitle": "Email:",
+      "ourAdvantages": "O'ZINGIZNI REZIDENSIYALARIMIZDAN <br/>BIRIDA TASAVVUR QILYAPSIZMI?",
+      "contactAdvantagesItem": {
+        "1": "Shaxsiy maslahat",
+        "2": "Moslashtirish imkoniyatlari",
+        "3": "Moliyaviy yechimlar",
+        "4": "Interyer dizayni bo'yicha maslahat",
+        "5": "Ijara salohiyati"
+      },
+      "contactButton": "BIZ BILAN BUGUN BOG'LANING",
+      "bookButton": "Uchrashuvni bron qilish"
+    },
+    "virtual_tour_open": "Turni ko'rish",
+    "virtual_tour_close": "To'xtatish",
+    "share": "Ulashish",
+    "brands": {
+      "title": "Texnik xususiyatlar",
+      "subtitle": "UYINGIZDAGI BRENDLAR",
+      "description": "Uylarimiz an'anaviy usulda, joyida quriladi.",
+      "tips": "Barcha xususiyatlar ma'lumot uchun taqdim etilgan."
+    },
+    "payment": {
+      "title": "Bron qilish va qurilish jadvali",
+      "description": "Xarid va qurilish bosqichma-bosqich jadvali.",
+      "end_text": "Savdo agentingiz har bir bosqichda sizga yordam beradi.",
+      "tips": "Bu jadval xarid va qurilishning asosiy bosqichlarini ko'rsatadi."
+    },
+    "materials": {
+      "title": "Xususiyatlar va materiallar",
+      "subtitle": "Rezidensiyada ishlatiladigan materiallarni ko'ring.",
+      "tips": "Bu yerda ko'rsatilgan materiallar tanlangan namunalardir.",
+      "card_info": "Rasmlar real miqyosda ko'rsatilgan.",
+      "watch_video": "Videoni ko'rish",
+      "real_scale": {
+        "title": "Real miqyosda ko'rish",
+        "tips": "Teksturani yaxshiroq tushunishga yordam beradi."
+      },
+      "popup": { "lear_more": "Batafsil ma'lumot" }
+    },
+    "location": {
+      "title": "Joylashuv",
+      "subtitle": "Sizga kerak bo'lgan hamma narsa — bir necha daqiqa uzoqlikda",
+      "tips": "Xarita asosiy manzillarni ko'rsatadi."
+    },
+    "tour": {
+      "title": "Immersiv 3D sayohat",
+      "subtitle": "Kvartira bo'ylab real miqyosda harakatlaning.",
+      "tips": "Bu 3D sayohat qaror qabul qilishdan oldin kvartirani o'rganish imkonini beradi."
+    }
+  },
+  "Floor": {
+    "title-1": "",
+    "changeFloor--": "Qavatni o'zgartirish:",
+    "title-2": "qavat",
+    "title-3": "daraja",
+    "number_rooms": "Yotoqxonalar soni",
+    "apps_from": "Rezidensiyalar narxi",
+    "information": {
+      "title": "Ma'lumot",
+      "build": "Bino",
+      "floor": "Qavat",
+      "section": "Seksiya",
+      "price_m2_from": "$t(currency_label) dan $t(area_unit) uchun",
+      "all-flats": "Jami rezidensiyalar",
+      "free-flats": "Mavjud",
+      "free-flats--": "Mavjud:",
+      "from": "dan",
+      "per_m2": "har bir $t(area_unit) uchun",
+      "reviewFloor": "Qavat rejasini ko'rish"
+    },
+    "filter": {
+      "1": "1 yotoqxona",
+      "2": "2 yotoqxona",
+      "3": "3 yotoqxona",
+      "4": "4 yotoqxona",
+      "5": "5 yotoqxona",
+      "all": "Barcha xonalar",
+      "title-mob": "Yotoqxonalar"
+    },
+    "floor-list": "qavatlar",
+    "goToFloor": "Qavatga o'tish"
+  },
+  "Plannings": {
+    "found": "Topildi",
+    "found--from": "dan",
+    "found--with": "bilan",
+    "found-flats": "kvartiralar",
+    "notFound": "Ammo ushbu rezidensiyalarga qarang",
+    "toggle-title": "Rejalar",
+    "toggle-title-btn-cards": "Kartochkalar",
+    "toggle-title-btn-list": "Ro'yxat",
+    "toggle-title222": "nomi"
+  },
+  "favourite--title": "Taqqoslash",
+  "favourite--added": "Taqqoslash (<span class=\"js-s3d__fv-count\"></span> ta rezidensiya qo'shildi)",
+  "favourite--added-mobile": "Taqqoslash (qo'shildi <span class=\"js-s3d__fv-count\"></span>)",
+  "favourite--apartments": "Rezidensiyalar",
+  "favourite--add": "Tanlash",
+  "favourite--empty-title": "Taqqoslash uchun hech narsa topilmadi",
+  "favourite--empty-text": "Rejalarni tanlang va ularni taqqoslash ro'yxatiga qo'shing",
+  "favourite--empty-button": "Rezidensiyalarni ko'rish",
+  "favourite--show-differences": "faqat farqlar",
+  "card--link": "Batafsil",
+  "card--add_to_compare": "Taqqoslashga qo'shish",
+  "card--has-vr": "VR tur mavjud",
+  "PopupFlyby": {
+    "title": "Rezidensiya",
+    "description": "Rejalashtirish boshqa binoda. Uni 3D modelda ko'rish uchun boshqa blokga o'tishingiz kerak.",
+    "btn": "Burchakni o'zgartirish"
+  },
+  "Error-popup": {
+    "title": "Xatolik yuz berdi",
+    "translate-info": "Siz 3D Edenga yo'naltirilasiz",
+    "link": "Asosiyga",
+    "messages": {
+      "not-find-data": "kutilgan ma'lumot olinmadi",
+      "not-all-required-data-received": "barcha kerakli ma'lumotlar olinmadi",
+      "invalid-url": "url-da noto'g'ri ma'lumot",
+      "failed-request": "ma'lumotni yuklab bo'lmadi",
+      "network-error": "tarmoq xatosi",
+      "application-error": "ilovada xatolik",
+      "unknown-error": "Noma'lum xatolik"
+    }
+  },
+  "Send-error-popup": {
+    "success": "xatolik ma'lumotlari texnik yordamga yuborildi",
+    "failed": "ma'lumot saqlanmadi, texnik yordamga xabar bering"
+  },
+  "slider_popup": { "default": "Villa" },
+  "builds": { "1": "A", "2": "B", "3": "C", "4": "D", "5": "E" },
+  "rooms": {
+    "1": "1 yotoqxona",
+    "2": "2 yotoqxona",
+    "3": "3 yotoqxona",
+    "4": "4 yotoqxona",
+    "5": "5 yotoqxona"
+  },
+  "rooms-abbreviation": { "1": "1 BR", "2": "2 BR", "3": "3 BR", "4": "4 BR", "5": "5 BR" },
+  "sales": {
+    "0": "Sotilgan",
+    "1": "Mavjud",
+    "2": "Band qilingan",
+    "3": "Mavjud emas",
+    "4": "Sotilgan"
+  },
+  "pins": {
+    "park_trc": "Do'kon",
+    "video": "Mehmonlar turargohi",
+    "zone": "Mehmonlar turargohi",
+    "walking_zone": "Sayr qilish hududi",
+    "shop_1": "Oziq-ovqat do'koni",
+    "playground_playground1": "O'yingoh",
+    "shop_coffee": "Qahvaxona",
+    "parking_underground": "Yer osti turargohi",
+    "commercial_zone": "Tijorat binolari",
+    "street_zamarstynivska": "Zamarstinivska ko'chasi",
+    "street_shidna": "Shidna ko'chasi",
+    "street_kvitova": "Kvitova ko'chasi"
+  },
+  "loader": {
+    "load": "Ko'rish yuklanmoqda",
+    "wait_a_little": "Biroz kuting...",
+    "rotate_warning": "Telefonni tik tuting."
+  },
+  "currencies": { "USD": "$", "UAH": "₴", "EUR": "€" },
+  "Dropdown": { "title": "Navigatsiya" },
+  "tutorial": {
+    "step_nav": "Navigatsiya",
+    "step_nav_description": "3D modelni aylantirishingiz mumkin",
+    "step_interact": "Asboblar",
+    "step_interact_description": "3D model bilan ishlash asboblari",
+    "ster_filter": "Filtr",
+    "ster_filter_description": "Parametrlaringiz bo'yicha saralashingiz mumkin",
+    "step_compare": "Taqqoslash",
+    "step_compare_description": "Taqqoslash uchun rejalarni qo'shishingiz mumkin",
+    "step_share": "Ulashish",
+    "step_share_description": "Model havolasini nusxalashingiz mumkin",
+    "step_fullscreen": "To'liq ekran",
+    "step_fullscreen_description": "To'liq ekran rejimidan bahra oling"
+  },
+  "monthes": {
+    "January": "Yanvar",
+    "February": "Fevral",
+    "March": "Mart",
+    "April": "Aprel",
+    "May": "May",
+    "June": "Iyun",
+    "July": "Iyul",
+    "August": "Avgust",
+    "September": "Sentabr",
+    "October": "Oktabr",
+    "November": "Noyabr",
+    "December": "Dekabr"
+  },
+  "from": "dan",
+  "touchModePopup": {
+    "title": "Sizning qurilmangizda sensorli ekran aniqlandi. Interaksiya rejimini tanlang:",
+    "mouse": "Sichqoncha",
+    "touch": "Sensorli ekran",
+    "changeMode": "Rejimni {{mode}} ga o'zgartirish"
+  },
+  "pdf_error": "Xatolik yuz berdi...",
+  "pdf_download": "Yuklab olish",
+  "pdf_ready": "PDF tayyor",
+  "pdf_preparing": "Tayyorlanmoqda...",
+  "SuccessFormPopup": {
+    "title": "Rahmat — biz ishga kirishdik!",
+    "subtitle": {
+      "1": "Sizning so'rovingiz ishonchli qo'llarda.",
+      "2": "Biz sizning yangi joyingiz qulay bo'lishini ta'minlaymiz."
+    },
+    "button": "Xabarni yopish",
+    "text": "Biz hamma narsani tayyorlashni boshladik."
+  },
+  "asideMenu": {
+    "home": "Asosiy",
+    "building_overview": "Genshahar",
+    "availability": "Mavjudligi",
+    "tours": "Turlar",
+    "video": "Video",
+    "brochure": "Broshura",
+    "location": "Joylashuv",
+    "contact": "Kontakt"
+  },
+  "infobox": { "available": "Mavjud" },
+  "audioGuide": { "play": "Ijro", "repeat": "Takrorlash", "turn_off": "O'chirish" },
+  "SmartoTours": {
+    "title": "Virtual tur",
+    "floor": "Qavat",
+    "Go to": "O'tish",
+    "fullscreen": "To'liq ekran",
+    "floor_show_or_hide": "Qavat rejasini ko'rsatish/yashirish",
+    "menu": "Menyu",
+    "use_gyroscope": "Akselerometrdan foydalanish",
+    "motion_view": "Harakat ko'rinishi"
+  },
+  "Flyby": {
+    "mobile_scale_title_block": {
+      "title_1": "The Spinhouse'ga xush kelibsiz!",
+      "title_2": "Yaqinlashtiring va aylantiring!"
+    }
+  },
+  "Reservation": {
+    "reservationPopup": {
+      "Step": "Bosqich",
+      "of": "dan",
+      "descr": {
+        "1": "| O'zingiz haqingizda gapiring",
+        "2": "| Bron qilish shartnomasi",
+        "3": "| Depozit to'lovi"
+      }
+    }
+  },
+  "Amenities": {
+    "title": "QULAYLIKLAR",
+    "subtitle": "Qulaylik va kundalik hayot uchun mo'ljallangan umumiy maydonlar.",
+    "see_all_photos": "Barcha {{count}} ta rasmni ko'rish",
+    "learn_more": "BATAFSIL"
+  }
+}

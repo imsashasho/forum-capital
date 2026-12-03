@@ -1,0 +1,114 @@
+# Dev-оточення для S-admin (Laravel 10 + Filament)
+#
+#   docker compose up -d --build                       # застосунок + MySQL
+#   docker compose --profile assets run --rm assets    # зібрати фронтенд у Docker
+#
+# Фронтенд (public/build) — окремо від образу. Збирати можна двома способами:
+#   • без Docker:  npm run build         (Node на хості; для розробки зручно --watch)
+#   • через Docker: сервіс `assets` вище  (Node на хості не потрібен)
+# Обидва пишуть у хостовий public/build, який віддає контейнер `app`.
+#
+# Застосунок:  http://localhost:8081        (адмінка: /admin)
+
+services:
+  app:
+    build:
+      context: .
+      target: runtime
+    ports:
+      - "8081:80"
+    environment:
+      APP_ENV: local
+      APP_DEBUG: "true"
+      APP_URL: http://localhost:8081
+      # БД — вказуємо на сервіс `db`. Реальні env мають пріоритет над .env
+      DB_CONNECTION: mysql
+      DB_HOST: db
+      DB_PORT: "3306"
+      DB_DATABASE: s_admin
+      DB_USERNAME: s_admin
+      DB_PASSWORD: secret
+      # Керування entrypoint-ом (можна перевизначити з хоста:
+      #   SEED_DATABASE=1 docker compose up -d)
+      RUN_MIGRATIONS: "${RUN_MIGRATIONS:-1}"
+      SEED_DATABASE: "${SEED_DATABASE:-0}"   # "1" на першому запуску — залити сідери
+      FRESH_MIGRATIONS: "${FRESH_MIGRATIONS:-1}"
+      # Пошта — на сервіс `mailpit` нижче. .env і так має MAIL_HOST=mailpit
+      # (дефолт Laravel), але самого сервісу тут не було: заявка зберігалась
+      # у БД, а відправка падала на getaddrinfo, і форма отримувала send_fail.
+      MAIL_MAILER: smtp
+      MAIL_HOST: mailpit
+      MAIL_PORT: "1025"
+    volumes:
+      # Гаряче редагування PHP-коду без перезбірки образу.
+      # public/build свідомо НЕ перекриваємо — контейнер віддає його з хоста,
+      # тож `npm run build` (хост або сервіс assets) видно одразу.
+      - ./:/var/www/html
+      # vendor ставиться в образі; том не дає бінд-монту хоста його сховати
+      - vendor:/var/www/html/vendor
+      # те саме для bootstrap/cache: тут Laravel кешує список сервіс-провайдерів
+      # (packages.php/services.php). Якщо хост перекриє це своїми файлами
+      # (згенерованими з dev-залежностями), контейнер намагатиметься
+      # завантажити провайдер, якого немає в його --no-dev vendor.
+      - bootstrap_cache:/var/www/html/bootstrap/cache
+      # те саме для storage/framework (скомпільовані Blade-в'юхи, файловий
+      # кеш, сесії): це чиста генерована штука, а бінд-монт хоста (macOS
+      # gRPC-FUSE) на купі дрібних файлів — дуже повільний. Filament рендерить
+      # сторінку з сотень окремих Blade-компонентів, кожен з яких перевіряється
+      # (stat) окремо при кожному запиті — на бінд-монті це давало 1.5-3.5с на
+      # відкриття "Редагувати", у томі — ті самі ~20-30мс.
+      - storage_framework:/var/www/html/storage/framework
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+
+  db:
+    image: mysql:8.0
+    command: --default-authentication-plugin=mysql_native_password
+    environment:
+      MYSQL_DATABASE: s_admin
+      MYSQL_USER: s_admin
+      MYSQL_PASSWORD: secret
+      MYSQL_ROOT_PASSWORD: root
+    ports:
+      - "3308:3306"   # доступ до БД з хоста на 3308 (3307 зайнятий іншим проєктом s-admin-db-1)
+    volumes:
+      - dbdata:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "root", "-proot"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+
+  # Пастка для пошти в dev: SMTP на 1025, вебінтерфейс зі списком листів
+  # на http://localhost:8025. Нічого назовні не шле — лише показує, що
+  # застосунок намагався відправити (лід-заявки з форми у футері).
+  mailpit:
+    image: axllent/mailpit:latest
+    ports:
+      - "8025:8025"   # вебінтерфейс
+      - "1025:1025"   # SMTP (з хоста; застосунок ходить по мережі compose)
+    restart: unless-stopped
+
+  # Збирач фронтенду в Docker (для тих, у кого немає Node на хості).
+  # One-shot: зібрав public/build і вийшов. Профіль, щоб не стартував із `up`.
+  #   docker compose --profile assets run --rm assets                     # разова збірка
+  #   docker compose --profile assets run --rm assets \
+  #     sh -c "npm run build -- --watch"                                   # авто-перезбірка
+  assets:
+    image: node:22-bookworm-slim
+    profiles: ["assets"]
+    working_dir: /app
+    command: sh -c "(npm ci --no-audit --no-fund || npm install --no-audit --no-fund) && npm run build"
+    volumes:
+      - ./:/app
+      - node_modules:/app/node_modules
+
+volumes:
+  dbdata:
+  vendor:
+  bootstrap_cache:
+  storage_framework:
+  node_modules:

@@ -1,0 +1,42 @@
+/.phpunit.cache
+/node_modules
+/public/hot
+/public/storage
+/storage/*.key
+/vendor
+.env
+.env.backup
+.env.production
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+auth.json
+npm-debug.log
+yarn-error.log
+/.fleet
+/.idea
+/.vscode
+# Custom local scripts
+_convert_lang_uk.php
+_list_tables.php
+_scan_broken_db.php
+/public/s3d/**/*.bak
+**/seq_*/
+/public/images-wp
+.history/
+# -----------------------------------------------------------------------------
+# Archives & Compressed Files
+# -----------------------------------------------------------------------------
+*.zip
+*.tar
+*.gz
+*.tar.gz
+*.tgz
+*.bz2
+*.7z
+*.rar
+*.iso
+package-lock.json
+
+/public/build/
+temp

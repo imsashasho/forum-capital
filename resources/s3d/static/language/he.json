@@ -1,0 +1,658 @@
+{
+  "currency_label": "$",
+  "currency_label_m2": "$t(currency_label) ל-$t(area_unit)",
+  "area_unit": "רגל רבוע",
+  "unit_statuses": {
+    "0": "נמכר",
+    "1": "זמין",
+    "2": "שמור",
+    "3": "מוזמן",
+    "4": "לא נגיש",
+    "6": "חסום",
+    "1_tooltip": "מאומת נכון להיום. סטטוס זה עשוי להשתנות אם תושלם הזמנה אחרת."
+  },
+  "intro": {
+    "discover_btn": "גלה",
+    "amenities_tag": "אורח חיים",
+    "amenities_title_prefix": "ברמה עולמית",
+    "amenities_title_em": "שירותים",
+    "amenities_subtitle": "כל רצון צפוי. כל נוחות מושלמת. שישה ממלכות שירותים ייחודיות לרומם את החיים היומיומיים לצורת אמנות.",
+    "amenities_discover_btn": "גלה עוד",
+    "demo_tag": "ראה איך זה עובד",
+    "demo_title_prefix": "חקור",
+    "demo_title_em": "Vexos",
+    "demo_subtitle": "צפה כיצד Vexos משנה את הדרך בה אתה חווה נדלן ראשי.",
+    "demo_cta_btn": "חקור דירות →",
+    "neighborhood_tag": "מיקום",
+    "neighborhood_title_prefix": "אמנות",
+    "neighborhood_title_em": "החיים כאן",
+    "neighborhood_subtitle": "צעדים מכל מה שניו יורק עוסקת להציע — כל נוחות בהישג יד.",
+    "neighborhood_walk_label": "ציון הליכה",
+    "neighborhood_bike_label": "ציון אופניים",
+    "developer_tag": "יזם",
+    "developer_title_prefix": "Vexos",
+    "developer_title_em": "Development Group",
+    "developer_subtitle": "יותר מ-25 שנה אנו יוצרים מקומות שבהם אמנות האדריכלות פוגשת שאיפות אנושיות.",
+    "developer_timeline_heading": "לוח זמנים לבנייה",
+    "developer_portfolio_heading": "פרויקטים נבחרים",
+    "developer_palette_heading": "פלטת חומרים",
+    "developer_milestone_in_progress": "בתהליך",
+    "construction_tag": "בנייה חיה",
+    "construction_title": "דוח התקדמות",
+    "construction_status_label": "הבנייה פעילה — קומה 14 מתוך 20",
+    "construction_overall_label": "השלמה כוללת",
+    "construction_updates_heading": "עדכונים אחרונים",
+    "construction_alerts_heading": "קבל התראות בנייה",
+    "construction_email_placeholder": "האימייל@שלך.com",
+    "construction_alert_btn": "הודע לי",
+    "construction_subscribed": "✓ נרשמת לעדכוני בנייה",
+    "lifestyle_tag": "התאמת מגורים באמצעות AI",
+    "lifestyle_title": "מצא את המגורים המושלמים שלך",
+    "lifestyle_subtitle": "ענה על ארבע שאלות. הבינה המלאכותית שלנו מתאימה לך את המגורים שמתאימים לאורח חייך, מטרות ההשקעה והחזון שלך.",
+    "lifestyle_thank_you_title": "תודה על תשובותיך!",
+    "lifestyle_lead_subtitle": "השאר את פרטיך וצוותנו יכין עבורך מבחר מגורים אישי בהתאם להעדפותיך.",
+    "lifestyle_label_first_name": "שם פרטי",
+    "lifestyle_label_last_name": "שם משפחה",
+    "lifestyle_label_email": "אימייל",
+    "lifestyle_label_phone": "טלפון",
+    "lifestyle_label_message": "הודעה (אופציונלי)",
+    "lifestyle_placeholder_first_name": "ישראל",
+    "lifestyle_placeholder_last_name": "ישראלי",
+    "lifestyle_placeholder_email": "האימייל@שלך.com",
+    "lifestyle_placeholder_phone": "+972 (000) 000-000",
+    "lifestyle_placeholder_message": "פרטים נוספים...",
+    "lifestyle_submit_btn": "קבל את הבחירה האישית שלי",
+    "lifestyle_success_title": "בקשה נשלחה!",
+    "lifestyle_success_msg": "היועץ שלנו יצור איתך קשר תוך 24 שעות עם מבחר מגורים מותאם אישית.",
+    "lifestyle_reset_btn": "התחל שוב"
+  },
+  "calculator": {
+    "outstanding_balance": "יתרה לתשלום",
+    "title": "תכנית תשלומים",
+    "area": "שטח הדירה",
+    "price": "מחיר בסיס לרגל רבוע",
+    "first": "מקדמה",
+    "first_title_amount": "סכום המקדמה",
+    "term": "תקופת תשלומים (חודשים)",
+    "info_title": "אם נבחרה תקופת תשלומים, תתווסף תוספת למחיר הבסיס:",
+    "info_1": "לשנה אחת – 6%/מ\"ר",
+    "info_2": "לשנתיים – 12%/מ\"ר",
+    "info_3": "לשלוש שנים – 18%/מ\"ר",
+    "month": "תשלום חודשי",
+    "all": "עלות דירה כוללת (משוערת)",
+    "info_4": "המנהל שלנו יספק לך מידע מפורט יותר",
+    "info_5": "+$ 2,000 מ\"ר",
+    "info_5_title": "אם המקדמה היא בין 30% ל-50%, יתווסף למחיר הבסיס:",
+    "form-title": "בואו נדבר",
+    "form-description": "גלה את כל הפרטים במשרד המכירות שלנו",
+    "form-ok": "הודעתך נשלחה. המנהל יצור איתך קשר בהקדם.",
+    "thank-you": "תודה על פנייתך!",
+    "close": "סגור",
+    "name": "שמך:*",
+    "phone": "הטלפון שלך:*",
+    "email": "האימייל שלך:*",
+    "comment": "הערה:",
+    "button": "שלח הודעה",
+    "enter-comment": "הזן את ההערה שלך",
+    "enter-name": "הזן את שמך"
+  },
+  "error": {
+    "pdf": "כדי לצפות בתוכן ה-PDF, אנא שנה את הגדרות הפרטיות: הגדרות -> Safari -> חסום חלונות קופצים וכבה אותו.",
+    "open_pdf": "פתח PDF"
+  },
+  "floor_list": { "build": "מבנה {{build}}", "section": "אגף {{section}}" },
+  "infoBox": {
+    "sold": "כל היחידות נמכרו",
+    "sold_short": "נמכר",
+    "flatSold": "היחידה נמכרה",
+    "flatClosed": "המכירה טרם נפתחה",
+    "freeObjects": "זמין",
+    "notAvailable": "נמכר",
+    "price_m2_from": "מחיר ל-$t(area_unit):",
+    "from_price": "מ- {{currency}} {{text}}",
+    "price_from": "מחיר:",
+    "reviewFlat": "סקור נכס",
+    "buildReview": "צפה בבניין",
+    "review": "סקירה",
+    "finishDate": "מועד מסירה:",
+    "filter_results": "סוננו {{count}} יחידות",
+    "infrastructure_button_iframe": "חקור סיור",
+    "infrastructure_button_image": "חקור תמונה",
+    "infrastructure_button_video": "חקור וידאו",
+    "general": {
+      "button_titles": {
+        "queue": "חקור את התור",
+        "villa": "חקור וילה",
+        "house": "חקור בית"
+      }
+    },
+    "freeObjects_short": "זמין"
+  },
+  "title": {
+    "genplan": "Eden",
+    "flyby_1_outside": "מבנה 1",
+    "favourites": "מועדפים",
+    "plannings": "תכניות"
+  },
+  "load": { "loading-text": "טוען", "loading-text-wait": "המתן מעט..." },
+  "menu": {
+    "menu-title": "תפריט",
+    "nav": {
+      "1": {
+        "nav-title": "שם",
+        "nav-subtitle": {
+          "1": "ראשי",
+          "2": "אודותינו",
+          "3": "יחידות מגורים",
+          "4": "גלריה",
+          "5": "שם"
+        }
+      },
+      "2": {
+        "nav-title": "שם",
+        "nav-subtitle": {
+          "1": "חניה",
+          "2": "תשתית",
+          "3": "מסמכים",
+          "4": "התקדמות בנייה",
+          "5": "חדשות ומבצעים",
+          "6": "צור קשר"
+        }
+      }
+    }
+  },
+  "ctr": {
+    "nav": {
+      "title": "תפריט 3D",
+      "genplan": "Eden",
+      "navigation": "ניווט",
+      "tooltip_1": "מבנה 5",
+      "tooltip_2": "מבנה 7",
+      "flyby": "מבנה",
+      "flyby_1_outside": "מבנה 1",
+      "flyby_2_outside": "מבנה 2",
+      "flyby_1_inside": "מבנה 5",
+      "flyby_2_inside": "מבנה 7",
+      "plannings": "תכניות",
+      "level": "מפלס",
+      "floor": "תכנית קומה",
+      "floor_plans": "תכניות קומה",
+      "flat": "יחידת מגורים",
+      "functions": "פונקציות",
+      "property": "נכס",
+      "flat_shot": "דירות",
+      "back": "חזור",
+      "menu": "תפריט",
+      "callback": "ברר עכשיו",
+      "intro": "מבוא",
+      "plannings_availability": "זמינות",
+      "home": "בית",
+      "masterplan": "סקירת בניין",
+      "360_orbit": "סיבוב 360",
+      "availability": "זמינות",
+      "fisher_island": "פישר איילנד",
+      "mansion": "אחוזה",
+      "share": "שתף",
+      "voice_assistant": "עוזר קולי",
+      "fullscreen": "מסך מלא"
+    },
+    "share": { "link-copied": "הקישור הועתק" },
+    "flybysidechooser": { "outside": "חזית חיצונית", "inside": "חזית פנימית" },
+    "menu": {
+      "compass": { "south": "S", "west": "W", "east": "E", "north": "N" },
+      "btn": {
+        "infrastructure": "תשתית",
+        "filter": "מסנן",
+        "chooseOfApartment": "יחידה",
+        "chooseOfFloor": "מפלס",
+        "repeatHelp": "?"
+      },
+      "hightlightInfrastructure": "שכבה",
+      "build_progress": "התקדמות בנייה",
+      "on_the_map": "מיקום על המפה",
+      "on_the_build": "פריסת יחידות מגורים",
+      "callbackFormCall": "צור קשר עם המנהל"
+    }
+  },
+  "Helper": {
+    "slide-0--title": "החזק וסובב",
+    "slide-1--title": "מסנן",
+    "slide-2--title": "קומות או יחידות מגורים",
+    "slide-3--title": "השתמש בניווט",
+    "title1": "ניווט",
+    "description1": "ניתן לסובב את מודל ה-3D",
+    "title2": "כלים",
+    "description2": "כלים לאינטראקציה עם מודל ה-3D",
+    "title3": "מסנן",
+    "description3": "ניתן לסנן לפי הפרמטרים שלך",
+    "title4": "השוואה",
+    "description5": "ניתן להוסיף תכניות להשוואה",
+    "close": "דלג על ההדרכה",
+    "next": "הבא",
+    "gotIt": "הבנתי!"
+  },
+  "Filter": {
+    "title": "דייק את החיפוש שלך",
+    "data_changed": "הפרמטרים השתנו",
+    "list": {
+      "type": "סוג",
+      "rooms": "חדרי שינה",
+      "bathrooms": "חדרי רחצה",
+      "area": "שטח",
+      "area_unit": "$t(area_unit)",
+      "price": "מחיר",
+      "status": "סטטוס",
+      "floor": "קומה",
+      "favourite--add": "בחר",
+      "parking_spots": "מקומות חניה"
+    },
+    "range": {
+      "floor": "קומה",
+      "area": "גודל",
+      "price": "מחיר",
+      "price_m2": "מחיר ל-$t(area_unit)",
+      "area_unit": "$t(area_unit)",
+      "price_unit": "$t(currency_label)"
+    },
+    "checkboxes": {
+      "rooms": "חדרי שינה",
+      "bathrooms": "חדרי רחצה",
+      "build": "מבנה",
+      "type": "סוג"
+    },
+    "reset": "אפס מסננים",
+    "apply": "החל",
+    "hide": "הסתר מסננים",
+    "show": "הצג מסננים",
+    "found": "נמצאו",
+    "from": "מ-",
+    "to": "עד",
+    "not-marked-message": "נכס זה אינו מסומן",
+    "openFilter": "פתח מסנן",
+    "enterUnitNumber": "הזן מספר יחידה",
+    "Search by number": "חפש לפי מספר"
+  },
+  "Flat": {
+    "calculator": "מחשבון",
+    "name": "דירה",
+    "explication": "פירוט שטחים",
+    "gallery": "גלריה",
+    "virtual_tour": "סיור בחדרים",
+    "floor_plan": "בורר קומות",
+    "other_flats_title": "יחידה זו בקומות אחרות",
+    "doc_title": "תיעוד",
+    "financial_terms_title": "תנאי מימון",
+    "construction_title": "התקדמות בנייה",
+    "video": "מצגת וידאו",
+    "discount": "הנחה",
+    "floor": "קומה",
+    "bathroom": "חדר רחצה",
+    "bedrooms": "חדרי שינה",
+    "garage": "חניה",
+    "pools": "בריכות",
+    "from_window_view": "נופי 360",
+    "scroll": "גלול",
+    "documentation": { "download": "הורד" },
+    "see_all_photos": "ראה את כל התמונות של {{count}}",
+    "explication_data": {
+      "floor_1": "קומת קרקע",
+      "floor_2": "קומה 1",
+      "floor_3": "קומה 2",
+      "floor_4": "גג",
+      "floor_5": "קומה עליונה",
+      "open_full_plan": "צפה כ-PDF"
+    },
+    "floor_planning": "תכנית קומה ומפרט",
+    "change_floor": "החלף קומה:",
+    "same_apartment_type": "יחידות מגורים זמינות",
+    "same_apartment_type_subtitle": "זמינות ומחירים עשויים להשתנות בהתאם לביקוש.",
+    "same_apartment_type_tips": "חקור יחידות מגורים זמינות כעת עם מחירים ותכניות מעודכנים.",
+    "buttons": {
+      "with": "3D",
+      "without": "2D",
+      "gallery_btn": "גלריה",
+      "showIn3d": "ב-3D",
+      "view": "צפה",
+      "windowView": "מהחלון",
+      "compare": "השווה",
+      "addedToCompare": "נוסף להשוואה",
+      "addedToCompare_mob": "בהשוואה",
+      "pdf": "PDF",
+      "3dTour": "סיור 3D",
+      "callback--1": "צור קשר עם המנהל",
+      "callback--2": "הזמן יחידה",
+      "planning2d": "תכנית 2D",
+      "planning3d": "תכנית 3D",
+      "furnished": "מרוהט",
+      "video": "צפה בדיווח וידאו"
+    },
+    "timer": { "timer-text": "עדיין נותר זמן להזמין במחיר זה" },
+    "information": {
+      "title": "מידע",
+      "sale": "סטטוס",
+      "build": "בית",
+      "number": "מספר",
+      "area": "שטח",
+      "allArea": "שטח כולל",
+      "life_area": "שטח מגורים",
+      "area_unit": "$t(area_unit)",
+      "rooms": "חדרי שינה",
+      "rooms_R": "R",
+      "floor": "קומה",
+      "price": "מחיר",
+      "priceText": " $t(currency_label)",
+      "type": "סוג",
+      "section": "אגף",
+      "price_m2": "מחיר $t(area_unit)",
+      "per": "לכל",
+      "priceHistory": "דינמיקת מחירים",
+      "floor_n_desktop": "מספר קומה",
+      "floor_n_mobile": "קומה מס'",
+      "viewPlanning": "צפה בתכנית",
+      "exterior_area": "שטח חיצוני"
+    },
+    "goToFloor": "תכנית קומה",
+    "flatPlan": "תכנית יחידת מגורים",
+    "goToFlat": "סקור נכס",
+    "hero": {
+      "title": "ATHOS",
+      "subtitle": "וילה",
+      "description": "הפרויקט החדש שלנו נמצא באזור היוקרתי של דרום מיאמי, בשכונת HIGH PINES הציורית, ממש בלב CORAL GABLES."
+    },
+    "faq": {
+      "faqTitle": "שאלות נפוצות",
+      "faq_question": { "1": "מה מחיר יחידת המגורים?" },
+      "faq_answer": { "1": "מחיר יחידת המגורים הוא" }
+    },
+    "exterior": {
+      "exteriorTitle": "עיצוב חוץ של הווילה",
+      "exteriorItemTitle": {
+        "1": "נופי זריחה: מגורים על החוף בהגדרה מחדש",
+        "2": "מפלט חופי בלעדי: המקלט שלך מחכה",
+        "3": "אלגנטיות מול האוקיינוס: סוויטות מאסטר עם נוף"
+      },
+      "exteriorItemDescription": {
+        "1": "התעורר לנופי זריחה עוצרי נשימה מהמרפסת הפרטית שלך.",
+        "2": "מצא את המקלט שלך במפלט החופי הבלעדי שלנו.",
+        "3": "התעורר לאוקיינוס ממש בפתח ביתך."
+      },
+      "exteriorContactButton": "צור קשר עם המנהל"
+    },
+    "manager": {
+      "call_to_action": "התקשר או שלח הודעה לסיוע מהיר.",
+      "schedule": "קבע ייעוץ פרטי עם יועץ המכירות שלך."
+    },
+    "contactUs": {
+      "form_title": "בואו נדבר",
+      "form_description": "גלה את כל הפרטים במשרד המכירות שלנו",
+      "contacts_title": "צור קשר",
+      "contacts_description": "הישאר מחובר — בחר את הדרך שלך",
+      "general_title": "אנשי קשר",
+      "phone": "טלפון ליצירת קשר:",
+      "email": "האימייל שלנו:",
+      "social": "מדיה חברתית:",
+      "working_hours": {
+        "title": "שעות פעילות",
+        "weekdays": "שני - שישי: 09:00 - 20:00",
+        "weekends": "שבת - ראשון: לוח זמנים גמיש"
+      },
+      "departmentTitle": { "1": "מחלקת מכירות", "2": "בנייה:" },
+      "departmentAddress": { "1": "ויניצה, רחוב מגיסטרצקה 82", "2": "ויניצה, רחוב קלצקה" },
+      "departmentAddressLink": "פתח ב-GOOGLE MAPS",
+      "introTitle": "לא תרצו לפספס את זה!",
+      "introDescription": "קבלו חדשות בלעדיות מהתעשייה ישירות לתיבת הדואר שלכם.",
+      "contactManagerName": "אלכס סמית'",
+      "contactManagerPosition": "מנהל מכירות",
+      "contactManagerEmailTitle": "אימייל:",
+      "ourAdvantages": "מדמיינים את עצמכם <br/>באחת מיחידות המגורים שלנו?",
+      "contactAdvantagesItem": {
+        "1": "ייעוץ מותאם אישית",
+        "2": "אפשרויות התאמה אישית",
+        "3": "פתרונות מימון",
+        "4": "ייעוץ עיצוב פנים",
+        "5": "פוטנציאל שכירות"
+      },
+      "contactButton": "צור איתנו קשר היום",
+      "bookButton": "קבע פגישה"
+    },
+    "virtual_tour_open": "חקור סיור",
+    "virtual_tour_close": "השהה",
+    "share": "שתף",
+    "brands": {
+      "title": "מפרט",
+      "subtitle": "מותגים הכלולים בביתכם",
+      "description": "הבתים שלנו נבנים בשיטת בנייה קלאסית באתר העבודה.",
+      "tips": "כל המפרטים ניתנים לשקיפות וייחוס."
+    },
+    "payment": {
+      "title": "לוח זמנים להזמנה ובנייה",
+      "description": "לוח זמנים שלב אחר שלב המראה את התקדמות הרכישה והבנייה.",
+      "end_text": "סוכן המכירות שלך ילווה אותך בכל שלב.",
+      "tips": "לוח זמנים זה ממחיש שלבים מרכזיים ברכישה."
+    },
+    "materials": {
+      "title": "תכונות וחומרים",
+      "subtitle": "חקור גימורים, טקסטורות וחומרים בשימוש ביחידה.",
+      "tips": "החומרים המוצגים כאן מייצגים גימורים נבחרים.",
+      "card_info": "התמונות מוצגות בקנה מידה אמיתי להבנת הטקסטורה.",
+      "watch_video": "צפה בווידאו",
+      "real_scale": {
+        "title": "ראה בקנה מידה אמיתי",
+        "tips": "תמונות בקנה מידה אמיתי להבנת המשטח."
+      },
+      "popup": { "lear_more": "למד עוד" }
+    },
+    "location": {
+      "title": "מיקום",
+      "subtitle": "כל מה שצריך — במרחק דקות ספורות",
+      "tips": "מפה זו מדגישה יעדים מרכזיים וזמני נסיעה."
+    },
+    "tour": {
+      "title": "סיור 3D סוחף",
+      "subtitle": "נווט בדירה בקנה מידה אמיתי — נוע בחופשיות בין החדרים.",
+      "tips": "סיור זה מאפשר לך לחקור את הדירה לפני קבלת החלטה."
+    }
+  },
+  "Floor": {
+    "title-1": "",
+    "changeFloor--": "החלף קומה:",
+    "title-2": "קומה",
+    "title-3": "מפלס",
+    "number_rooms": "מספר חדרי שינה",
+    "apps_from": "יחידות מגורים מ-",
+    "information": {
+      "title": "מידע",
+      "build": "מבנה",
+      "floor": "קומה",
+      "section": "אגף",
+      "price_m2_from": "החל מ-$t(currency_label) ל-$t(area_unit)",
+      "all-flats": "סה\"כ יחידות מגורים",
+      "free-flats": "זמין",
+      "free-flats--": "זמין:",
+      "from": "מ-",
+      "per_m2": "ל-$t(area_unit)",
+      "reviewFloor": "חקור תכנית קומה"
+    },
+    "filter": {
+      "1": "חדר שינה 1",
+      "2": "2 חדרי שינה",
+      "3": "3 חדרי שינה",
+      "4": "4 חדרי שינה",
+      "5": "5 חדרי שינה",
+      "all": "כל החדרים",
+      "title-mob": "חדרי שינה"
+    },
+    "floor-list": "קומות",
+    "goToFloor": "עבור לקומה"
+  },
+  "Plannings": {
+    "found": "נמצאו",
+    "found--from": "מ-",
+    "found--with": "עם",
+    "found-flats": "דירות",
+    "notFound": "אבל תסתכל על היחידות הללו",
+    "toggle-title": "פריסות",
+    "toggle-title-btn-cards": "כרטיסים",
+    "toggle-title-btn-list": "רשימה",
+    "toggle-title222": "כותרת"
+  },
+  "favourite--title": "השוואה",
+  "favourite--added": "השוואה (נוספו <span class=\"js-s3d__fv-count\"></span> יחידות)",
+  "favourite--added-mobile": "השוואה (נוספו <span class=\"js-s3d__fv-count\"></span>)",
+  "favourite--apartments": "יחידות מגורים",
+  "favourite--add": "בחר",
+  "favourite--empty-title": "לא נמצא דבר להשוואה",
+  "favourite--empty-text": "בחר פריסות והוסף אותן לרשימת ההשוואה",
+  "favourite--empty-button": "צפה ביחידות מגורים",
+  "favourite--show-differences": "הבדלים בלבד",
+  "card--link": "קרא עוד",
+  "card--add_to_compare": "הוסף להשוואה",
+  "card--has-vr": "סיור VR זמין",
+  "PopupFlyby": {
+    "title": "יחידת מגורים",
+    "description": "התכנון נמצא בבניין אחר. כדי לצפות בו במודל 3D, עליך לעבור לבלוק אחר.",
+    "btn": "שנה זווית"
+  },
+  "Error-popup": {
+    "title": "אירעה שגיאה",
+    "translate-info": "תועבר ל-3D Eden בעוד",
+    "link": "לראשי",
+    "messages": {
+      "not-find-data": "הנתונים הצפויים לא התקבלו",
+      "not-all-required-data-received": "לא התקבלו כל הנתונים הנדרשים",
+      "invalid-url": "נתונים שגויים בכתובת ה-URL",
+      "failed-request": "טעינת הנתונים נכשלה",
+      "network-error": "שגיאת רשת",
+      "application-error": "שגיאת אפליקציה",
+      "unknown-error": "שגיאה לא ידועה"
+    }
+  },
+  "Send-error-popup": {
+    "success": "נתוני השגיאה נשלחו בהצלחה לתמיכה הטכנית",
+    "failed": "נתוני השגיאה לא נשמרו, אנא הודע לתמיכה הטכנית"
+  },
+  "slider_popup": { "default": "וילה" },
+  "builds": { "1": "A", "2": "B", "3": "C", "4": "D", "5": "E" },
+  "rooms": {
+    "1": "חדר שינה 1",
+    "2": "2 חדרי שינה",
+    "3": "3 חדרי שינה",
+    "4": "4 חדרי שינה",
+    "5": "5 חדרי שינה"
+  },
+  "rooms-abbreviation": {
+    "1": "1 חד\"ש",
+    "2": "2 חד\"ש",
+    "3": "3 חד\"ש",
+    "4": "4 חד\"ש",
+    "5": "5 חד\"ש"
+  },
+  "sales": { "0": "נמכר", "1": "זמין", "2": "שמור", "3": "לא זמין", "4": "נמכר" },
+  "pins": {
+    "park_trc": "חנות",
+    "video": "חניית אורחים",
+    "zone": "חניית אורחים",
+    "walking_zone": "אזור הליכה",
+    "shop_1": "חנות מזון",
+    "playground_playground1": "מגרש משחקים",
+    "shop_coffee": "בית קפה",
+    "parking_underground": "חניה תת-קרקעית",
+    "commercial_zone": "שטחי מסחר",
+    "street_zamarstynivska": "רח' זמרסטיניבסקה",
+    "street_shidna": "רח' שידנה",
+    "street_kvitova": "רח' קוויטובה"
+  },
+  "loader": {
+    "load": "טוען תצוגה מקדימה",
+    "wait_a_little": "המתן מעט...",
+    "rotate_warning": "אנא החזק את הטלפון זקוף."
+  },
+  "currencies": { "USD": "$", "UAH": "₴", "EUR": "€" },
+  "Dropdown": { "title": "ניווט" },
+  "tutorial": {
+    "step_nav": "ניווט",
+    "step_nav_description": "ניתן לסובב את מודל ה-3D",
+    "step_interact": "כלים",
+    "step_interact_description": "כלים לאינטראקציה עם מודל ה-3D",
+    "ster_filter": "מסנן",
+    "ster_filter_description": "ניתן לסנן לפי הפרמטרים שלך",
+    "step_compare": "השוואה",
+    "step_compare_description": "ניתן להוסיף תכניות להשוואה",
+    "step_share": "שתף",
+    "step_share_description": "ניתן להעתיק קישור למודל",
+    "step_fullscreen": "מצב מסך מלא",
+    "step_fullscreen_description": "ניתן ליהנות מחוויית מסך מלא"
+  },
+  "monthes": {
+    "January": "ינואר",
+    "February": "פברואר",
+    "March": "מרץ",
+    "April": "אפריל",
+    "May": "מאי",
+    "June": "יוני",
+    "July": "יולי",
+    "August": "אוגוסט",
+    "September": "ספטמבר",
+    "October": "אוקטובר",
+    "November": "נובמבר",
+    "December": "דצמבר"
+  },
+  "from": "מ-",
+  "touchModePopup": {
+    "title": "זוהה מסך מגע במכשיר שלך. אנא בחר את אופן האינטראקציה:",
+    "mouse": "עכבר",
+    "touch": "מסך מגע",
+    "changeMode": "שנה מצב ל: {{mode}}"
+  },
+  "pdf_error": "משהו השתבש...",
+  "pdf_download": "הורד",
+  "pdf_ready": "ה-PDF שלך מוכן",
+  "pdf_preparing": "מכין...",
+  "SuccessFormPopup": {
+    "title": "תודה — אנחנו מטפלים בזה!",
+    "subtitle": { "1": "פנייתך בידיים טובות.", "2": "נדאג שהחלל הבא שלך ירגיש בדיוק נכון." },
+    "button": "סגור הודעה",
+    "text": "כבר התחלנו להכין את כל מה שצריך למסע שלך."
+  },
+  "asideMenu": {
+    "home": "בית",
+    "building_overview": "תכנית אב",
+    "availability": "זמינות",
+    "tours": "סיורים",
+    "video": "וידאו",
+    "brochure": "ברושור",
+    "location": "מיקום",
+    "contact": "צור קשר"
+  },
+  "infobox": { "available": "זמין" },
+  "audioGuide": { "play": "נגן", "repeat": "חזור", "turn_off": "כבה" },
+  "SmartoTours": {
+    "title": "סיור וירטואלי",
+    "floor": "קומה",
+    "Go to": "עבור אל",
+    "fullscreen": "מסך מלא",
+    "floor_show_or_hide": "הצג/הסתר תכנית קומה",
+    "menu": "תפריט",
+    "use_gyroscope": "השתמש במד תאוצה",
+    "motion_view": "תצוגת תנועה"
+  },
+  "Flyby": {
+    "mobile_scale_title_block": {
+      "title_1": "ברוכים הבאים ל-The Spinhouse!",
+      "title_2": "זום וסובב!"
+    }
+  },
+  "Reservation": {
+    "reservationPopup": {
+      "Step": "שלב",
+      "of": "מתוך",
+      "descr": { "1": "| ספר לנו עליך", "2": "| הסכם הזמנה", "3": "| תשלום פיקדון" }
+    }
+  },
+  "Amenities": {
+    "title": "שירותים",
+    "subtitle": "מרחבים משותפים המיועדים לנוחות ולחיי היומיום.",
+    "see_all_photos": "צפה בכל {{count}} התמונות",
+    "learn_more": "קרא עוד"
+  }
+}

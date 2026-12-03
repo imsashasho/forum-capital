@@ -1,0 +1,1470 @@
+{
+    "_faq": "ПРИКЛАД, а не робочий конфіг. Це архів контенту, який раніше був зашитий у defaultData_v3.js (демо-проєкт «123 Ocean», Palm Beach) — англійська з коментарів у коді + іспанська/португальська/китайська з блоку TRANSLATIONS. У рантаймі цей файл НЕ читається.",
+    "_faq_usage": "Робочий конфіг живе в settings.json → intro.landing (public/s3d/static/settings.json — жива копія, resources/s3d/static/settings.json — bundled fallback). Цей файл — зразок того, як виглядає повністю заповнений intro.landing на кількох мовах.",
+    "_faq_langs": "Мови тут: en/es/pt/zh. Набір довільний — резолвер бере ті ключі, які є: поточна мова → базова (pt-BR → pt) → en → перший наявний.",
+    "imagesBase": "/s3d/images/intro-v3/",
+    "urgency": {
+        "message": {
+            "en": "✦   Limited Release — {unitsCount} Exclusive Residences  ·  Now Pre-Selling from {minPrice}   ✦",
+            "es": "✦   Lanzamiento Limitado — {unitsCount} Exclusivas Residencias Frente al Mar  ·  Preventa desde {minPrice}   ✦",
+            "pt": "✦   Lançamento Limitado — {unitsCount} Residências Exclusivas Frente ao Mar  ·  Pré-venda a partir de {minPrice}   ✦",
+            "zh": "✦   限量发布 — {unitsCount} 套独家海滨公寓  ·  现正预售，起价 {minPrice}   ✦"
+        }
+    },
+    "nav": {
+        "logoSrc": "KWEJVx8XhvjwCcbp1OgFmnpQk.png",
+        "logoAlt": {
+            "en": "123 Ocean"
+        },
+        "links": [
+            {
+                "label": {
+                    "en": "Residences",
+                    "es": "Residencias",
+                    "pt": "Residências",
+                    "zh": "住宅"
+                },
+                "href": "#features"
+            },
+            {
+                "label": {
+                    "en": "Amenities",
+                    "es": "Amenidades",
+                    "pt": "Comodidades",
+                    "zh": "配套"
+                },
+                "href": "#amenities"
+            },
+            {
+                "label": {
+                    "en": "Location",
+                    "es": "Ubicación",
+                    "pt": "Localização",
+                    "zh": "位置"
+                },
+                "href": "#location"
+            },
+            {
+                "label": {
+                    "en": "Team",
+                    "es": "Equipo",
+                    "pt": "Equipe",
+                    "zh": "团队"
+                },
+                "href": "#team"
+            }
+        ]
+    },
+    "hero": {
+        "videoSrc": "https://dev-3d-version4-us.smarto.com.ua/wp-content/themes/3d/assets/images-wp/intro-v3/v5 - 123 Ocean.mp4",
+        "imageSrc": "q79TPI2MC7ySEiM72tPcv0Xwl8.webp",
+        "imageAlt": {
+            "en": "123 Ocean Palm Beach Shores"
+        },
+        "address": {
+            "en": "123 S Ocean Avenue, Palm Beach Shores, FL 33404"
+        },
+        "title": {
+            "en": "Oceanic",
+            "es": "Serenidad",
+            "pt": "Serenidade",
+            "zh": "海滨"
+        },
+        "titleEm": {
+            "en": "Serenity.",
+            "es": "Oceánica.",
+            "pt": "Oceânica.",
+            "zh": "静谧。"
+        },
+        "description": {
+            "en": "Twenty-seven exclusive oceanfront residences. Boutique coastal living where every detail is intentional.",
+            "es": "Veintisiete exclusivas residencias frente al mar. Vida costera boutique donde cada detalle es intencional.",
+            "pt": "Vinte e sete residências exclusivas frente ao mar. Vida costeira boutique onde cada detalhe é intencional.",
+            "zh": "二十七套独家海滨公寓。精品海岸生活，每一处细节都经过精心设计。"
+        },
+        "primaryCta": {
+            "en": "Schedule a Presentation",
+            "es": "Agendar una Presentación",
+            "pt": "Agendar uma Apresentação",
+            "zh": "预约介绍"
+        },
+        "secondaryCta": {
+            "en": "Explore Residences",
+            "es": "Explorar Residencias",
+            "pt": "Explorar Residências",
+            "zh": "了解住宅"
+        },
+        "exploreTarget": "features"
+    },
+    "intro": {
+        "label": {
+            "en": "Introducing ",
+            "es": "Presentando ",
+            "pt": "Apresentando ",
+            "zh": "走进 "
+        },
+        "title": {
+            "en": "Elevated Palm Beach",
+            "es": "Palm Beach Shores",
+            "pt": "Palm Beach Shores",
+            "zh": "尊享 Palm Beach"
+        },
+        "titleEm": {
+            "en": "Shores Living.",
+            "es": "Elevado.",
+            "pt": "Elevado.",
+            "zh": "Shores 生活。"
+        },
+        "paragraphs": {
+            "en": [
+                "123 Ocean is an exclusive six-story oceanfront boutique residential collection with 27 thoughtfully designed 1–3 bedroom beach houses that echo the calm, tactile essence of the shoreline.",
+                "Brought to life by an all-star team consisting of Lionbright Development, Arquitectonica, Asthetique, and Naturalficial, 123 Ocean offers timeless coastal living where the ebbs and flows of daily life feel effortless, private, and composed.",
+                "Everything is intentional."
+            ],
+            "es": [
+                "[Project name] es una exclusiva colección residencial boutique de seis pisos frente al mar con 27 casas de playa de 1 a 3 dormitorios cuidadosamente diseñadas que evocan la esencia calmada y táctil de la costa.",
+                "Concebido por un equipo de primer nivel formado por Lionbright Development, Arquitectonica, Asthetique y Naturalficial, 123 Ocean ofrece una vida costera atemporal donde el fluir de la vida diaria se siente sin esfuerzo, privado y sereno.",
+                "Todo es intencional."
+            ],
+            "pt": [
+                "[Project name] é uma exclusiva coleção residencial boutique de seis andares frente ao mar com 27 casas de praia cuidadosamente projetadas de 1 a 3 quartos que evocam a essência calma e tátil da orla.",
+                "Concebido por uma equipe de destaque formada por Lionbright Development, Arquitectonica, Asthetique e Naturalficial, o 123 Ocean oferece uma vida costeira atemporal onde o ritmo da vida diária se sente sem esforço, privado e sereno.",
+                "Tudo é intencional."
+            ],
+            "zh": [
+                "[Project name] 是一处独家的六层精品海滨住宅，拥有 27 套精心设计的 1 至 3 卧室海滨小屋，呼应了海岸线宁静而富有质感的气息。",
+                "由 Lionbright Development、Arquitectonica、Asthetique 和 Naturalficial 联袂打造，123 Ocean 提供超越时间的海岸生活，让日常的起伏变得从容、私密而雅致。",
+                "一切皆有深意。"
+            ]
+        },
+        "ctaLabel": {
+            "en": "Download Fact Sheet",
+            "es": "Descargar Ficha Técnica",
+            "pt": "Baixar Ficha Técnica",
+            "zh": "下载项目资料"
+        },
+        "images": [
+            {
+                "src": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                "alt": {
+                    "en": "123 Ocean Building Exterior"
+                }
+            },
+            {
+                "src": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                "alt": {
+                    "en": "123 Ocean Terrace"
+                }
+            },
+            {
+                "src": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                "alt": {
+                    "en": "123 Ocean Detail"
+                }
+            }
+        ]
+    },
+    "stats": {
+        "items": [
+            {
+                "num": "{unitsCount}",
+                "label": {
+                    "en": "Exclusive Residences",
+                    "es": "Residencias Exclusivas",
+                    "pt": "Residências Exclusivas",
+                    "zh": "套独家住宅"
+                }
+            },
+            {
+                "num": "6",
+                "label": {
+                    "en": "Stories",
+                    "es": "Pisos",
+                    "pt": "Andares",
+                    "zh": "层"
+                }
+            },
+            {
+                "num": "{minBedrooms}–{maxBedrooms}",
+                "label": {
+                    "en": "Bedrooms",
+                    "es": "Dormitorios",
+                    "pt": "Quartos",
+                    "zh": "卧室"
+                }
+            },
+            {
+                "num": "{minPrice}",
+                "label": {
+                    "en": "Starting Price",
+                    "es": "Precio Inicial",
+                    "pt": "Preço Inicial",
+                    "zh": "起售价格"
+                }
+            }
+        ]
+    },
+    "residences": {
+        "label": {
+            "en": "Residences",
+            "es": "Residencias",
+            "pt": "Residências",
+            "zh": "住宅"
+        },
+        "title": {
+            "en": "One to Three\nBedroom Oceanfront Homes",
+            "es": "Hogares Frente al Mar de\nUno a Tres Dormitorios",
+            "pt": "Residências Frente ao Mar de\nUm a Três Quartos",
+            "zh": "一至三卧室\n海滨住宅"
+        },
+        "subtitle": {
+            "en": "Thoughtfully designed spaces that balance comfort and coastal living. All pricing is subject to change.",
+            "es": "Espacios cuidadosamente diseñados que equilibran el confort y la vida costera. Todos los precios están sujetos a cambios.",
+            "pt": "Espaços cuidadosamente projetados que equilibram conforto e vida costeira. Todos os preços estão sujeitos a alterações.",
+            "zh": "精心设计的空间，在舒适与海岸生活之间取得平衡。所有价格均可能有所调整。"
+        },
+        "ctaLabel": {
+            "en": "Schedule a Presentation",
+            "es": "Agendar una Presentación",
+            "pt": "Agendar uma Apresentação",
+            "zh": "预约介绍"
+        },
+        "cards": [
+            {
+                "imageSrc": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                "imageAlt": {
+                    "en": "Two Bedroom"
+                },
+                "badge": {
+                    "en": "Available",
+                    "es": "Disponible",
+                    "pt": "Disponível",
+                    "zh": "在售"
+                },
+                "badgeVariant": "default",
+                "label": {
+                    "en": "Residence Type A · Floors 2–3",
+                    "es": "Tipo A · Pisos 2–3",
+                    "pt": "Tipo A · Andares 2–3",
+                    "zh": "A 型住宅 · 2–3 层"
+                },
+                "title": {
+                    "en": "Two Bedroom",
+                    "es": "Dos Dormitorios",
+                    "pt": "Dois Quartos",
+                    "zh": "两卧室"
+                },
+                "detail": {
+                    "en": "1,581 SF INTERIOR · 231 SF TERRACE · BAY VIEW",
+                    "es": "1.581 SF INTERIOR · 231 SF TERRAZA · VISTA A LA BAHÍA",
+                    "pt": "1.581 SF INTERIOR · 231 SF TERRAÇO · VISTA PARA A BAÍA",
+                    "zh": "室内 1,581 平方英尺 · 露台 231 平方英尺 · 海湾景观"
+                },
+                "price": {
+                    "en": "From $1,600,000",
+                    "es": "Desde $1.600.000",
+                    "pt": "A partir de $1.600.000",
+                    "zh": "起价 $1,600,000"
+                }
+            },
+            {
+                "imageSrc": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                "imageAlt": {
+                    "en": "Two–Three Bedroom"
+                },
+                "badge": {
+                    "en": "Available",
+                    "es": "Disponible",
+                    "pt": "Disponível",
+                    "zh": "在售"
+                },
+                "badgeVariant": "default",
+                "label": {
+                    "en": "Residence Type B · Floors 4–5",
+                    "es": "Tipo B · Pisos 4–5",
+                    "pt": "Tipo B · Andares 4–5",
+                    "zh": "B 型住宅 · 4–5 层"
+                },
+                "title": {
+                    "en": "Two–Three Bedroom",
+                    "es": "Dos–Tres Dormitorios",
+                    "pt": "Dois–Três Quartos",
+                    "zh": "两至三卧室"
+                },
+                "detail": {
+                    "en": "2,200 SF INTERIOR · 320 SF TERRACE · OCEAN VIEW",
+                    "es": "2.200 SF INTERIOR · 320 SF TERRAZA · VISTA AL OCÉANO",
+                    "pt": "2.200 SF INTERIOR · 320 SF TERRAÇO · VISTA PARA O OCEANO",
+                    "zh": "室内 2,200 平方英尺 · 露台 320 平方英尺 · 海景"
+                },
+                "price": {
+                    "en": "From $2,800,000",
+                    "es": "Desde $2.800.000",
+                    "pt": "A partir de $2.800.000",
+                    "zh": "起价 $2,800,000"
+                }
+            },
+            {
+                "imageSrc": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                "imageAlt": {
+                    "en": "Three Bedroom"
+                },
+                "badge": {
+                    "en": "Limited",
+                    "es": "Limitado",
+                    "pt": "Limitado",
+                    "zh": "限量"
+                },
+                "badgeVariant": "limited",
+                "label": {
+                    "en": "Residence Type C · Corner",
+                    "es": "Tipo C · Esquina",
+                    "pt": "Tipo C · Canto",
+                    "zh": "C 型住宅 · 转角"
+                },
+                "title": {
+                    "en": "Three Bedroom",
+                    "es": "Tres Dormitorios",
+                    "pt": "Três Quartos",
+                    "zh": "三卧室"
+                },
+                "detail": {
+                    "en": "2,900 SF INTERIOR · 480 SF TERRACE · PANORAMIC",
+                    "es": "2.900 SF INTERIOR · 480 SF TERRAZA · PANORÁMICA",
+                    "pt": "2.900 SF INTERIOR · 480 SF TERRAÇO · PANORÂMICA",
+                    "zh": "室内 2,900 平方英尺 · 露台 480 平方英尺 · 全景"
+                },
+                "price": {
+                    "en": "From $4,200,000",
+                    "es": "Desde $4.200.000",
+                    "pt": "A partir de $4.200.000",
+                    "zh": "起价 $4,200,000"
+                }
+            },
+            {
+                "imageSrc": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                "imageAlt": {
+                    "en": "Three–Four Bedroom"
+                },
+                "badge": {
+                    "en": "1 Available",
+                    "es": "1 Disponible",
+                    "pt": "1 Disponível",
+                    "zh": "仅余 1 套"
+                },
+                "badgeVariant": "limited",
+                "label": {
+                    "en": "Penthouse · Floor 6",
+                    "es": "Ático · Piso 6",
+                    "pt": "Cobertura · Andar 6",
+                    "zh": "顶层公寓 · 6 层"
+                },
+                "title": {
+                    "en": "Three–Four Bedroom",
+                    "es": "Tres–Cuatro Dormitorios",
+                    "pt": "Três–Quatro Quartos",
+                    "zh": "三至四卧室"
+                },
+                "detail": {
+                    "en": "3,877 SF INTERIOR · 600 SF TERRACE · 360° PANORAMA",
+                    "es": "3.877 SF INTERIOR · 600 SF TERRAZA · PANORAMA 360°",
+                    "pt": "3.877 SF INTERIOR · 600 SF TERRAÇO · PANORAMA 360°",
+                    "zh": "室内 3,877 平方英尺 · 露台 600 平方英尺 · 360° 全景"
+                },
+                "price": {
+                    "en": "From $7,200,000",
+                    "es": "Desde $7.200.000",
+                    "pt": "A partir de $7.200.000",
+                    "zh": "起价 $7,200,000"
+                }
+            }
+        ]
+    },
+    "features": {
+        "label": {
+            "en": "Residence Features",
+            "es": "Características de la Residencia",
+            "pt": "Características das Residências",
+            "zh": "住宅特色"
+        },
+        "title": {
+            "en": "Crafted for Coastal Living",
+            "es": "Diseñado para la Vida Costera",
+            "pt": "Concebido para a Vida Costeira",
+            "zh": "为海岸生活精心打造"
+        },
+        "cells": [
+            {
+                "imageSrc": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                "label": {
+                    "en": "Great Room",
+                    "es": "Gran Salón",
+                    "pt": "Sala de Estar",
+                    "zh": "大客厅"
+                }
+            },
+            {
+                "imageSrc": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                "label": {
+                    "en": "Oceanfront Terrace",
+                    "es": "Terraza Frente al Mar",
+                    "pt": "Terraço Frente ao Mar",
+                    "zh": "海滨露台"
+                }
+            },
+            {
+                "imageSrc": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                "label": {
+                    "en": "Primary Suite",
+                    "es": "Suite Principal",
+                    "pt": "Suíte Principal",
+                    "zh": "主卧套房"
+                }
+            }
+        ],
+        "items": [
+            {
+                "title": {
+                    "en": "Chef's Kitchens",
+                    "es": "Cocinas Gourmet",
+                    "pt": "Cozinhas Gourmet",
+                    "zh": "主厨厨房"
+                },
+                "body": {
+                    "en": "Both kitchen schemes feature sculptural stone countertops, integrated appliances, and warm wood cabinetry balancing simplicity with material richness.",
+                    "es": "Ambos esquemas de cocina presentan encimeras de piedra esculturales, electrodomésticos integrados y armarios de madera cálida que equilibran la simplicidad con la riqueza de materiales.",
+                    "pt": "Ambos os esquemas de cozinha apresentam bancadas de pedra esculturais, eletrodomésticos integrados e armários de madeira quente que equilibram a simplicidade com a riqueza de materiais.",
+                    "zh": "两种厨房方案均配备雕塑感石质台面、嵌入式电器和暖木橱柜，在简约与材质丰富之间取得平衡。"
+                }
+            },
+            {
+                "title": {
+                    "en": "Oceanfront Terrace",
+                    "es": "Terraza Frente al Mar",
+                    "pt": "Terraço Frente ao Mar",
+                    "zh": "海滨露台"
+                },
+                "body": {
+                    "en": "Spacious terraces, natural materials, and panoramic views in both directions — toward the Atlantic and the entire coastal landscape.",
+                    "es": "Terrazas amplias, materiales naturales y vistas panorámicas en ambas direcciones — hacia el Atlántico y todo el paisaje costero.",
+                    "pt": "Terraços espaçosos, materiais naturais e vistas panorâmicas em ambas as direções — em direção ao Atlântico e a toda a paisagem costeira.",
+                    "zh": "宽敞的露台、天然材料和双向全景视野——朝向大西洋及整片海岸风光。"
+                }
+            },
+            {
+                "title": {
+                    "en": "Direct Elevator Entry",
+                    "es": "Acceso Directo en Ascensor",
+                    "pt": "Acesso Direto por Elevador",
+                    "zh": "私人电梯直达"
+                },
+                "body": {
+                    "en": "Private elevator access opens directly to your foyer. No corridors, no compromise — arrival is always an event.",
+                    "es": "El acceso privado en ascensor se abre directamente a su recibidor. Sin pasillos, sin compromisos — la llegada es siempre un evento.",
+                    "pt": "O acesso privado por elevador abre diretamente para o seu hall de entrada. Sem corredores, sem compromisso — a chegada é sempre um evento.",
+                    "zh": "专属电梯入口直接通向您的门厅。无走廊，无折衷——每次归家都是一场仪式。"
+                }
+            },
+            {
+                "title": {
+                    "en": "Floor-to-Ceiling Glass",
+                    "es": "Acristalamiento Suelo–Techo",
+                    "pt": "Vidro do Piso ao Teto",
+                    "zh": "落地玻璃幕墙"
+                },
+                "body": {
+                    "en": "Expansive glazing frames ocean panoramas from every principal room, flooding each residence with natural Atlantic light.",
+                    "es": "Los amplios ventanales enmarcan panoramas oceánicos desde cada estancia principal, inundando cada residencia con luz atlántica natural.",
+                    "pt": "Envidraçamento amplo enquadra panoramas oceânicos a partir de cada cômodo principal, inundando cada residência com luz atlântica natural.",
+                    "zh": "宽广的玻璃幕墙在每个主要房间框出海洋全景，让大西洋的自然光充盈每一套住宅。"
+                }
+            },
+            {
+                "title": {
+                    "en": "White Oak & Soft Brass",
+                    "es": "Roble Blanco y Bronce Suave",
+                    "pt": "Carvalho Branco e Latão Suave",
+                    "zh": "白橡木与柔金"
+                },
+                "body": {
+                    "en": "Warm wood accents and soft brass hardware echo the coastal palette — materials chosen for beauty, texture, and enduring quality.",
+                    "es": "Los cálidos acabados de madera y los herrajes de bronce suave evocan la paleta costera — materiales elegidos por su belleza, textura y durabilidad.",
+                    "pt": "Acabamentos de madeira quente e ferragens de latão suave evocam a paleta costeira — materiais escolhidos pela beleza, textura e qualidade duradoura.",
+                    "zh": "暖调木质元素与柔金色调五金配件呼应海岸调色盘——材料因美感、质感和持久品质而精心选择。"
+                }
+            },
+            {
+                "title": {
+                    "en": "Bosch Appliances",
+                    "es": "Electrodomésticos Bosch",
+                    "pt": "Eletrodomésticos Bosch",
+                    "zh": "博世电器"
+                },
+                "body": {
+                    "en": "Fully integrated Bosch appliance packages in both kitchen schemes, selected for precision performance and seamless design.",
+                    "es": "Paquetes de electrodomésticos Bosch completamente integrados en ambos esquemas de cocina, seleccionados por su precisión y diseño impecable.",
+                    "pt": "Pacotes de eletrodomésticos Bosch totalmente integrados em ambos os esquemas de cozinha, selecionados por desempenho preciso e design impecável.",
+                    "zh": "两种厨房方案均配备全嵌入式博世电器，以精准性能和无缝设计著称。"
+                }
+            }
+        ]
+    },
+    "designQuote": {
+        "imageSrc": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+        "imageAlt": {
+            "en": "Behind the Design"
+        },
+        "label": {
+            "en": "Behind the Design",
+            "es": "Detrás del Diseño",
+            "pt": "Por Trás do Design",
+            "zh": "设计理念"
+        },
+        "title": {
+            "en": "A Freestanding\nScuptural Object",
+            "es": "Un Objeto\nEscultórico Independiente",
+            "pt": "Um Objeto\nEscultórico Autônomo",
+            "zh": "独立的\n雕塑艺术品"
+        },
+        "quote": {
+            "en": "\"The building presents not as an infill development but as a freestanding sculptural object. The residences are designed to take advantage of the best views. The four facades maximize access to natural light. The small floor plates convey exclusivity and intimacy.\"",
+            "es": "\"El edificio no se presenta como un desarrollo de relleno sino como un objeto escultórico independiente. Las residencias están diseñadas para aprovechar las mejores vistas. Las cuatro fachadas maximizan el acceso a la luz natural. Las pequeñas plantas transmiten exclusividad e intimidad.\"",
+            "pt": "\"O edifício não se apresenta como um desenvolvimento de preenchimento, mas como um objeto escultórico autônomo. As residências são projetadas para aproveitar as melhores vistas. As quatro fachadas maximizam o acesso à luz natural. As plantas pequenas transmitem exclusividade e intimidade.\"",
+            "zh": "\"这座建筑不以填充式开发的姿态呈现，而是一件独立的雕塑艺术品。住宅的设计旨在充分利用最佳视野。四个立面最大化自然采光。小型楼层平面传递出独特性与亲密感。\""
+        },
+        "cite": {
+            "en": "Bernardo Fort-Brescia · Arquitectonica",
+            "es": "Bernardo Fort-Brescia · Arquitectonica",
+            "pt": "Bernardo Fort-Brescia · Arquitectonica",
+            "zh": "Bernardo Fort-Brescia · Arquitectonica"
+        }
+    },
+    "amenities": {
+        "heroImageSrc": "SEZEAIZsIdNz5JFnLXck18CA5ho.webp",
+        "heroImageAlt": {
+            "en": "123 Ocean Amenities"
+        },
+        "heroLabel": {
+            "en": "Amenities",
+            "es": "Amenidades",
+            "pt": "Comodidades",
+            "zh": "配套设施"
+        },
+        "heroTitle": {
+            "en": "Amenities",
+            "es": "Amenidades",
+            "pt": "Comodidades",
+            "zh": "配套设施"
+        },
+        "heroTitleEm": {
+            "en": "Highlights",
+            "es": "Destacadas",
+            "pt": "em Destaque",
+            "zh": "精选"
+        },
+        "cards": [
+            {
+                "imageSrc": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                "title": {
+                    "en": "Lobby Lounge",
+                    "es": "Salón del Lobby",
+                    "pt": "Lounge do Lobby",
+                    "zh": "大堂休息区"
+                },
+                "body": {
+                    "en": "Straw, pecky cypress, coral stone, and woven jute — a light-filled arrival layered with natural texture.",
+                    "es": "Paja, ciprés rugoso, piedra coral y yute tejido — una llegada luminosa con textura natural.",
+                    "pt": "Palha, cipreste rugoso, pedra coral e juta trançada — uma chegada luminosa com textura natural.",
+                    "zh": "稻草、糙柏木、珊瑚石和编织黄麻——光线充足的入口，层次丰富的天然质感。"
+                }
+            },
+            {
+                "imageSrc": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                "title": {
+                    "en": "Resident Lounge & Concierge",
+                    "es": "Salón de Residentes y Conserjería",
+                    "pt": "Lounge de Residentes e Concierge",
+                    "zh": "住户休息室与礼宾服务"
+                },
+                "body": {
+                    "en": "Custom furniture, woven rugs, and warm wood tones set the tone for daily rituals and quiet gatherings.",
+                    "es": "Muebles personalizados, alfombras tejidas y tonos de madera cálida marcan el ritmo de los rituales diarios y las reuniones íntimas.",
+                    "pt": "Móveis personalizados, tapetes trançados e tons de madeira quente definem o ritmo dos rituais diários e dos encontros íntimos.",
+                    "zh": "定制家具、编织地毯和暖木色调为日常仪式与私密聚会营造基调。"
+                }
+            },
+            {
+                "imageSrc": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                "title": {
+                    "en": "Pool & Sun Deck",
+                    "es": "Piscina y Solarium",
+                    "pt": "Piscina e Deck Solar",
+                    "zh": "泳池与日光甲板"
+                },
+                "body": {
+                    "en": "An oceanfront pool sanctuary surrounded by Naturalficial's lush site-specific landscape.",
+                    "es": "Un santuario de piscina frente al mar rodeado por el exuberante paisaje del lugar de Naturalficial.",
+                    "pt": "Um santuário de piscina frente ao mar cercado pela exuberante paisagem específica de Naturalficial.",
+                    "zh": "海滨泳池圣地，四周环绕 Naturalficial 精心设计的场地专属绿植。"
+                }
+            },
+            {
+                "imageSrc": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                "title": {
+                    "en": "Wellness Suite",
+                    "es": "Suite de Bienestar",
+                    "pt": "Suíte de Bem-Estar",
+                    "zh": "健康套房"
+                },
+                "body": {
+                    "en": "Infrared sauna, ice bath, and treatment area wrapped in dark pearl tones — designed for deep reset.",
+                    "es": "Sauna infrarroja, baño de hielo y zona de tratamiento envueltos en tonos de perla oscura — diseñados para la recuperación profunda.",
+                    "pt": "Sauna infravermelha, banho de gelo e área de tratamento envoltos em tons de pérola escura — projetados para recuperação profunda.",
+                    "zh": "红外线桑拿、冰浴和护理区，笼罩在深珍珠色调中——专为深度恢复而设计。"
+                }
+            },
+            {
+                "imageSrc": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                "title": {
+                    "en": "Fitness Studio",
+                    "es": "Gimnasio",
+                    "pt": "Estúdio de Fitness",
+                    "zh": "健身室"
+                },
+                "body": {
+                    "en": "Boutique-caliber equipment and natural light — movement as ritual, not routine.",
+                    "es": "Equipamiento de nivel boutique y luz natural — el movimiento como ritual, no como rutina.",
+                    "pt": "Equipamentos de nível boutique e luz natural — o movimento como ritual, não como rotina.",
+                    "zh": "精品级设备与自然采光——运动是一种仪式，而非惯例。"
+                }
+            },
+            {
+                "imageSrc": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                "title": {
+                    "en": "Children's Play Space",
+                    "es": "Zona de Juegos Infantiles",
+                    "pt": "Espaço de Recreação Infantil",
+                    "zh": "儿童游乐空间"
+                },
+                "body": {
+                    "en": "A sculptural, coastal-inspired setting shaped for creativity — natural materials and rounded forms.",
+                    "es": "Un entorno escultórico de inspiración costera diseñado para la creatividad — materiales naturales y formas redondeadas.",
+                    "pt": "Um ambiente escultórico de inspiração costeira moldado para a criatividade — materiais naturais e formas arredondadas.",
+                    "zh": "受海岸启发的雕塑式空间，专为培养创造力而设计——天然材料与圆润造型。"
+                }
+            }
+        ],
+        "items": [
+            {
+                "title": {
+                    "en": "Lobby Lounge",
+                    "es": "Salón del Lobby",
+                    "pt": "Lounge do Lobby",
+                    "zh": "大堂休息区"
+                },
+                "body": {
+                    "en": "A light-filled arrival space layered with natural textures — straw, pecky cypress, coral stone, and woven jute. Custom seating with curved forms and handwoven textiles in soft pearl tones gives the space warmth and artistry.",
+                    "es": "Un espacio de llegada luminoso con texturas naturales — paja, ciprés rugoso, piedra coral y yute tejido. Asientos personalizados con formas curvas y textiles artesanales en suaves tonos perla.",
+                    "pt": "Um espaço de chegada luminoso com texturas naturais — palha, cipreste rugoso, pedra coral e juta trançada. Assentos personalizados com formas curvas e têxteis artesanais em tons suaves de pérola.",
+                    "zh": "光线充足的入口空间，层次丰富的天然质感——稻草、糙柏木、珊瑚石和编织黄麻。定制座椅采用曲线造型和手工纺织品，以柔和珍珠色调赋予空间温度与艺术感。"
+                }
+            },
+            {
+                "title": {
+                    "en": "Resident Lounge & Concierge",
+                    "es": "Salón de Residentes y Conserjería",
+                    "pt": "Lounge de Residentes e Concierge",
+                    "zh": "住户休息室与礼宾服务"
+                },
+                "body": {
+                    "en": "Curated for ease and intimacy. Custom furniture, woven rugs, and warm wood tones set the tone for daily rituals or quiet gatherings. Subtle references to vintage Palm Beach design add local context.",
+                    "es": "Diseñado para la facilidad y la intimidad. Muebles personalizados, alfombras tejidas y tonos cálidos de madera establecen el tono de los rituales diarios o las reuniones tranquilas.",
+                    "pt": "Concebido para facilidade e intimidade. Móveis personalizados, tapetes trançados e tons de madeira quente definem o ritmo dos rituais diários ou dos encontros tranquilos.",
+                    "zh": "专为轻松与亲密而设计。定制家具、编织地毯和暖木色调为日常仪式或安静聚会营造基调，融合了棕榈滩复古设计的微妙参考。"
+                }
+            },
+            {
+                "title": {
+                    "en": "Children's Play Space",
+                    "es": "Zona de Juegos Infantiles",
+                    "pt": "Espaço de Recreação Infantil",
+                    "zh": "儿童游乐空间"
+                },
+                "body": {
+                    "en": "A sculptural, coastal-inspired setting shaped for creativity. Natural materials and rounded forms invite movement and imaginative play, without overwhelming the senses.",
+                    "es": "Un entorno escultórico de inspiración costera diseñado para la creatividad. Materiales naturales y formas redondeadas invitan al movimiento y al juego imaginativo.",
+                    "pt": "Um ambiente escultórico de inspiração costeira moldado para a criatividade. Materiais naturais e formas arredondadas convidam ao movimento e ao jogo imaginativo.",
+                    "zh": "受海岸启发的雕塑式空间，专为培养创造力而设计。天然材料与圆润造型鼓励运动与富有想象力的玩耍，而不会令感官不堪重负。"
+                }
+            },
+            {
+                "title": {
+                    "en": "Wellness Suite",
+                    "es": "Suite de Bienestar",
+                    "pt": "Suíte de Bem-Estar",
+                    "zh": "健康套房"
+                },
+                "body": {
+                    "en": "Infrared sauna, ice bath, and treatment area within a cave-like space wrapped in dark pearl tones. Designed for deep reset, the palette echoes the subtle iridescence of black shell.",
+                    "es": "Sauna infrarroja, baño de hielo y zona de tratamiento en un espacio envuelto en tonos de perla oscura. Diseñado para la recuperación profunda.",
+                    "pt": "Sauna infravermelha, banho de gelo e área de tratamento em um espaço envolto em tons de pérola escura. Projetado para recuperação profunda.",
+                    "zh": "红外线桑拿、冰浴和护理区，位于深珍珠色调包裹的洞穴式空间中。专为深度恢复而设计。"
+                }
+            },
+            {
+                "title": {
+                    "en": "Fitness Studio",
+                    "es": "Gimnasio",
+                    "pt": "Estúdio de Fitness",
+                    "zh": "健身室"
+                },
+                "body": {
+                    "en": "A boutique-caliber fitness studio with premium equipment, natural light, and a design language that makes movement feel like ritual rather than routine.",
+                    "es": "Un gimnasio de nivel boutique con equipamiento premium, luz natural y un lenguaje de diseño que hace del movimiento un ritual.",
+                    "pt": "Um estúdio de fitness de nível boutique com equipamentos premium, luz natural e uma linguagem de design que faz do movimento um ritual.",
+                    "zh": "精品级健身室，配备高端设备、自然采光与设计语言，让运动成为一种仪式，而非日常惯例。"
+                }
+            },
+            {
+                "title": {
+                    "en": "Pool & Sun Deck",
+                    "es": "Piscina y Solarium",
+                    "pt": "Piscina e Deck Solar",
+                    "zh": "泳池与日光甲板"
+                },
+                "body": {
+                    "en": "An oceanfront pool and sun deck surrounded by Naturalficial's lush, site-specific landscape — a sanctuary where the boundary between land and sea dissolves completely.",
+                    "es": "Una piscina frente al mar y solarium rodeados por el exuberante paisaje de Naturalficial — un santuario donde el límite entre tierra y mar se disuelve.",
+                    "pt": "Uma piscina frente ao mar e deck solar cercados pela exuberante paisagem de Naturalficial — um santuário onde a fronteira entre terra e mar se dissolve completamente.",
+                    "zh": "Naturalficial 精心设计的茂盛场地专属绿植环绕的海滨泳池与日光甲板——陆地与海洋的边界在此消融。"
+                }
+            }
+        ]
+    },
+    "explore": {
+        "label": {
+            "en": "Explore",
+            "es": "Explorar",
+            "pt": "Explorar",
+            "zh": "探索"
+        },
+        "title": {
+            "en": "Explore",
+            "es": "Explorar",
+            "pt": "Explorar",
+            "zh": "探索"
+        },
+        "subtitle": {
+            "en": "Watch how 123 Ocean transforms the way you experience coastal living. Click to explore the full project.",
+            "es": "Descubre cómo 123 Ocean transforma la manera de experimentar la vida costera. Haz clic para explorar el proyecto completo.",
+            "pt": "Descubra como o 123 Ocean transforma a forma como você experiencia a vida costeira. Clique para explorar o projeto completo.",
+            "zh": "感受 123 Ocean 如何革新您体验海岸生活的方式。点击探索完整项目。"
+        },
+        "ctaLabel": {
+            "en": "Explore Residences →",
+            "es": "Explorar Residencias →",
+            "pt": "Explorar Residências →",
+            "zh": "探索住宅 →"
+        },
+        "ctaAction": "flyby",
+        "tourUrl": "https://apartment-tours.smartorange.com.ua/en/tour/123oceanave-walkway",
+        "cards": [
+            {
+                "id": "flyover",
+                "imageSrc": "q79TPI2MC7ySEiM72tPcv0Xwl8.webp",
+                "title": {
+                    "en": "Building Flyover",
+                    "es": "Sobrevuelo del Edificio",
+                    "pt": "Sobrevoo do Edifício",
+                    "zh": "建筑飞越体验"
+                },
+                "type": {
+                    "en": "3D Tour",
+                    "es": "Tour 3D",
+                    "pt": "Tour 3D",
+                    "zh": "3D 导览"
+                },
+                "tourUrl": "https://apartment-tours.smartorange.com.ua/wp-json/wp/v2/get-tour-v2?id=9487"
+            },
+            {
+                "id": "walkthrough",
+                "imageSrc": "q79TPI2MC7ySEiM72tPcv0Xwl8.webp",
+                "title": {
+                    "en": "Interior Walkthrough",
+                    "es": "Recorrido Interior",
+                    "pt": "Visita Interior",
+                    "zh": "室内漫游"
+                },
+                "type": {
+                    "en": "3D Tour",
+                    "es": "Tour 3D",
+                    "pt": "Tour 3D",
+                    "zh": "3D 导览"
+                },
+                "tourUrl": "https://apartment-tours.smartorange.com.ua/wp-json/wp/v2/get-tour-v2?id=9487"
+            },
+            {
+                "id": "amenities",
+                "imageSrc": "q79TPI2MC7ySEiM72tPcv0Xwl8.webp",
+                "title": {
+                    "en": "Amenities Tour",
+                    "es": "Tour de Amenidades",
+                    "pt": "Tour de Comodidades",
+                    "zh": "配套设施导览"
+                },
+                "type": {
+                    "en": "3D Tour",
+                    "es": "Tour 3D",
+                    "pt": "Tour 3D",
+                    "zh": "3D 导览"
+                },
+                "tourUrl": "https://apartment-tours.smartorange.com.ua/wp-json/wp/v2/get-tour-v2?id=9487"
+            }
+        ]
+    },
+    "location": {
+        "label": {
+            "en": "Location",
+            "es": "Ubicación",
+            "pt": "Localização",
+            "zh": "位置"
+        },
+        "title": {
+            "en": "The Heart of the Gold Coast",
+            "es": "El Corazón de la Costa Dorada",
+            "pt": "O Coração da Costa do Ouro",
+            "zh": "黄金海岸的核心"
+        },
+        "cards": [
+            {
+                "imageSrc": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                "label": {
+                    "en": "Worth Avenue",
+                    "es": "Worth Avenue",
+                    "pt": "Worth Avenue",
+                    "zh": "Worth Avenue"
+                }
+            },
+            {
+                "imageSrc": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                "label": {
+                    "en": "Palm Beach",
+                    "es": "Palm Beach",
+                    "pt": "Palm Beach",
+                    "zh": "Palm Beach"
+                }
+            },
+            {
+                "imageSrc": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                "label": {
+                    "en": "Jupiter",
+                    "es": "Jupiter",
+                    "pt": "Jupiter",
+                    "zh": "Jupiter"
+                }
+            },
+            {
+                "imageSrc": "qC98fYGHYpMtT0X6F8MR1fMFyD4.png",
+                "label": {
+                    "en": "Juno Beach",
+                    "es": "Juno Beach",
+                    "pt": "Juno Beach",
+                    "zh": "Juno Beach"
+                }
+            }
+        ],
+        "description": {
+            "en": "Situated directly on the Atlantic at 123 S Ocean Avenue, Palm Beach Shores places you at the center of Florida's Gold Coast — moments from Worth Avenue's legendary boutiques, Palm Beach's cultural landmarks, and the pristine shores of Jupiter and Juno Beach. A sanctuary on the coast, designed for those who seek beauty, balance, and belonging.",
+            "es": "Situado directamente en el Atlántico en 123 S Ocean Avenue, Palm Beach Shores te coloca en el centro de la Costa Dorada de Florida — a minutos de las legendarias boutiques de Worth Avenue, los hitos culturales de Palm Beach y las prístinas costas de Jupiter y Juno Beach. Un santuario en la costa, diseñado para quienes buscan belleza, equilibrio y pertenencia.",
+            "pt": "Situado diretamente no Atlântico em 123 S Ocean Avenue, Palm Beach Shores te coloca no centro da Costa do Ouro da Flórida — a minutos das lendárias boutiques da Worth Avenue, dos marcos culturais de Palm Beach e das praias pristinas de Jupiter e Juno Beach. Um santuário na costa, projetado para aqueles que buscam beleza, equilíbrio e pertencimento.",
+            "zh": "位于 123 S Ocean Avenue 的大西洋沿岸，Palm Beach Shores 将您置于佛罗里达黄金海岸的中心——距 Worth Avenue 的传奇精品店、棕榈滩文化地标以及 Jupiter 和 Juno Beach 原始海滩仅数分钟车程。一处海岸圣地，专为追求美感、平衡与归属感的人而设计。"
+        },
+        "distances": [
+            {
+                "place": {
+                    "en": "Beach Access",
+                    "es": "Acceso a la Playa",
+                    "pt": "Acesso à Praia",
+                    "zh": "海滩通道"
+                },
+                "dist": {
+                    "en": "Steps",
+                    "es": "A pasos",
+                    "pt": "Passos",
+                    "zh": "步行即达"
+                }
+            },
+            {
+                "place": {
+                    "en": "Palm Beach Shores Center",
+                    "es": "Centro de Palm Beach Shores",
+                    "pt": "Centro de Palm Beach Shores",
+                    "zh": "Palm Beach Shores 中心"
+                },
+                "dist": {
+                    "en": "Next Door",
+                    "es": "Al lado",
+                    "pt": "Ao Lado",
+                    "zh": "毗邻"
+                }
+            },
+            {
+                "place": {
+                    "en": "Worth Avenue",
+                    "es": "Worth Avenue",
+                    "pt": "Worth Avenue",
+                    "zh": "Worth Avenue"
+                },
+                "dist": {
+                    "en": "10 min",
+                    "es": "10 min",
+                    "pt": "10 min",
+                    "zh": "10 分钟"
+                }
+            },
+            {
+                "place": {
+                    "en": "Palm Beach Intl. Airport",
+                    "es": "Aeropuerto Int. Palm Beach",
+                    "pt": "Aeroporto Int. de Palm Beach",
+                    "zh": "棕榈滩国际机场"
+                },
+                "dist": {
+                    "en": "20 min",
+                    "es": "20 min",
+                    "pt": "20 min",
+                    "zh": "20 分钟"
+                }
+            },
+            {
+                "place": {
+                    "en": "Jupiter",
+                    "es": "Jupiter",
+                    "pt": "Jupiter",
+                    "zh": "Jupiter"
+                },
+                "dist": {
+                    "en": "25 min",
+                    "es": "25 min",
+                    "pt": "25 min",
+                    "zh": "25 分钟"
+                }
+            },
+            {
+                "place": {
+                    "en": "Miami International",
+                    "es": "Miami Internacional",
+                    "pt": "Miami Internacional",
+                    "zh": "迈阿密国际机场"
+                },
+                "dist": {
+                    "en": "90 min",
+                    "es": "90 min",
+                    "pt": "90 min",
+                    "zh": "90 分钟"
+                }
+            }
+        ]
+    },
+    "team": {
+        "label": {
+            "en": "The Team",
+            "es": "El Equipo",
+            "pt": "A Equipe",
+            "zh": "团队"
+        },
+        "title": {
+            "en": "An All-Star\nCreative Team",
+            "es": "Un Equipo Creativo\nDe Primer Nivel",
+            "pt": "Uma Equipe Criativa\nDe Elite",
+            "zh": "全明星\n创意团队"
+        },
+        "subtitle": {
+            "en": "Four of the industry's most distinguished firms, united by a shared commitment to excellence and a deep reverence for the Palm Beach Shores coastline.",
+            "es": "Cuatro de los estudios más distinguidos del sector, unidos por un compromiso compartido con la excelencia y un profundo respeto por la costa de Palm Beach Shores.",
+            "pt": "Quatro dos escritórios mais distintos do setor, unidos por um compromisso compartilhado com a excelência e um profundo respeito pela costa de Palm Beach Shores.",
+            "zh": "四家业内最杰出的公司，以共同的卓越承诺和对 Palm Beach Shores 海岸线的深厚敬意汇聚于此。"
+        },
+        "members": [
+            {
+                "role": {
+                    "en": "Developer",
+                    "es": "Promotor",
+                    "pt": "Incorporador",
+                    "zh": "开发商"
+                },
+                "firm": {
+                    "en": "Lionbright Development",
+                    "es": "Lionbright Development",
+                    "pt": "Lionbright Development",
+                    "zh": "Lionbright Development"
+                },
+                "desc": {
+                    "en": "Palm Beach–rooted luxury developer with a reputation for boutique projects of exceptional quality and community sensitivity.",
+                    "es": "Promotor de lujo con raíces en Palm Beach, reconocido por proyectos boutique de calidad excepcional y sensibilidad comunitaria.",
+                    "pt": "Incorporador de luxo com raízes em Palm Beach, reconhecido por projetos boutique de qualidade excepcional e sensibilidade comunitária.",
+                    "zh": "扎根 Palm Beach 的豪华开发商，以出色品质的精品项目和社区敏感性而享誉业界。"
+                }
+            },
+            {
+                "role": {
+                    "en": "Architecture",
+                    "es": "Arquitectura",
+                    "pt": "Arquitetura",
+                    "zh": "建筑设计"
+                },
+                "firm": {
+                    "en": "Arquitectonica",
+                    "es": "Arquitectonica",
+                    "pt": "Arquitectonica",
+                    "zh": "Arquitectonica"
+                },
+                "desc": {
+                    "en": "Led by Bernardo Fort-Brescia. Four decades defining South Florida's most iconic skylines with bold, light-maximizing design.",
+                    "es": "Dirigida por Bernardo Fort-Brescia. Cuatro décadas definiendo los más icónicos horizontes del sur de Florida con diseños audaces que maximizan la luz.",
+                    "pt": "Liderada por Bernardo Fort-Brescia. Quatro décadas definindo os mais icônicos horizontes do sul da Flórida com designs ousados que maximizam a luz.",
+                    "zh": "由 Bernardo Fort-Brescia 领衔。四十年来以大胆的采光最大化设计定义南佛罗里达最具标志性的天际线。"
+                }
+            },
+            {
+                "role": {
+                    "en": "Interior Design",
+                    "es": "Diseño de Interiores",
+                    "pt": "Design de Interiores",
+                    "zh": "室内设计"
+                },
+                "firm": {
+                    "en": "Asthetique",
+                    "es": "Asthetique",
+                    "pt": "Asthetique",
+                    "zh": "Asthetique"
+                },
+                "desc": {
+                    "en": "Julien Albertini & Alina Mehrle. Interiors that translate the natural environment into livable art through mastery of material and light.",
+                    "es": "Julien Albertini y Alina Mehrle. Interiores que traducen el entorno natural en arte habitable a través del dominio de los materiales y la luz.",
+                    "pt": "Julien Albertini e Alina Mehrle. Interiores que traduzem o ambiente natural em arte habitável por meio do domínio de materiais e luz.",
+                    "zh": "Julien Albertini 与 Alina Mehrle。以材料与光线的精湛运用，将自然环境转化为可居住的艺术品。"
+                }
+            },
+            {
+                "role": {
+                    "en": "Landscape",
+                    "es": "Paisajismo",
+                    "pt": "Paisagismo",
+                    "zh": "景观设计"
+                },
+                "firm": {
+                    "en": "Naturalficial",
+                    "es": "Naturalficial",
+                    "pt": "Naturalficial",
+                    "zh": "Naturalficial"
+                },
+                "desc": {
+                    "en": "Landscape architecture that creates ecosystems of beauty — lush, site-responsive environments designed to feel found, not planted.",
+                    "es": "Arquitectura paisajística que crea ecosistemas de belleza — entornos exuberantes y sensibles al lugar, diseñados para parecer encontrados, no plantados.",
+                    "pt": "Arquitetura paisagística que cria ecossistemas de beleza — ambientes exuberantes e responsivos ao lugar, projetados para parecer descobertos, não plantados.",
+                    "zh": "创造美的生态系统——茂盛、呼应场地的环境，设计如被发现，而非被种植。"
+                }
+            }
+        ]
+    },
+    "register": {
+        "label": {
+            "en": "Private Registration",
+            "es": "Registro Privado",
+            "pt": "Registro Privado",
+            "zh": "私密登记"
+        },
+        "title": {
+            "en": "Your Coastal Retreat",
+            "es": "Tu Retiro Costero",
+            "pt": "Seu Refúgio Costeiro",
+            "zh": "您的海岸"
+        },
+        "titleEm": {
+            "en": "Awaits",
+            "es": "Te Espera",
+            "pt": "Aguarda",
+            "zh": "归宿已就绪"
+        },
+        "body": {
+            "en": "Discover a curated selection of residences crafted for those who value tranquility and design. Schedule a private presentation with our sales team for full pricing, floor plans, and availability.",
+            "es": "Descubre una selección curada de residencias diseñadas para quienes valoran la tranquilidad y el diseño. Agenda una presentación privada con nuestro equipo de ventas para obtener precios completos, planos y disponibilidad.",
+            "pt": "Descubra uma seleção curada de residências projetadas para aqueles que valorizam tranquilidade e design. Agende uma apresentação privada com nossa equipe de vendas para obter preços completos, plantas e disponibilidade.",
+            "zh": "发现为珍视宁静与设计之人精心策划的住宅系列。与我们的销售团队预约私密介绍，获取完整定价、户型图及可购房源。"
+        },
+        "ctaLabel": {
+            "en": "Schedule a Private Presentation",
+            "es": "Agendar una Presentación Privada",
+            "pt": "Agendar uma Apresentação Privada",
+            "zh": "预约私密介绍"
+        },
+        "phone": "(561) 400-7040",
+        "phoneHref": "tel:+15614007040",
+        "fine": {
+            "en": "Your information is kept strictly confidential. By submitting you agree to be contacted by the 123 Ocean sales team.",
+            "es": "Tu información se mantiene estrictamente confidencial. Al enviar, aceptas ser contactado por el equipo de ventas de 123 Ocean.",
+            "pt": "Suas informações são mantidas estritamente confidenciais. Ao enviar, você concorda em ser contatado pela equipe de vendas do 123 Ocean.",
+            "zh": "您的信息将被严格保密。提交即表示您同意由 123 Ocean 销售团队与您联系。"
+        }
+    },
+    "stickyCta": {
+        "text": {
+            "en": "123 Ocean · Palm Beach Shores · {minBedrooms}–{maxBedrooms} Bedrooms from {minPrice}",
+            "es": "123 Ocean · Palm Beach Shores · {minBedrooms}–{maxBedrooms} Dormitorios desde {minPrice}",
+            "pt": "123 Ocean · Palm Beach Shores · {minBedrooms}–{maxBedrooms} Quartos a partir de {minPrice}",
+            "zh": "123 Ocean · Palm Beach Shores · {minBedrooms}–{maxBedrooms} 卧室起价 {minPrice}"
+        },
+        "ctaLabel": {
+            "en": "Schedule a Presentation",
+            "es": "Agendar una Presentación",
+            "pt": "Agendar uma Apresentação",
+            "zh": "预约介绍"
+        }
+    },
+    "footer": {
+        "logoSrc": "mansion-big-logo-white.png",
+        "logoAlt": {
+            "en": "123 Ocean"
+        },
+        "tagline": {
+            "en": "A Lionbright Development",
+            "es": "Un Desarrollo de Lionbright",
+            "pt": "Um Empreendimento Lionbright",
+            "zh": "Lionbright 开发项目"
+        },
+        "copyright": {
+            "en": "© {year} 123 Ocean Palm Beach Shores. All Rights Reserved.",
+            "es": "© 2025 123 Ocean Palm Beach Shores. Todos los Derechos Reservados.",
+            "pt": "© 2025 123 Ocean Palm Beach Shores. Todos os Direitos Reservados.",
+            "zh": "© 2025 123 Ocean Palm Beach Shores. 版权所有。"
+        },
+        "registerTitle": {
+            "en": "Register Your\nInterest",
+            "es": "Registra tu\nInterés",
+            "pt": "Registre seu\nInteresse",
+            "zh": "登记您的\n意向"
+        },
+        "whereNextTitle": {
+            "en": "Where\nNext?",
+            "es": "¿A Dónde\nSiguiente?",
+            "pt": "Para\nOnde?",
+            "zh": "下一步\n去哪？"
+        },
+        "salesGallery": {
+            "label": {
+                "en": "Sales Gallery",
+                "es": "Galería de Ventas",
+                "pt": "Galeria de Vendas",
+                "zh": "销售中心"
+            },
+            "line1": {
+                "en": "320 Inlet Way"
+            },
+            "line2": {
+                "en": "Palm Beach Shores, FL 33404"
+            },
+            "mapsUrl": "https://www.google.com/maps/dir//320+Inlet+Way,+Palm+Beach+Shores,+FL+33404"
+        },
+        "project": {
+            "label": {
+                "en": "Project",
+                "es": "Proyecto",
+                "pt": "Projeto",
+                "zh": "项目"
+            },
+            "line1": {
+                "en": "123 S Ocean Avenue"
+            },
+            "line2": {
+                "en": "Palm Beach Shores, FL 33404"
+            },
+            "note": {
+                "en": "{unitsCount} Exclusive Oceanfront Residences",
+                "es": "27 Exclusivas Residencias Frente al Mar",
+                "pt": "27 Residências Exclusivas Frente ao Mar",
+                "zh": "27 套独家海滨住宅"
+            }
+        },
+        "salesTeam": {
+            "label": {
+                "en": "Sales Team",
+                "es": "Equipo de Ventas",
+                "pt": "Equipe de Vendas",
+                "zh": "销售团队"
+            },
+            "phone": "(561) 400-7040",
+            "phoneHref": "tel:+15614007040",
+            "email": "sales@123oceanpalmbeach.com",
+            "hours": {
+                "en": "Gallery Hours: Mon–Sat 10AM–6PM, Sun by appointment",
+                "es": "Horario de Galería: Lun–Sáb 10AM–6PM, Dom con cita previa",
+                "pt": "Horário da Galeria: Seg–Sáb 10h–18h, Dom mediante agendamento",
+                "zh": "销售中心开放时间：周一至周六 10:00–18:00，周日请提前预约"
+            }
+        },
+        "navLinks": [
+            {
+                "label": {
+                    "en": "Residences",
+                    "es": "Residencias",
+                    "pt": "Residências",
+                    "zh": "住宅"
+                },
+                "href": "#residences"
+            },
+            {
+                "label": {
+                    "en": "Amenities",
+                    "es": "Amenidades",
+                    "pt": "Comodidades",
+                    "zh": "配套"
+                },
+                "href": "#amenities"
+            },
+            {
+                "label": {
+                    "en": "Location",
+                    "es": "Ubicación",
+                    "pt": "Localização",
+                    "zh": "位置"
+                },
+                "href": "#location"
+            },
+            {
+                "label": {
+                    "en": "Contact",
+                    "es": "Contacto",
+                    "pt": "Contato",
+                    "zh": "联系"
+                },
+                "href": "#team"
+            }
+        ],
+        "legal": [
+            {
+                "label": {
+                    "en": "Terms & Conditions",
+                    "es": "Términos y Condiciones",
+                    "pt": "Termos e Condições",
+                    "zh": "条款与条件"
+                },
+                "href": "#"
+            },
+            {
+                "label": {
+                    "en": "Privacy Policy",
+                    "es": "Política de Privacidad",
+                    "pt": "Política de Privacidade",
+                    "zh": "隐私政策"
+                },
+                "href": "#"
+            }
+        ],
+        "ctaLabel": {
+            "en": "Schedule a Presentation",
+            "es": "Agendar una Presentación",
+            "pt": "Agendar uma Apresentação",
+            "zh": "预约介绍"
+        },
+        "disclaimer": {
+            "en": ""
+        }
+    },
+    "presentation": {
+        "galleryAddress": {
+            "en": "320 Inlet Way, Palm Beach Shores, FL 33404"
+        },
+        "phone": "(561) 400-7040",
+        "phoneHref": "tel:+15614007040",
+        "tourUrl": "https://apartment-tours.smartorange.com.ua/en/tour/123oceanave-walkway",
+        "times": [
+            "9:00 AM",
+            "10:30 AM",
+            "12:00 PM",
+            "2:00 PM",
+            "3:30 PM",
+            "5:00 PM"
+        ],
+        "icsFileName": "123-ocean-presentation.ics",
+        "meetingTypes": [
+            {
+                "id": "in-person",
+                "name": {
+                    "en": "In Person",
+                    "es": "En Persona",
+                    "pt": "Presencial",
+                    "zh": "现场参观"
+                },
+                "detail": {
+                    "en": "Visit our sales gallery",
+                    "es": "Visita nuestra galería de ventas",
+                    "pt": "Visite nossa galeria de vendas",
+                    "zh": "莅临我们的销售中心"
+                },
+                "mtype": {
+                    "en": "In-Person",
+                    "es": "En Persona",
+                    "pt": "Presencial",
+                    "zh": "现场参观"
+                },
+                "mtypeDetail": {
+                    "en": "Sales Gallery · 320 Inlet Way",
+                    "es": "Galería de Ventas · 320 Inlet Way",
+                    "pt": "Galeria de Vendas · 320 Inlet Way",
+                    "zh": "销售中心 · 320 Inlet Way"
+                },
+                "imageSrc": "6uW8iPX63JaVCLFKztZpChlt5kQ.webp"
+            },
+            {
+                "id": "virtual",
+                "name": {
+                    "en": "Virtual",
+                    "es": "Virtual",
+                    "pt": "Virtual",
+                    "zh": "线上参观"
+                },
+                "detail": {
+                    "en": "Live video walkthrough",
+                    "es": "Recorrido virtual en vivo",
+                    "pt": "Visita virtual ao vivo",
+                    "zh": "视频直播带看"
+                },
+                "mtype": {
+                    "en": "Virtual",
+                    "es": "Virtual",
+                    "pt": "Virtual",
+                    "zh": "线上参观"
+                },
+                "mtypeDetail": {
+                    "en": "Video Call",
+                    "es": "Videollamada",
+                    "pt": "Videochamada",
+                    "zh": "视频通话"
+                },
+                "imageSrc": "Eq2JbMGPIK7V5J9P8dMv4sZ1k.webp"
+            }
+        ],
+        "budgetOptions": {
+            "en": [
+                "Under $2M",
+                "$2M–$4M",
+                "$4M–$7M",
+                "Over $7M"
+            ],
+            "es": [
+                "Menos de $2M",
+                "$2M–$4M",
+                "$4M–$7M",
+                "Más de $7M"
+            ]
+        },
+        "timelineOptions": {
+            "en": [
+                "Ready to Buy",
+                "Within 6 Months",
+                "6–12 Months",
+                "12+ Months",
+                "Just Exploring"
+            ],
+            "es": [
+                "Listo para comprar",
+                "En 6 meses",
+                "6–12 meses",
+                "12+ meses",
+                "Solo explorando"
+            ]
+        }
+    },
+    "factSheet": {
+        "title": {
+            "en": "Your Fact Sheet Is Ready"
+        },
+        "description": {
+            "en": "Download the complete 123 Ocean fact sheet, including residence details, pricing, and building specs."
+        },
+        "ctaLabel": {
+            "en": "Schedule a Private Viewing"
+        },
+        "fine": {
+            "en": "All information is subject to change without notice."
+        }
+    },
+    "disclaimer": {
+        "title": {
+            "en": "Legal Disclaimers"
+        },
+        "paragraphs": {
+            "en": [
+                "ORAL REPRESENTATIONS CANNOT BE RELIED UPON AS CORRECTLY STATING THE REPRESENTATIONS OF THE DEVELOPER. FOR CORRECT REPRESENTATIONS, MAKE REFERENCE TO THIS WEBSITE AND TO THE DOCUMENTS REQUIRED BY SECTION 718.503, FLORIDA STATUTES, TO BE FURNISHED BY A DEVELOPER TO A BUYER OR LESSEE.",
+                "This is not intended to be an offer to sell, or solicitation to buy, condominium units to residents of any jurisdiction where prohibited by law, and your eligibility for purchase will depend upon your state of residency. This offering is made only by the prospectus for the condominium and no statement should be relied upon if not made in the prospectus.",
+                "All residence features and building amenities are subject to change, including, without limitation, changes in manufacturers, brands, amenities, services and/or the design team. Certain finishes, furnishings and services may not be included with the purchase of a unit, and if provided, may be upgrades or extras and require additional payments. The specifications, features and amenities are proposed only, and the Developer reserves the right to modify, revise or withdraw any or all of same in its sole discretion and without prior notice. All ceiling heights are approximate and may vary with actual construction."
+            ]
+        },
+        "logo": "/s3d/images/mansion-big-logo-white.png"
+    },
+    "map": {
+        "markerTitle": {
+            "en": "123 Ocean Sales Gallery",
+            "es": "[Project name] Galería de Ventas",
+            "pt": "[Project name] Galeria de Vendas",
+            "zh": "[Project name] 销售中心"
+        },
+        "markerSubtitle": {
+            "en": "320 Inlet Way, Palm Beach Shores",
+            "es": "320 Inlet Way, Palm Beach Shores",
+            "pt": "320 Inlet Way, Palm Beach Shores",
+            "zh": "320 Inlet Way, Palm Beach Shores"
+        },
+        "directionsOptions": [
+            {
+                "label": {
+                    "en": "From Palm Beach Intl. Airport (PBI)",
+                    "es": "Desde el Aeropuerto Int. de Palm Beach (PBI)",
+                    "pt": "Do Aeroporto Int. de Palm Beach (PBI)",
+                    "zh": "从棕榈滩国际机场 (PBI) 出发"
+                },
+                "subtitle": {
+                    "en": "~20 min drive",
+                    "es": "~20 min en coche",
+                    "pt": "~20 min de carro",
+                    "zh": "约 20 分钟车程"
+                },
+                "url": "https://www.google.com/maps/dir/Palm+Beach+International+Airport,+West+Palm+Beach,+FL/320+Inlet+Way,+Palm+Beach+Shores,+FL+33404",
+                "mode": "drive"
+            },
+            {
+                "label": {
+                    "en": "From Palm Beach Executive Airport (LNA)",
+                    "es": "Desde el Aeropuerto Ejecutivo de Palm Beach (LNA)",
+                    "pt": "Do Aeroporto Executivo de Palm Beach (LNA)",
+                    "zh": "从 Palm Beach 行政机场 (LNA) 出发"
+                },
+                "subtitle": {
+                    "en": "~15 min drive",
+                    "es": "~15 min en coche",
+                    "pt": "~15 min de carro",
+                    "zh": "约 15 分钟车程"
+                },
+                "url": "https://www.google.com/maps/dir/North+Palm+Beach+County+General+Aviation+Airport,+Lantana,+FL/320+Inlet+Way,+Palm+Beach+Shores,+FL+33404",
+                "mode": "drive"
+            },
+            {
+                "label": {
+                    "en": "From I-95 (Blue Heron Blvd Exit)",
+                    "es": "Desde I-95 (Salida Blue Heron Blvd)",
+                    "pt": "Da I-95 (Saída Blue Heron Blvd)",
+                    "zh": "从 I-95（Blue Heron Blvd 出口）出发"
+                },
+                "subtitle": {
+                    "en": "~10 min drive",
+                    "es": "~10 min en coche",
+                    "pt": "~10 min de carro",
+                    "zh": "约 10 分钟车程"
+                },
+                "url": "https://www.google.com/maps/dir/I-95+%26+Blue+Heron+Blvd,+Riviera+Beach,+FL/320+Inlet+Way,+Palm+Beach+Shores,+FL+33404",
+                "mode": "drive"
+            }
+        ]
+    }
+}

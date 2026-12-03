@@ -1,0 +1,58 @@
+@use "../../assets/mixins.scss";
+@use "../../globals/fonts.scss";
+@use "../../globals/s3d2_fonts.scss";
+
+.s3d2-floor-section {
+    padding-top: var(--space-32);
+
+    @media screen and (max-width: 767px) {
+        padding-top: var(--space-10);
+    }
+
+    &__title {
+        @include s3d2_fonts.fonts-3d-h1;
+        text-align: center;
+        color: var(--s3d2-color-text-gray-900);
+        margin-top: 0;
+        margin-bottom: var(--space-10);
+
+        @media screen and (max-width: 600px) {
+            max-width: 250px;
+        }
+    }
+
+    .s3d2-apartment__floor{
+        position: relative;
+        overflow: hidden;
+
+        .s3d2-apartment__floor-info-wrapper{
+
+            .s3d2-floor-page{
+                background: none;
+                width: auto;
+            }
+        }
+    }
+
+    .s3d2-floor-info-separate-section {
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        svg {
+            height: 100%;
+            width: 100%;
+        }
+
+        .s3d2-apartment__floor-info-wrapper{
+            position: relative;
+
+            .s3d2-floor-page {
+                background: none;
+
+
+            }
+        }
+    }
+}

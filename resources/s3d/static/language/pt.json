@@ -1,0 +1,813 @@
+{
+  "project_name": "Eden",
+  "currency_label": "$",
+  "currency_label_m2": "$t(currency_label) por $t(area_unit)",
+  "area_unit": "pé²",
+  "unit_statuses": {
+    "0": "Vendido",
+    "1": "Disponível",
+    "2": "Reservado",
+    "3": "Reservado",
+    "4": "Inacessível",
+    "6": "Bloqueado",
+    "1_tooltip": "Verificado a partir de hoje. Este status pode mudar se outra reserva for concluída."
+  },
+  "intro": {
+    "discover_btn": "Descobrir",
+    "availability": "{{count}} residências disponíveis",
+    "subtitle": "Explore as residências de $t(project_name)",
+    "amenities_tag": "Estilo de vida",
+    "amenities_title_prefix": "Comodidades de",
+    "amenities_title_em": "Classe Mundial",
+    "amenities_subtitle": "Cada desejo antecipado. Cada conforto aperfeiçoado. Seis âmbitos de comodidades projetados para elevar a vida cotidiana a uma forma de arte.",
+    "amenities_discover_btn": "Descobrir mais",
+    "demo_tag": "Veja em ação",
+    "demo_title_prefix": "Explorar",
+    "demo_title_em": "Vexos",
+    "demo_subtitle": "Veja como a Vexos transforma a forma como você experimenta o mercado imobiliário. Clique para explorar o projeto completo.",
+    "demo_cta_btn": "Explorar residências →",
+    "neighborhood_tag": "Localização",
+    "neighborhood_title_prefix": "A Arte de",
+    "neighborhood_title_em": "Viver Aqui",
+    "neighborhood_subtitle": "A passos do melhor da cidade — desde restaurantes de classe mundial até frentes litorâneas pristinas — cada conveniência está ao alcance.",
+    "neighborhood_walk_label": "Pontuação a Pé",
+    "neighborhood_bike_label": "Pontuação de Bicicleta",
+    "developer_tag": "O Incorporador",
+    "developer_title_prefix": "Vexos",
+    "developer_title_em": "Development Group",
+    "developer_subtitle": "Desde 1998, a Vexos é pioneira no desenvolvimento residencial ultra luxo, entregando mais de $4,2B em arquitetura de classe mundial.",
+    "developer_timeline_heading": "Cronograma de construção",
+    "developer_portfolio_heading": "Portfólio de destaque",
+    "developer_palette_heading": "Paleta exclusiva de materiais",
+    "developer_milestone_in_progress": "Em andamento",
+    "construction_tag": "Construção ao vivo",
+    "construction_title": "Relatório de progresso",
+    "construction_status_label": "CONSTRUÇÃO ATIVA — NÍVEL 14 DE 20",
+    "construction_overall_label": "Conclusão geral",
+    "construction_updates_heading": "Atualizações recentes",
+    "construction_alerts_heading": "Receber alertas de construção",
+    "construction_email_placeholder": "seu@email.com",
+    "construction_alert_btn": "Me notificar",
+    "construction_subscribed": "✓ Você está inscrito nas atualizações de construção",
+    "lifestyle_tag": "Busca de Residência com IA",
+    "lifestyle_title": "Encontre sua Residência Perfeita",
+    "lifestyle_subtitle": "Responda quatro perguntas. Nossa IA conecta você às residências que melhor se adequam ao seu estilo de vida, objetivos de investimento e visão.",
+    "lifestyle_thank_you_title": "Obrigado pelas suas respostas!",
+    "lifestyle_lead_subtitle": "Deixe seus dados e nossa equipe preparará uma seleção personalizada de residências com base em suas preferências.",
+    "lifestyle_label_first_name": "Nome",
+    "lifestyle_label_last_name": "Sobrenome",
+    "lifestyle_label_email": "E-mail",
+    "lifestyle_label_phone": "Telefone",
+    "lifestyle_label_message": "Mensagem (opcional)",
+    "lifestyle_placeholder_first_name": "João",
+    "lifestyle_placeholder_last_name": "Silva",
+    "lifestyle_placeholder_email": "seu@email.com",
+    "lifestyle_placeholder_phone": "+55 (00) 00000-0000",
+    "lifestyle_placeholder_message": "Detalhes adicionais...",
+    "lifestyle_submit_btn": "Obter minha seleção personalizada",
+    "lifestyle_success_title": "Solicitação enviada!",
+    "lifestyle_success_msg": "Nosso consultor entrará em contato em até 24 horas com uma seleção sob medida.",
+    "lifestyle_reset_btn": "Refazer questionário"
+  },
+  "calculator": {
+    "outstanding_balance": "Saldo devedor",
+    "title": "PLANO DE PARCELAMENTO",
+    "area": "Área do apartamento",
+    "price": "Preço base por pé²",
+    "first": "Entrada",
+    "first_title_amount": "Valor da entrada",
+    "term": "Período de parcelamento (meses)",
+    "info_title": "Se um prazo parcelado for escolhido, um acréscimo será adicionado ao preço base:",
+    "info_1": "1 ano – 6%/m²",
+    "info_2": "2 anos – 12%/m²",
+    "info_3": "3 anos – 18%/m²",
+    "month": "Pagamento mensal",
+    "all": "Custo total do apartamento (aprox.)",
+    "info_4": "Nosso gerente fornecerá informações mais detalhadas",
+    "info_5": "+$ 2 000 m²",
+    "info_5_title": "Se a entrada estiver entre 30% e 50%, o seguinte é adicionado ao preço base:",
+    "form-title": "VAMOS CONVERSAR",
+    "form-description": "Descubra todos os detalhes em nosso escritório de vendas",
+    "form-ok": "Sua mensagem foi enviada. O gerente entrará em contato em breve.",
+    "thank-you": "Obrigado pela sua consulta!",
+    "close": "Fechar",
+    "name": "Seu nome:*",
+    "phone": "Seu telefone:*",
+    "email": "Seu e-mail:*",
+    "comment": "Comentário:",
+    "button": "Enviar mensagem",
+    "enter-comment": "Digite seu comentário",
+    "enter-name": "Digite seu nome"
+  },
+  "error": {
+    "pdf": "Para visualizar o conteúdo do PDF, altere suas configurações de privacidade: Vá em Configurações → Safari → Bloquear Pop-ups e desative.",
+    "open_pdf": "Abrir PDF"
+  },
+  "floor_list": {
+    "build": "Edifício {{build}}",
+    "section": "Seção {{section}}"
+  },
+  "infoBox": {
+    "sold": "Todas as residências estão vendidas",
+    "sold_short": "Vendido",
+    "flatSold": "Residência vendida",
+    "flatClosed": "As vendas não estão abertas",
+    "freeObjects": "Disponível",
+    "notAvailable": "Vendido",
+    "price_m2_from": "Preço por $t(area_unit):",
+    "from_price": "a partir de {{currency}} {{text}}",
+    "price_from": "Preço:",
+    "reviewFlat": "Explorar imóvel",
+    "buildReview": "Ver edifício",
+    "review": "Ver",
+    "finishDate": "Data de entrega:",
+    "filter_results": "{{count}} residências filtradas",
+    "infrastructure_button_iframe": "Explorar tour",
+    "infrastructure_button_image": "Explorar foto",
+    "infrastructure_button_video": "Explorar vídeo",
+    "general": {
+      "button_titles": {
+        "queue": "Explorar a fila",
+        "villa": "Explorar villa",
+        "house": "Explorar casa"
+      }
+    },
+    "freeObjects_short": "DISP."
+  },
+  "title": {
+    "genplan": "Eden",
+    "flyby_1_outside": "Edifício 1",
+    "favourites": "Favoritos",
+    "plannings": "Plantas"
+  },
+  "load": {
+    "loading-text": "Carregando",
+    "loading-text-wait": "Aguarde um momento..."
+  },
+  "menu": {
+    "menu-title": "Menu",
+    "nav": {
+      "1": {
+        "nav-title": "Nome",
+        "nav-subtitle": {
+          "1": "Principal",
+          "2": "Sobre nós",
+          "3": "Residências",
+          "4": "Galeria",
+          "5": "Nome"
+        }
+      },
+      "2": {
+        "nav-title": "Nome",
+        "nav-subtitle": {
+          "1": "Estacionamento",
+          "2": "Infraestrutura",
+          "3": "Documentos",
+          "4": "Progresso da construção",
+          "5": "Notícias e promoções",
+          "6": "Contatos"
+        }
+      }
+    }
+  },
+  "ctr": {
+    "nav": {
+      "title": "Menu 3D",
+      "genplan": "Eden",
+      "navigation": "Navegação",
+      "tooltip_1": "Edifício 5",
+      "tooltip_2": "Edifício 7",
+      "flyby": "Edifício",
+      "flyby_1_outside": "Edifício 1",
+      "flyby_2_outside": "Edifício 2",
+      "flyby_1_inside": "Edifício 5",
+      "flyby_2_inside": "Edifício 7",
+      "plannings": "Plantas",
+      "level": "Nível",
+      "floor": "Planta baixa",
+      "floor_plans": "Plantas baixas",
+      "flat": "Residência",
+      "functions": "Funções",
+      "property": "Imóvel",
+      "flat_shot": "Apartamentos",
+      "back": "Voltar",
+      "menu": "Menu",
+      "callback": "Consultar agora",
+      "intro": "Intro",
+      "plannings_availability": "Disponibilidade",
+      "home": "Início",
+      "masterplan": "Visão geral do edifício",
+      "360_orbit": "Órbita 360",
+      "availability": "Disponibilidade",
+      "fisher_island": "Fisher Island",
+      "mansion": "Mansão",
+      "share": "Compartilhar",
+      "voice_assistant": "Assistente de voz",
+      "fullscreen": "Tela cheia"
+    },
+    "share": {
+      "link-copied": "Link copiado"
+    },
+    "flybysidechooser": {
+      "outside": "Fachada externa",
+      "inside": "Fachada interna"
+    },
+    "menu": {
+      "compass": {
+        "south": "S",
+        "west": "O",
+        "east": "L",
+        "north": "N"
+      },
+      "btn": {
+        "infrastructure": "Infraestrutura",
+        "filter": "Filtrar",
+        "chooseOfApartment": "Unidade",
+        "chooseOfFloor": "Nível",
+        "repeatHelp": "?"
+      },
+      "hightlightInfrastructure": "Sobreposição",
+      "build_progress": "Progresso da construção",
+      "on_the_map": "Localização no mapa",
+      "on_the_build": "Plantas das residências",
+      "callbackFormCall": "Contatar o gerente"
+    }
+  },
+  "Helper": {
+    "slide-0--title": "Segure e gire",
+    "slide-1--title": "Filtrar",
+    "slide-2--title": "Andares ou Residências",
+    "slide-3--title": "Usar navegação",
+    "title1": "Navegação",
+    "description1": "Você pode girar o modelo 3D",
+    "title2": "Instrumentos",
+    "description2": "Ferramentas para interagir com o modelo 3D",
+    "title3": "Filtrar",
+    "description3": "Você pode filtrar por seus parâmetros",
+    "title4": "Comparar",
+    "description5": "Você pode adicionar plantas para comparar",
+    "close": "Pular treinamento",
+    "next": "Próximo",
+    "gotIt": "Entendi!"
+  },
+  "Filter": {
+    "title": "Refine sua busca",
+    "data_changed": "Parâmetros alterados",
+    "list": {
+      "type": "Tipo",
+      "rooms": "Quartos",
+      "bathrooms": "Banheiros",
+      "area": "Área",
+      "area_unit": "$t(area_unit)",
+      "price": "Preço",
+      "status": "Status",
+      "floor": "Andar",
+      "favourite--add": "Selecionar",
+      "parking_spots": "Vagas de estacionamento"
+    },
+    "range": {
+      "floor": "Andar",
+      "area": "Tamanho",
+      "price": "Preço",
+      "price_m2": "Preço por $t(area_unit)",
+      "area_unit": "$t(area_unit)",
+      "price_unit": "$t(currency_label)"
+    },
+    "checkboxes": {
+      "rooms": "Quartos",
+      "bathrooms": "Banheiros",
+      "build": "Edifício",
+      "type": "Tipo"
+    },
+    "reset": "Redefinir filtros",
+    "apply": "Aplicar",
+    "hide": "Filtros ocultos",
+    "show": "Mostrar filtros",
+    "found": "Encontrado",
+    "from": "com",
+    "to": "até",
+    "not-marked-message": "Esta unidade não está marcada",
+    "openFilter": "Abrir filtro",
+    "enterUnitNumber": "Digite o número da unidade",
+    "Search by number": "Buscar por número"
+  },
+  "Flat": {
+    "calculator": "Calculadora",
+    "name": "Apartamento",
+    "explication": "Explicação",
+    "gallery": "Galeria",
+    "virtual_tour": "TOUR DO QUARTO",
+    "floor_plan": "SELETOR DE ANDAR",
+    "other_flats_title": "Esta residência, mas em outros andares",
+    "doc_title": "Documentação",
+    "financial_terms_title": "Condições de financiamento",
+    "construction_title": "Progresso da construção",
+    "discount": "Desconto",
+    "floor": "andar",
+    "bathroom": "banheiro",
+    "bedrooms": "quartos",
+    "garage": "garagem",
+    "pools": "piscinas",
+    "from_window_view": "Vistas 360",
+    "scroll": "Rolar",
+    "documentation": {
+      "download": "Baixar"
+    },
+    "see_all_photos": "Ver todas {{count}} as fotos ",
+    "explication_data": {
+      "floor_1": "Térreo",
+      "floor_2": "1º andar",
+      "floor_3": "2º andar",
+      "floor_4": "Cobertura",
+      "floor_5": "Último andar",
+      "open_full_plan": "VER EM PDF",
+      "tips": "O PDF inclui plantas detalhadas, dimensões e especificações de cada nível."
+    },
+    "floor_planning": "Planta e especificações",
+    "change_floor": "Mudar andar:",
+    "same_apartment_type": "Residências disponíveis",
+    "same_apartment_type_subtitle": "A disponibilidade e os preços podem mudar com base na demanda.",
+    "same_apartment_type_tips": "Explore as residências disponíveis atualmente com preços e plantas atualizados.",
+    "buttons": {
+      "with": "3D",
+      "without": "2D",
+      "gallery_btn": "Galeria",
+      "showIn3d": "Em 3D",
+      "view": "Ver",
+      "windowView": "Da janela",
+      "compare": "Comparar",
+      "addedToCompare": "Adicionado para comparar",
+      "addedToCompare_mob": "Em comparação",
+      "pdf": "PDF",
+      "3dTour": "Tour 3D",
+      "callback--1": "Contatar o gerente",
+      "callback--2": "Reservar uma residência",
+      "planning2d": "Planta 2D",
+      "planning3d": "Planta 3D",
+      "furnished": "Mobiliado",
+      "video": "Assistir relatório em vídeo"
+    },
+    "timer": {
+      "timer-text": "Ainda há tempo para reservar neste preço"
+    },
+    "information": {
+      "title": "Informações",
+      "sale": "Status",
+      "build": "Edifício",
+      "number": "Número",
+      "area": "Área",
+      "allArea": "Área total",
+      "life_area": "Área habitável",
+      "area_unit": "$t(area_unit)",
+      "rooms": "Quartos",
+      "rooms_R": "Q",
+      "floor": "Andar",
+      "price": "Preço",
+      "priceText": " $t(currency_label)",
+      "type": "Tipo",
+      "section": "Seção",
+      "price_m2": "Preço $t(area_unit)",
+      "per": "por",
+      "priceHistory": "Dinâmica de preços",
+      "floor_n_desktop": "Número do andar",
+      "floor_n_mobile": "Andar №",
+      "viewPlanning": "Ver planta",
+      "exterior_area": "Área exterior"
+    },
+    "goToFloor": "Planta baixa",
+    "flatPlan": "Planta da residência",
+    "goToFlat": "Explorar imóvel",
+    "hero": {
+      "title": "ATHOS",
+      "subtitle": "Villa",
+      "description": "NOSSO NOVO PROJETO NA EXCLUSIVA ZONA SUL DE MIAMI, NO PITORESCO BAIRRO HIGH PINES, NO CORAÇÃO DE CORAL GABLES."
+    },
+    "faq": {
+      "faqTitle": "Perguntas frequentes",
+      "faq_question": {
+        "1": "Qual é o preço da residência?"
+      },
+      "faq_answer": {
+        "1": "O preço da residência é"
+      }
+    },
+    "exterior": {
+      "exteriorTitle": "EXTERIOR DA VILLA",
+      "exteriorItemTitle": {
+        "1": "VISTAS AO AMANHECER: VIDA COSTEIRA REDEFINIDA",
+        "2": "REFÚGIOS COSTEIROS EXCLUSIVOS: SEU SANTUÁRIO AGUARDA",
+        "3": "ELEGÂNCIA À BEIRA-MAR: SUÍTES MASTER COM VISTAS"
+      },
+      "exteriorItemDescription": {
+        "1": "Acorde com impressionantes vistas ao amanhecer da sua varanda privativa.",
+        "2": "Encontre seu santuário em nossos refúgios costeiros exclusivos.",
+        "3": "Acorde com o oceano à sua porta. Nossas suítes master oferecem vistas deslumbrantes para o mar."
+      },
+      "exteriorContactButton": "Contatar o gerente"
+    },
+    "manager": {
+      "call_to_action": "Ligue ou envie mensagem para assistência rápida.",
+      "schedule": "Agende uma consulta privada com seu consultor de vendas."
+    },
+    "contactUs": {
+      "form_title": "VAMOS CONVERSAR",
+      "form_description": "Descubra todos os detalhes em nosso escritório de vendas",
+      "contacts_title": "ENTRE EM CONTATO",
+      "contacts_description": "Fique conectado — escolha seu meio",
+      "general_title": "CONTATOS",
+      "phone": "Telefone de contato:",
+      "email": "Nosso e-mail:",
+      "social": "REDES SOCIAIS:",
+      "working_hours": {
+        "title": "HORÁRIO DE ATENDIMENTO",
+        "weekdays": "Segunda - Sexta: 09:00 - 20:00",
+        "weekends": "Sábado - Domingo: Horário flexível"
+      },
+      "departmentTitle": {
+        "1": "Departamento de vendas",
+        "2": "Construção:"
+      },
+      "departmentAddress": {
+        "1": "Rua Principal, 82",
+        "2": "Rua Secundária"
+      },
+      "departmentAddressLink": "ABRIR NO GOOGLE MAPS",
+      "introTitle": "Não perca esta oportunidade!",
+      "introDescription": "Receba notícias exclusivas do setor diretamente em sua caixa de entrada.",
+      "contactManagerName": "Alexandre Costa",
+      "contactManagerPosition": "Gerente de vendas",
+      "contactManagerEmailTitle": "E-mail:",
+      "ourAdvantages": "IMAGINANDO-SE EM<br/>UMA DE NOSSAS RESIDÊNCIAS?",
+      "contactAdvantagesItem": {
+        "1": "Consulta personalizada",
+        "2": "Opções de personalização",
+        "3": "Soluções de financiamento",
+        "4": "Consultoria de design de interiores",
+        "5": "Potencial de locação"
+      },
+      "contactButton": "ENTRE EM CONTATO HOJE",
+      "bookButton": "Agendar uma reunião"
+    },
+    "virtual_tour_open": "Explorar tour",
+    "virtual_tour_close": "Pausar",
+    "share": "Compartilhar",
+    "brands": {
+      "title": "Especificações",
+      "subtitle": "MARCAS INCLUÍDAS NA SUA CASA",
+      "description": "As casas são construídas com métodos tradicionais de alta qualidade.",
+      "tips": "Todas as especificações são fornecidas para transparência e referência."
+    },
+    "payment": {
+      "title": "Reserva e cronograma de construção",
+      "description": "Cronograma passo a passo do processo de compra e progresso da construção.",
+      "end_text": "Seu agente de vendas irá guiá-lo em cada etapa.",
+      "tips": "Este cronograma ilustra as etapas-chave do processo de compra e construção."
+    },
+    "panorama": {
+      "tips": "Explore vistas reais de 360° de diferentes andares e orientações",
+      "title": "Panorama",
+      "description": "Explore vistas reais de 360° de diferentes andares e orientações"
+    },
+    "video": {
+      "tips": "Experiencie a atmosfera em movimento",
+      "title": "Experiencie a atmosfera em movimento",
+      "description": "Experiencie a atmosfera em movimento"
+    },
+    "materials": {
+      "title": "Características e Materiais",
+      "subtitle": "Explore os acabamentos, texturas e materiais utilizados na residência.",
+      "tips": "Os materiais mostrados representam os acabamentos selecionados. As aplicações específicas podem variar por unidade.",
+      "card_info": "As imagens são mostradas em escala real para ajudar a compreender melhor a textura e o acabamento da superfície.",
+      "watch_video": "Assistir vídeo",
+      "real_scale": {
+        "title": "Ver em escala real",
+        "tips": "As imagens são mostradas em escala real para melhor compreensão da textura e superfície."
+      },
+      "popup": {
+        "lear_more": "Saiba mais"
+      }
+    },
+    "location": {
+      "title": "Localização",
+      "subtitle": "Tudo que você precisa — a minutos de distância",
+      "tips": "Este mapa destaca destinos-chave e tempos de viagem aproximados a partir da residência."
+    },
+    "tour": {
+      "title": "Tour 3D imersivo",
+      "subtitle": "Navegue pelo apartamento em escala real — mova-se livremente entre quartos, interiores e espaços externos.",
+      "tips": "Este tour 3D interativo permite explorar o apartamento, varanda e espaços circundantes em escala real antes de tomar uma decisão."
+    }
+  },
+  "Floor": {
+    "title-1": "",
+    "changeFloor--": "Mudar andar:",
+    "title-2": "andar",
+    "title-3": "nível",
+    "number_rooms": "Número de quartos",
+    "apps_from": "Residências a partir de",
+    "information": {
+      "title": "Informações",
+      "build": "Edifício",
+      "floor": "Andar",
+      "section": "Seção",
+      "price_m2_from": "A partir de $t(currency_label) por $t(area_unit)",
+      "all-flats": "Total de residências",
+      "free-flats": "Disponíveis",
+      "free-flats--": "Disponíveis:",
+      "from": "A partir de",
+      "per_m2": "por $t(area_unit)",
+      "reviewFloor": "Explorar planta do andar"
+    },
+    "filter": {
+      "1": "1 quarto",
+      "2": "2 quartos",
+      "3": "3 quartos",
+      "4": "4 quartos",
+      "5": "5 quartos",
+      "all": "Todos",
+      "title-mob": "Quartos"
+    },
+    "floor-list": "andares",
+    "goToFloor": "Ir para o andar"
+  },
+  "Plannings": {
+    "found": "Encontrado",
+    "found--from": "de",
+    "found--with": "com",
+    "found-flats": "apartamentos",
+    "notFound": "Mas veja essas residências",
+    "toggle-title": "Plantas",
+    "toggle-title-btn-cards": "Cards",
+    "toggle-title-btn-list": "Lista",
+    "toggle-title222": "título"
+  },
+  "favourite--title": "Comparar",
+  "favourite--added": "Comparar (adicionadas <span class=\"js-s3d__fv-count\"></span> residências)",
+  "favourite--added-mobile": "Comparar (adicionadas <span class=\"js-s3d__fv-count\"></span>)",
+  "favourite--apartments": "Residências",
+  "favourite--add": "Selecionar",
+  "favourite--empty-title": "Nada para comparar",
+  "favourite--empty-text": "Escolha plantas e adicione-as à lista de comparação",
+  "favourite--empty-button": "Ver residências",
+  "favourite--show-differences": "apenas diferenças",
+  "card--link": "Ler mais",
+  "card--add_to_compare": "Adicionar para comparar",
+  "card--has-vr": "Tour VR disponível",
+  "PopupFlyby": {
+    "title": "Residência",
+    "description": "A planta está em outro edifício. Para visualizá-la no modelo 3D, é necessário mudar para outro bloco.",
+    "btn": "Mudar o ângulo"
+  },
+  "Error-popup": {
+    "title": "Ocorreu um erro",
+    "translate-info": "Você será redirecionado para o Eden 3D em",
+    "link": "Ir ao início",
+    "messages": {
+      "not-find-data": "dados esperados não recebidos",
+      "not-all-required-data-received": "não foram recebidos todos os dados necessários",
+      "invalid-url": "dados incorretos na URL",
+      "failed-request": "falha ao carregar os dados",
+      "network-error": "erro de rede",
+      "application-error": "erro de aplicação",
+      "unknown-error": "Erro desconhecido"
+    }
+  },
+  "Send-error-popup": {
+    "success": "Dados do erro enviados com sucesso aos especialistas de suporte técnico",
+    "failed": "Dados do erro não salvos, por favor notifique o suporte técnico"
+  },
+  "slider_popup": {
+    "227": "Tipo MasterFly",
+    "228": "Tipo 5Q AB",
+    "229": "Tipo 4Q AB",
+    "230": "Tipo 4Q AB",
+    "231": "Tipo 4Q KS",
+    "232": "Tipo 4Q KS",
+    "233": "Tipo 4Q SJ",
+    "234": "Tipo 4Q SJ",
+    "235": "Tipo 5Q JM",
+    "236": "Tipo 5Q JM",
+    "239": "Tipo 5Q KS",
+    "240": "Tipo 5Q KS",
+    "241": "Tipo 5Q SJ",
+    "242": "Tipo 5Q SJ",
+    "default": "Villa"
+  },
+  "builds": {
+    "1": "A",
+    "2": "B",
+    "3": "C",
+    "4": "D",
+    "5": "E"
+  },
+  "rooms": {
+    "1": "1 quarto",
+    "2": "2 quartos",
+    "3": "3 quartos",
+    "4": "4 quartos",
+    "5": "5 quartos"
+  },
+  "rooms-abbreviation": {
+    "1": "1 Q",
+    "2": "2 Q",
+    "3": "3 Q",
+    "4": "4 Q",
+    "5": "5 Q"
+  },
+  "sales": {
+    "0": "Vendido",
+    "1": "Disponível",
+    "2": "Reservado",
+    "3": "Não disponível",
+    "4": "Vendido"
+  },
+  "pins": {
+    "park_trc": "Loja",
+    "video": "Estacionamento para visitantes",
+    "zone": "Estacionamento para visitantes",
+    "walking_zone": "Área de caminhada",
+    "shop_1": "Mercearia",
+    "playground_playground1": "Parque infantil",
+    "shop_coffee": "Cafeteria",
+    "parking_underground": "Estacionamento subterrâneo",
+    "commercial_zone": "Área comercial",
+    "street_zamarstynivska": "Rua Zamarstynivska",
+    "street_shidna": "Rua Shidna",
+    "street_kvitova": "Rua Kvitova",
+    "tennis_court_description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+  },
+  "loader": {
+    "load": "Carregando prévia",
+    "wait_a_little": "Aguarde um momento...",
+    "rotate_warning": "Por favor, mantenha o telefone na vertical."
+  },
+  "currencies": {
+    "USD": "$",
+    "UAH": "₴",
+    "EUR": "€"
+  },
+  "Dropdown": {
+    "title": "Navegação"
+  },
+  "tutorial": {
+    "step_nav": "Navegação",
+    "step_nav_description": "Você pode girar o modelo 3D",
+    "step_interact": "Instrumentos",
+    "step_interact_description": "Ferramentas para interagir com o modelo 3D",
+    "ster_filter": "Filtrar",
+    "ster_filter_description": "Você pode filtrar por seus parâmetros",
+    "step_compare": "Comparar",
+    "step_compare_description": "Você pode adicionar plantas para comparar",
+    "step_share": "Compartilhar",
+    "step_share_description": "Você pode copiar o link do modelo",
+    "step_fullscreen": "Modo tela cheia",
+    "step_fullscreen_description": "Aproveite a experiência em tela cheia"
+  },
+  "monthes": {
+    "January": "Janeiro",
+    "February": "Fevereiro",
+    "March": "Março",
+    "April": "Abril",
+    "May": "Maio",
+    "June": "Junho",
+    "July": "Julho",
+    "August": "Agosto",
+    "September": "Setembro",
+    "October": "Outubro",
+    "November": "Novembro",
+    "December": "Dezembro"
+  },
+  "from": "a partir de",
+  "touchModePopup": {
+    "title": "Uma tela sensível ao toque foi detectada em seu dispositivo. Por favor, escolha o modo de interação com o módulo:",
+    "mouse": "Mouse",
+    "touch": "Tela sensível ao toque",
+    "changeMode": "Mudar modo para: {{mode}}"
+  },
+  "pdf_error": "Algo deu errado...",
+  "pdf_download": "Baixar",
+  "pdf_ready": "Seu PDF está pronto",
+  "pdf_preparing": "Preparando...",
+  "SuccessFormPopup": {
+    "title": "Obrigado — estamos nisso!",
+    "subtitle": {
+      "1": "Sua solicitação está em boas mãos.",
+      "2": "Garantiremos que seu próximo espaço seja perfeito."
+    },
+    "button": "Fechar mensagem",
+    "text": "Já começamos a preparar tudo o necessário para tornar sua jornada para um novo espaço tranquila e emocionante."
+  },
+  "asideMenu": {
+    "home": "Início",
+    "building_overview": "Plano mestre",
+    "availability": "Disponibilidade",
+    "tours": "Tours",
+    "video": "Vídeo",
+    "brochure": "Brochura",
+    "location": "Localização",
+    "contact": "Contato"
+  },
+  "infobox": {
+    "available": "Disponível"
+  },
+  "audioGuide": {
+    "play": "Reproduzir",
+    "repeat": "Repetir",
+    "turn_off": "Desligar"
+  },
+  "SmartoTours": {
+    "title": "Tour virtual",
+    "floor": "Andar",
+    "Go to": "Ir para",
+    "fullscreen": "Tela cheia",
+    "floor_show_or_hide": "Mostrar/Ocultar planta do andar",
+    "menu": "Menu",
+    "use_gyroscope": "Usar acelerômetro",
+    "toggle_accelerometer": "Ativar/desativar acelerômetro",
+    "disable_gyroscope": "Desativar acelerômetro",
+    "use_camera": "Usar câmera",
+    "motion_view": "Visualização em movimento",
+    "use_phone_motion": "Mova seu telefone para explorar"
+  },
+  "Flyby": {
+    "mobile_scale_title_block": {
+      "title_1": "Bem-vindo ao The Spinhouse!",
+      "title_2": "Aproxime e gire!"
+    }
+  },
+  "Reservation": {
+    "reservationPopup": {
+      "Step": "Etapa",
+      "Success": "Sucesso",
+      "of": "de",
+      "descr": {
+        "1": " Fale sobre você",
+        "2": " Contrato de reserva",
+        "3": " Pagamento do depósito em custódia",
+        "4": "Cuidaremos do restante."
+      }
+    }
+  },
+  "PaymentCalculator": {
+    "addons_title": "Adicionais e melhorias",
+    "incentives_title": "Incentivos do incorporador",
+    "closing_title": "Custos de fechamento estimados",
+    "closing_stamps": "Selos documentais",
+    "closing_insurance": "Seguro de título",
+    "closing_hoa": "Contribuição de capital HOA",
+    "closing_recording": "Taxas de registro",
+    "closing_total": "TOTAL DE CUSTOS DE FECHAMENTO",
+    "annual_title": "Custos anuais de propriedade",
+    "annual_taxes": "Impostos sobre propriedade",
+    "annual_hoa": "Taxas HOA",
+    "annual_insurance": "Seguro",
+    "annual_total": "CUSTO ANUAL TOTAL",
+    "monthly_non_mortgage": "MENSAL (SEM FINANCIAMENTO)",
+    "mortgage_title": "Calculadora de financiamento",
+    "mortgage_down": "Entrada",
+    "mortgage_interest": "Taxa de juros",
+    "mortgage_term": "Prazo do empréstimo",
+    "mortgage_loan": "Valor do empréstimo",
+    "mortgage_pi": "Principal e juros",
+    "mortgage_total": "PAGAMENTO MENSAL TOTAL",
+    "timeline_title": "Cronograma de compra e calendário de pagamentos",
+    "timeline_reserve": "Reservar unidade",
+    "timeline_reserve_desc": "Envie um depósito reembolsável para reservar sua unidade",
+    "timeline_contract": "Contrato e verificação de identidade",
+    "timeline_contract_desc": "Assine via DocuSign com verificação de ID<br>{{percent}}% no momento do contrato",
+    "timeline_groundbreaking": "Início das obras",
+    "timeline_groundbreaking_desc": "{{percent}}% no início das obras",
+    "timeline_topoff": "Coroamento da estrutura",
+    "timeline_topoff_desc": "{{percent}}% no coroamento da estrutura",
+    "timeline_closing": "Fechamento",
+    "timeline_closing_desc": "Vistoria final, empresa de títulos, entrega das chaves<br>{{percent}}% saldo no fechamento",
+    "timeline_total": "PREÇO TOTAL DE COMPRA",
+    "summary_title": "PREÇO TOTAL DE COMPRA",
+    "summary_base": "Preço base",
+    "summary_monthly": "Pagamento mensal",
+    "summary_with": "com",
+    "summary_down": "entrada",
+    "summary_reserve": "Depósito de reserva",
+    "summary_reserve_desc": "Totalmente reembolsável. Aplicado ao preço de compra.",
+    "summary_btn": "Reservar esta unidade",
+    "summary_contact": "Tem dúvidas?",
+    "Settings": {
+      "parking": "Vaga de estacionamento",
+      "parking_desc": "Garagem coberta",
+      "storage": "Unidade de armazenamento",
+      "storage_desc": "Espaço de armazenamento privado",
+      "smartHome": "Pacote de casa inteligente",
+      "smartHome_desc": "Sistema de automação residencial",
+      "earlyBuyer": "Desconto para compradores antecipados",
+      "earlyBuyer_desc": "2% do preço da unidade aplicado",
+      "foreignBuyer": "Crédito para compradores estrangeiros",
+      "foreignBuyer_desc": "0,5% de crédito aplicado"
+    }
+  },
+  "Amenities": {
+    "title": "COMODIDADES",
+    "subtitle": "Espaços compartilhados projetados para conforto, relaxamento e vida cotidiana.",
+    "see_all_photos": "Ver todas as {{count}} fotos",
+    "learn_more": "SAIBA MAIS"
+  }
+}

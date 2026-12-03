@@ -1,0 +1,425 @@
+{
+  "luxberry": {
+    "source_url": "https://forum-capital.ua/proekti/zhk-luxberry-lake-forest/",
+    "gallery_count": 20,
+    "progress_count": 16,
+    "dropped_as_shared_or_icon": [
+      "https://forum-capital.ua/wp-content/uploads/2023/11/m1-1.webp",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/m2-2.webp",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/m3-1.webp",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/photo_2023-11-27_17-48-09.webp",
+      "https://forum-capital.ua/wp-content/uploads/2023/12/cam7-scaled.jpg",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/photo_2024-04-18_13-44-01-1-1.webp",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-plan-kvartiry-studii-100.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-krytaya-stoyanka-80.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-portfel-80.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-doma-64.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-czentr-goroda-80-1.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-lestnicza-80.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-garazh-80.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-pole-80.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-ofis-80.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/10.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/131.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/78.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/59-62.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-magazin-100.png",
+      "https://forum-capital.ua/wp-content/plugins/elementor/assets/images/placeholder.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/12/img_3902.webp",
+      "https://forum-capital.ua/wp-content/uploads/2023/12/img_3900.webp",
+      "https://forum-capital.ua/wp-content/uploads/2023/12/img_6048.webp",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/cropped-512-f-b-32x32.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/cropped-512-f-b-192x192.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/cropped-512-f-b-180x180.png"
+    ],
+    "coordinate_candidates": [
+      {
+        "lat": 50.2464806,
+        "lng": 30.6332024,
+        "address_hint": "50.2464806,30.6357773"
+      }
+    ],
+    "coords_verified": true,
+    "youtube_ids_found": [
+      "OwIymFq0Egw"
+    ],
+    "youtube_ids_inside_progress_section_ignored": [
+      "r05h2Rn542I"
+    ],
+    "price_table_raw": [
+      {
+        "type": "1 - спальні",
+        "area_from": "від 52.5 м²",
+        "price_from": "від 3 066 262 грн."
+      },
+      {
+        "type": "2 - спальні",
+        "area_from": "від 77.7 м²",
+        "price_from": "від 4 354 052 грн."
+      },
+      {
+        "type": "3 - спальні",
+        "area_from": "від 81.8 м²",
+        "price_from": "від 4 777 494 грн."
+      },
+      {
+        "type": "4 - спальні",
+        "area_from": "від 126.5 м²",
+        "price_from": "від 6 429 683 грн."
+      },
+      {
+        "type": "Сітіхауси",
+        "area_from": "від 152.9 м²",
+        "price_from": "від 7 481 855 грн."
+      },
+      {
+        "type": "Паркінги",
+        "area_from": "від 12.92 м²",
+        "price_from": "від 562 020 грн."
+      },
+      {
+        "type": "Комерційні приміщення",
+        "area_from": "від 39.30 м²",
+        "price_from": "від 2 658 645 грн."
+      },
+      {
+        "type": "Комори",
+        "area_from": "від 3.67 м²",
+        "price_from": "від 109 566 грн."
+      }
+    ],
+    "price_from_per_m2_hint": 29854,
+    "needs_manual": [
+      "price_from",
+      "stage",
+      "website_url"
+    ],
+    "notes": []
+  },
+  "kakhovska": {
+    "source_url": "https://forum-capital.ua/proekti/zhk-kahovskaya/",
+    "gallery_count": 6,
+    "progress_count": 23,
+    "dropped_as_shared_or_icon": [
+      "https://forum-capital.ua/wp-content/uploads/2023/11/m1-1.webp",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/m2-2.webp",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/m3-1.webp",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/photo_2023-11-27_17-48-09.webp",
+      "https://forum-capital.ua/wp-content/uploads/2023/12/cam7-scaled.jpg",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/photo_2024-04-18_13-44-01-1-1.webp",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-plan-kvartiry-studii-100.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/2my.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-portfel-80.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-doma-64.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-czentr-goroda-80-1.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-lestnicza-80.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-krytaya-stoyanka-80.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-pole-80.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-ofis-80.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-bezopasnaya-zona-dlya-detej-64.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-studentы-64.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-polnaya-korzyna-64.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-restoran-64-1.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-spa-maska-64.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-parykmaherskaya-64.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-volanchyk-64.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-detskyj-mobyl-64.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-joga-64.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-hleb-y-skalka-64.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-bank-64.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-apteka-64.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/4.webp",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/1.webp",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/cropped-512-f-b-32x32.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/cropped-512-f-b-192x192.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/cropped-512-f-b-180x180.png"
+    ],
+    "coordinate_candidates": [
+      {
+        "lat": 50.4629625,
+        "lng": 30.5886456,
+        "address_hint": "ул.+Каховская,+60,+Киев,+02000"
+      }
+    ],
+    "coords_verified": true,
+    "youtube_ids_found": [
+      "BGJQrSjACUA"
+    ],
+    "youtube_ids_inside_progress_section_ignored": [],
+    "price_table_raw": [
+      {
+        "type": "1-кімнатні",
+        "area_from": "від 30.50 до 44 м²",
+        "price_from": "від 2 512 500 грн."
+      },
+      {
+        "type": "2-кімнатні",
+        "area_from": "від 62 м²",
+        "price_from": "від 4 200 000 грн."
+      },
+      {
+        "type": "Комерційні приміщення",
+        "area_from": "від 69.30 м²",
+        "price_from": "від 5 725 125 грн."
+      },
+      {
+        "type": "Комори",
+        "area_from": "від 6.30 м²",
+        "price_from": "від 177 187 грн."
+      }
+    ],
+    "price_from_per_m2_hint": 28125,
+    "needs_manual": [
+      "price_from",
+      "stage",
+      "website_url"
+    ],
+    "notes": []
+  },
+  "willbe": {
+    "source_url": "https://forum-capital.ua/proekti/zhk-willbe/",
+    "gallery_count": 13,
+    "progress_count": 0,
+    "dropped_as_shared_or_icon": [
+      "https://forum-capital.ua/wp-content/uploads/2023/11/m1-1.webp",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/m2-2.webp",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/m3-1.webp",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/photo_2023-11-27_17-48-09.webp",
+      "https://forum-capital.ua/wp-content/uploads/2023/12/cam7-scaled.jpg",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/photo_2024-04-18_13-44-01-1-1.webp",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/q7.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/q4.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/q9.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/q2.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/q1.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/q5.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/store.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/q8.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/q6.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/1.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/2.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/3.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/4.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/5.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/6.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/7.png",
+      "https://forum-capital.ua/wp-content/plugins/elementor/assets/images/placeholder.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/12/img_3902.webp",
+      "https://forum-capital.ua/wp-content/uploads/2023/12/img_3900.webp",
+      "https://forum-capital.ua/wp-content/uploads/2023/12/img_6048.webp",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/cropped-512-f-b-32x32.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/cropped-512-f-b-192x192.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/cropped-512-f-b-180x180.png"
+    ],
+    "coordinate_candidates": [
+      {
+        "lat": 50.246234,
+        "lng": 30.629848,
+        "address_hint": "Відділ+продажу+ЖК+Willbe+Green+Residence"
+      },
+      {
+        "lat": 50.2362778,
+        "lng": 30.6426389,
+        "address_hint": "50%C2%B014&#039;10.6%22N+30%C2%B038&#039;33.5%22E"
+      },
+      {
+        "lat": 50.2461379,
+        "lng": 30.6302847,
+        "address_hint": null
+      }
+    ],
+    "coords_verified": false,
+    "youtube_ids_found": [
+      "BK5mid0m8l8"
+    ],
+    "youtube_ids_inside_progress_section_ignored": [
+      "trOdULVDWZ0"
+    ],
+    "price_table_raw": [
+      {
+        "type": "1 - спальні",
+        "area_from": "від 34.66 м²",
+        "price_from": "від 1 490 380 грн."
+      },
+      {
+        "type": "2 - спальні",
+        "area_from": "від 67.51 м²",
+        "price_from": "від 2 902 930 грн."
+      },
+      {
+        "type": "3 - спальні",
+        "area_from": "від 93.50 м²",
+        "price_from": "від 4 020 500 грн."
+      },
+      {
+        "type": "Паркiнги",
+        "area_from": "від 7.04 м²",
+        "price_from": "від 366 080 грн."
+      },
+      {
+        "type": "Комерційні приміщення",
+        "area_from": "від 23.88 м²",
+        "price_from": "від 1 432 800 грн."
+      },
+      {
+        "type": "Комори",
+        "area_from": "від 1,58 м²",
+        "price_from": "від 41 080 грн."
+      }
+    ],
+    "price_from_per_m2_hint": 26000,
+    "needs_manual": [
+      "price_from",
+      "stage",
+      "website_url"
+    ],
+    "notes": [
+      "Прогрес-фото на сайті іменовані wllbe-1..7.webp без дат у назві — записи ConstructionProgressEntry для Willbe НЕ створені (немає entry_date, а це обов’язкове поле). Фото лежать у галереї.",
+      "Координати неоднозначні — 3 кандидати, жоден явно не підтверджений адресою проєкту (вул. Шевченка, ділянка №3)."
+    ]
+  },
+  "underhills": {
+    "source_url": "https://forum-capital.ua/proekti/zhk-underhills/",
+    "gallery_count": 16,
+    "progress_count": 0,
+    "dropped_as_shared_or_icon": [
+      "https://forum-capital.ua/wp-content/uploads/2023/11/m1-1.webp",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/m2-2.webp",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/m3-1.webp",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/photo_2023-11-27_17-48-09.webp",
+      "https://forum-capital.ua/wp-content/uploads/2023/12/cam7-scaled.jpg",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/photo_2024-04-18_13-44-01-1-1.webp",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/q7.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/q4.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/q9.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/q2.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/q1.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/q5.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/12/icons8-zhyloj-rajon-100.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/q6.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/store.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/12/icons8-parkovochnыj-talon-100.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/12/icons8-parkovka-valet-100.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/12/icons8-dety-100.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/12/icons8-klass-100.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/12/icons8-shoppyng-v-ynternet-magazyne-100.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/q8.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/12/icons8-batut-100.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/12/icons8-ozero-100.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/12/icons8-most-100.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/12/icons8-kotelnaya-100.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/12/icons8-vodyanaya-bashnya-100.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/12/icons8-podstanczyya-100.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/12/icons8-ochystka-shuma-100.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/12/icons8-restoran-64.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/12/icons8-hodba-64.png",
+      "https://forum-capital.ua/wp-content/plugins/elementor/assets/images/placeholder.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/cropped-512-f-b-32x32.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/cropped-512-f-b-192x192.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/cropped-512-f-b-180x180.png"
+    ],
+    "coordinate_candidates": [
+      {
+        "lat": 50.245861,
+        "lng": 30.54825,
+        "address_hint": "50°14&#039;45.1N+30°32&#039;53.7E"
+      },
+      {
+        "lat": 50.2451246,
+        "lng": 30.540983,
+        "address_hint": "50.2458611,30.54825"
+      }
+    ],
+    "coords_verified": false,
+    "youtube_ids_found": [
+      "lx0vVtA_yNE"
+    ],
+    "youtube_ids_inside_progress_section_ignored": [],
+    "price_table_raw": [],
+    "price_from_per_m2_hint": null,
+    "needs_manual": [
+      "price_from",
+      "stage",
+      "website_url"
+    ],
+    "notes": [
+      "На сторінці немає секції \"Хід будівництва\" — проєкт ще не розпочатий (стадія \"в проєкті\"), прогрес-записи не створювались.",
+      "Координати неоднозначні — 2 кандидати дуже близькі (~100м), обрано перший (з DMS-підказки), варто звірити."
+    ]
+  },
+  "shumskoho": {
+    "source_url": "https://forum-capital.ua/proekti/zhk-yu-shumskogo/",
+    "gallery_count": 9,
+    "progress_count": 0,
+    "dropped_as_shared_or_icon": [
+      "https://forum-capital.ua/wp-content/uploads/2023/11/m1-1.webp",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/m2-2.webp",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/m3-1.webp",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/photo_2023-11-27_17-48-09.webp",
+      "https://forum-capital.ua/wp-content/uploads/2023/12/cam7-scaled.jpg",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/photo_2024-04-18_13-44-01-1-1.webp",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/2my.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-portfel-80.png",
+      "https://forum-capital.ua/wp-content/uploads/2024/05/icons8-doma-64.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-lestnicza-80.png",
+      "https://forum-capital.ua/wp-content/uploads/2024/05/icons8-plan-kvartiry-studii-100.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-krytaya-stoyanka-80.png",
+      "https://forum-capital.ua/wp-content/uploads/2024/05/icons8-parkovka-valet-100.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-ofis-80.png",
+      "https://forum-capital.ua/wp-content/uploads/2024/05/icons8-bezopasnaya-zona-dlya-detej-64.png",
+      "https://forum-capital.ua/wp-content/uploads/2024/05/icons8-ozero-100.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-polnaya-korzyna-64.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-spa-maska-64.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-parykmaherskaya-64.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-detskyj-mobyl-64.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-joga-64.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-hleb-y-skalka-64.png",
+      "https://forum-capital.ua/wp-content/uploads/2024/05/icons8-most-64.png",
+      "https://forum-capital.ua/wp-content/uploads/2024/05/icons8-park-64.png",
+      "https://forum-capital.ua/wp-content/uploads/2024/05/icons8-klass-100.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-restoran-64-1.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-bank-64.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/icons8-apteka-64.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/cropped-512-f-b-32x32.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/cropped-512-f-b-192x192.png",
+      "https://forum-capital.ua/wp-content/uploads/2023/11/cropped-512-f-b-180x180.png"
+    ],
+    "coordinate_candidates": [
+      {
+        "lat": 50.4629625,
+        "lng": 30.5886456,
+        "address_hint": "ул.+Каховская,+60,+Киев,+02000"
+      },
+      {
+        "lat": 50.4260324,
+        "lng": 30.6039353,
+        "address_hint": "ул.+Юрия+Шумского,+1а,+Киев,+Украина,+02000"
+      }
+    ],
+    "coords_verified": false,
+    "youtube_ids_found": [],
+    "youtube_ids_inside_progress_section_ignored": [],
+    "price_table_raw": [
+      {
+        "type": "Офісні приміщення",
+        "area_from": "від 275.50 м²",
+        "price_from": "Вартість від 10 600 000 до 17 500 000 грн."
+      },
+      {
+        "type": "Паркінг",
+        "area_from": "від 10 до 14 м²",
+        "price_from": "Вартість від 360 000 до 504 000 грн."
+      }
+    ],
+    "price_from_per_m2_hint": null,
+    "needs_manual": [
+      "price_from",
+      "stage",
+      "website_url"
+    ],
+    "notes": [
+      "На сторінці немає секції \"Хід будівництва\" — проєкт вже побудований, прогрес-записи не створювались.",
+      "Координати виправлено автоматично через збіг номера будинку (1-а) з підказкою адреси — high confidence, але varto звірити один раз вручну."
+    ]
+  }
+}

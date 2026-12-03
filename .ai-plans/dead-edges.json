@@ -1,0 +1,612 @@
+[
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\slider\\sliderModel.js",
+    "target": "resources\\s3d\\s3d\\scripts\\modules\\errors\\index.js",
+    "specifier": "../errors",
+    "bindings": [
+      "AppNetworkError"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\slider\\sliderView.js",
+    "target": "resources\\s3d\\s3d\\scripts\\modules\\templates\\$projectLogo.js",
+    "specifier": "../templates/$projectLogo",
+    "bindings": [
+      "$projectLogo"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d2\\scripts\\templates\\flyby\\tooltips\\SvgFlybyTooltip.js",
+    "target": "resources\\s3d\\s3d\\scripts\\modules\\templates\\$projectLogo.js",
+    "specifier": "../../../../../s3d/scripts/modules/templates/$projectLogo",
+    "bindings": [
+      "$projectLogo"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d2\\scripts\\templates\\flyby\\tooltips\\SvgFlybyTooltip.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\templates\\spriteIcon.js",
+    "specifier": "../../spriteIcon",
+    "bindings": [
+      "s3d2spriteIcon"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d2\\scripts\\templates\\flyby\\tooltips\\MobileSvgFlybyTooltip.js",
+    "target": "resources\\s3d\\s3d\\scripts\\modules\\templates\\$projectLogo.js",
+    "specifier": "../../../../../s3d/scripts/modules/templates/$projectLogo",
+    "bindings": [
+      "$projectLogo"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d2\\scripts\\templates\\flyby\\tooltips\\MobileSvgFlybyTooltip.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\templates\\spriteIcon.js",
+    "specifier": "../../spriteIcon",
+    "bindings": [
+      "s3d2spriteIcon"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\slider\\sliderController.js",
+    "target": "resources\\s3d\\s3d\\scripts\\modules\\checkDevice.js",
+    "specifier": "../checkDevice",
+    "bindings": [
+      "isDevice"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\templates\\card\\card.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\templates\\common\\ButtonWithoutIcon.js",
+    "specifier": "../../../../../s3d2/scripts/templates/common/ButtonWithoutIcon",
+    "bindings": [
+      "ButtonWithoutIcon"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\flat.js",
+    "target": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\$flatInfo.js",
+    "specifier": "./$flatInfo",
+    "bindings": [
+      "createFlatInfo"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\flat.js",
+    "target": "resources\\s3d\\s3d\\scripts\\modules\\templates\\$addToFavourite.js",
+    "specifier": "../$addToFavourite",
+    "bindings": [
+      "$addToFavourite"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\flat.js",
+    "target": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\$goToFloor.js",
+    "specifier": "./$goToFloor",
+    "bindings": [
+      "$goToFloor"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\flat.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\templates\\common\\ButtonWithoutIcon.js",
+    "specifier": "../../../../../s3d2/scripts/templates/common/ButtonWithoutIcon",
+    "bindings": [
+      "ButtonWithoutIcon"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\flat.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\templates\\spriteIcon.js",
+    "specifier": "../../../../../s3d2/scripts/templates/spriteIcon",
+    "bindings": [
+      "s3d2spriteIcon"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\flat.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\templates\\common\\IconButton.js",
+    "specifier": "../../../../../s3d2/scripts/templates/common/IconButton",
+    "bindings": [
+      "IconButton"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\flat.js",
+    "target": "resources\\s3d\\s3d\\scripts\\modules\\templates\\controller\\$highlightSvgElements.js",
+    "specifier": "../controller/$highlightSvgElements",
+    "bindings": [
+      "$highlightSvgElements"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\flat.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\helpers\\helpers_s3d2.js",
+    "specifier": "../../../../../s3d2/scripts/helpers/helpers_s3d2",
+    "bindings": [
+      "numberWithCommas",
+      "showOn"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\flat.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\templates\\flat\\FlatDocCard.js",
+    "specifier": "../../../../../s3d2/scripts/templates/flat/FlatDocCard",
+    "bindings": [
+      "FlatDocCard"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\flat.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\templates\\flat\\FlatFinancialTermsCard.js",
+    "specifier": "../../../../../s3d2/scripts/templates/flat/FlatFinancialTermsCard",
+    "bindings": [
+      "FlatFinancialTermsCard"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\flat.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\templates\\common\\ButtonIconLeft.js",
+    "specifier": "../../../../../s3d2/scripts/templates/common/ButtonIconLeft",
+    "bindings": [
+      "ButtonIconLeft"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\flat.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\constants.js",
+    "specifier": "../../../../../s3d2/scripts/constants",
+    "bindings": [
+      "TOOLTIP_ATTRIBUTE"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\villa\\villaNavigation.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\templates\\common\\ButtonWithoutIcon.js",
+    "specifier": "../../../../../../s3d2/scripts/templates/common/ButtonWithoutIcon",
+    "bindings": [
+      "ButtonWithoutIcon"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\villa\\villaNavigation.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\templates\\common\\MenuMobileButton.js",
+    "specifier": "../../../../../../s3d2/scripts/templates/common/MenuMobileButton",
+    "bindings": [
+      "MenuMobileButton"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\flat.js",
+    "target": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\flat\\floor\\flatFloor.js",
+    "specifier": "./flat/floor/flatFloor",
+    "bindings": [
+      "s3dFlatFloor"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\form\\form\\formViewApartmentPage.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\templates\\common\\ButtonWithoutIcon.js",
+    "specifier": "../../../../../s3d2/scripts/templates/common/ButtonWithoutIcon.js",
+    "bindings": [
+      "ButtonWithoutIcon"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\form\\form\\formViewApartmentPage.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\templates\\common\\ButtonIconLeft.js",
+    "specifier": "../../../../../s3d2/scripts/templates/common/ButtonIconLeft.js",
+    "bindings": [
+      "ButtonIconLeft"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\form\\form\\formViewApartmentPage.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\templates\\spriteIcon.js",
+    "specifier": "../../../../../s3d2/scripts/templates/spriteIcon.js",
+    "bindings": [
+      "s3d2spriteIcon"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\form\\SuccessFormPopup.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\templates\\common\\BigButton.js",
+    "specifier": "../../../../s3d2/scripts/templates/common/BigButton.js",
+    "bindings": [
+      "BigButton"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\flat.js",
+    "target": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\villa\\gallery\\villaGalleryMarkup.js",
+    "specifier": "./villa/gallery/villaGalleryMarkup",
+    "bindings": [
+      "VillaGalleryScreen"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\villa\\virtualTour\\virtualTour.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\helpers\\helpers_s3d2.js",
+    "specifier": "../../../../../../../s3d2/scripts/helpers/helpers_s3d2",
+    "bindings": [
+      "isTouchDevice"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\flat.js",
+    "target": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\villa\\faq\\villaFaqList.js",
+    "specifier": "./villa/faq/villaFaqList",
+    "bindings": [
+      "renderFaqList"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\flat.js",
+    "target": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\flat\\floorPlan\\floorPlan.js",
+    "specifier": "../flatPage/flat/floorPlan/floorPlan",
+    "bindings": [
+      "s3dFloorPlan"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\flat.js",
+    "target": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\villa\\animation\\heroPinAnimation.js",
+    "specifier": "./villa/animation/heroPinAnimation",
+    "bindings": [
+      "initAnimations"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\flat\\s3dDashboard.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\templates\\spriteIcon.js",
+    "specifier": "../../../../../../s3d2/scripts/templates/spriteIcon",
+    "bindings": [
+      "s3d2spriteIcon"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\$s3d2GoToFloor.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\templates\\common\\ButtonWithoutIcon.js",
+    "specifier": "../../../../../s3d2/scripts/templates/common/ButtonWithoutIcon",
+    "bindings": [
+      "ButtonWithoutIcon"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\$s3d2GoToFloor.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\templates\\common\\IconButton.js",
+    "specifier": "../../../../../s3d2/scripts/templates/common/IconButton",
+    "bindings": [
+      "IconButton"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\flat.js",
+    "target": "resources\\s3d\\s3d\\scripts\\modules\\flat\\mapBox\\mapInit.js",
+    "specifier": "../../flat/mapBox/mapInit",
+    "bindings": [
+      "initLazyMap"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\templates\\floorSvg.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\templates\\floor\\SvgFloorPolygonTooltip.js",
+    "specifier": "../../../../s3d2/scripts/templates/floor/SvgFloorPolygonTooltip",
+    "bindings": [
+      "SvgFloorPolygonTooltip"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\flat\\flatModel.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\features\\html-zoom.js",
+    "specifier": "../../../../s3d2/scripts/features/html-zoom",
+    "bindings": [
+      "htmlZoom"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\villa\\floor\\villaFloorPlanings.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\templates\\common\\ButtonIconLeft.js",
+    "specifier": "../../../../../../../s3d2/scripts/templates/common/ButtonIconLeft",
+    "bindings": [
+      "ButtonIconLeft"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\villa\\villa.js",
+    "target": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\villa\\contactUs\\villaContactUs.js",
+    "specifier": "./contactUs/villaContactUs",
+    "bindings": [
+      "s3dVillaContact"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\villa\\villa.js",
+    "target": "resources\\s3d\\s3d\\scripts\\modules\\form\\form\\formViewApartmentPage.js",
+    "specifier": "../../../../../../s3d/scripts/modules/form/form/formViewApartmentPage",
+    "bindings": [
+      "FormViewPage"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\villa\\villa.js",
+    "target": "resources\\s3d\\s3d\\scripts\\modules\\templates\\flatPage\\villa\\animation\\heroPinAnimation.js",
+    "specifier": "./animation/heroPinAnimation",
+    "bindings": [
+      "heroPinAnimation"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\flat\\installmentCalculator\\installmentCalculator.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\templates\\spriteIcon.js",
+    "specifier": "../../../../../s3d2/scripts/templates/spriteIcon",
+    "bindings": [
+      "s3d2spriteIcon"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\flat\\installmentCalculator\\installmentCalculator.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\templates\\common\\inputs\\Textarea.js",
+    "specifier": "../../../../../s3d2/scripts/templates/common/inputs/Textarea",
+    "bindings": [
+      "Textarea"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\flat\\installmentCalculator\\installmentCalculator.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\templates\\common\\ButtonWithoutIcon.js",
+    "specifier": "../../../../../s3d2/scripts/templates/common/ButtonWithoutIcon",
+    "bindings": [
+      "ButtonWithoutIcon"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\flat\\flatModel.js",
+    "target": "resources\\s3d\\s3d\\scripts\\modules\\popup\\Popup_SmartoToursV3.js",
+    "specifier": "../popup/Popup_SmartoToursV3",
+    "bindings": [
+      "panoramaFunction"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\floor\\floorModel.js",
+    "target": "resources\\s3d\\s3d\\scripts\\modules\\templates\\floorPage\\floor.js",
+    "specifier": "../templates/floorPage/floor",
+    "bindings": [
+      "createFloor"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\intro\\introModel.js",
+    "target": "resources\\s3d\\s3d\\scripts\\modules\\intro\\template\\introPage.jsx",
+    "specifier": "./template/introPage.jsx",
+    "bindings": [
+      "IntroPage"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\intro\\components_v3\\IntroPage_v3.jsx",
+    "target": "resources\\s3d\\s3d\\scripts\\modules\\intro\\components_v3\\NavBar.jsx",
+    "specifier": "./NavBar",
+    "bindings": [
+      "NavBar"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\helper.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\templates\\spriteIcon.js",
+    "specifier": "../../../s3d2/scripts/templates/spriteIcon",
+    "bindings": [
+      "s3d2spriteIcon"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\favourites\\favouritesModel.js",
+    "target": "resources\\s3d\\s3d\\scripts\\modules\\templates\\card\\card.js",
+    "specifier": "../templates/card/card",
+    "bindings": [
+      "Card"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\favourites\\favouritesView.js",
+    "target": "resources\\s3d\\s3d\\scripts\\modules\\templates\\favourites.js",
+    "specifier": "../templates/favourites",
+    "bindings": [
+      "emptyFavouritesTitle",
+      "favouriteTitle"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\app\\app.model.js",
+    "target": "resources\\s3d\\s3d\\scripts\\modules\\errorPopup.js",
+    "specifier": "../errorPopup",
+    "bindings": [
+      "ErrorPopup"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\form\\form\\formView.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\templates\\common\\ButtonWithoutIcon.js",
+    "specifier": "../../../../../s3d2/scripts/templates/common/ButtonWithoutIcon.js",
+    "bindings": [
+      "ButtonWithoutIcon"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\popup\\PopupView.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\templates\\common\\IconButton.js",
+    "specifier": "../../../../s3d2/scripts/templates/common/IconButton",
+    "bindings": [
+      "IconButton"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\app\\app.model.js",
+    "target": "resources\\s3d\\s3d\\scripts\\features\\share.js",
+    "specifier": "../../features/share",
+    "bindings": [
+      "share"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\templates\\$touchModePopup.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\templates\\spriteIcon.js",
+    "specifier": "../../../../s3d2/scripts/templates/spriteIcon",
+    "bindings": [
+      "s3d2spriteIcon"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\app\\app.view.js",
+    "target": "resources\\s3d\\s3d\\scripts\\modules\\popup\\PopupView.js",
+    "specifier": "../popup/PopupView",
+    "bindings": [
+      "Popup"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\templates\\controller\\$menu-buttons.js",
+    "target": "resources\\s3d\\s3d\\scripts\\modules\\templates\\controller\\$s3dFlybySideChooser.js",
+    "specifier": "./$s3dFlybySideChooser",
+    "bindings": [
+      "$s3dFlybySideChooser"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\modules\\templates\\controller\\$menu-buttons.js",
+    "target": "resources\\s3d\\s3d\\scripts\\modules\\templates\\controller\\$highlightSvgElements.js",
+    "specifier": "./$highlightSvgElements",
+    "bindings": [
+      "$highlightSvgElements"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\index-app.js",
+    "target": "resources\\s3d\\s3d\\scripts\\modules\\templates\\controller\\$theme.js",
+    "specifier": "./modules/templates/controller/$theme",
+    "bindings": [
+      "themeFactory"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\index-app.js",
+    "target": "resources\\s3d\\s3d\\scripts\\modules\\templates\\header\\header.js",
+    "specifier": "./modules/templates/header/header",
+    "bindings": [
+      "header"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d2\\scripts\\templates\\header\\header_2.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\getConfig.js",
+    "specifier": "../../getConfig",
+    "bindings": [
+      "getConfig"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d2\\scripts\\templates\\header\\header_2.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\templates\\header\\navBar.js",
+    "specifier": "./navBar",
+    "bindings": [
+      "navBar"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d2\\scripts\\templates\\header\\s3d2_navBar.js",
+    "target": "resources\\s3d\\s3d\\scripts\\features\\hideElementsOnPages.js",
+    "specifier": "../../../../s3d/scripts/features/hideElementsOnPages",
+    "bindings": [
+      "hideElementsAttribute"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d2\\scripts\\templates\\header\\s3d2_navBar.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\templates\\common\\Dropdown.js",
+    "specifier": "../common/Dropdown",
+    "bindings": [
+      "Dropdown"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d2\\scripts\\templates\\header\\s3d2_navBar.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\templates\\spriteIcon.js",
+    "specifier": "../spriteIcon",
+    "bindings": [
+      "s3d2spriteIcon"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d2\\scripts\\templates\\header\\header_2.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\templates\\common\\s3d2_ToggleButton.js",
+    "specifier": "../common/s3d2_ToggleButton",
+    "bindings": [
+      "$s3d2_ToggleButton"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d\\scripts\\index-app.js",
+    "target": "resources\\s3d\\s3d\\scripts\\modules\\templates\\header\\menu.js",
+    "specifier": "./modules/templates/header/menu",
+    "bindings": [
+      "menu"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d2\\scripts\\templates\\MobileNavigationMenu.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\templates\\common\\MobileAccordion.js",
+    "specifier": "./common/MobileAccordion",
+    "bindings": [
+      "MobileAccordion"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d2\\scripts\\templates\\FlybyController.js",
+    "target": "resources\\s3d\\s3d\\scripts\\modules\\templates\\controller\\$highlightSvgElements.js",
+    "specifier": "../../../s3d/scripts/modules/templates/controller/$highlightSvgElements",
+    "bindings": [
+      "$highlightSvgElements"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d2\\scripts\\templates\\FlybyController.js",
+    "target": "resources\\s3d\\s3d\\scripts\\modules\\templates\\controller\\$menu-buttons.js",
+    "specifier": "../../../s3d/scripts/modules/templates/controller/$menu-buttons",
+    "bindings": [
+      "$callbackFormCall"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d2\\scripts\\templates\\FlybyController.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\templates\\SpinNav.js",
+    "specifier": "./SpinNav",
+    "bindings": [
+      "SpinNav"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d2\\scripts\\templates\\FlybyController.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\templates\\common\\s3d2_IconButton.js",
+    "specifier": "./common/s3d2_IconButton",
+    "bindings": [
+      "s3d2_IconButton"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d2\\scripts\\templates\\FlybyController.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\helpers\\helpers_s3d2.js",
+    "specifier": "../helpers/helpers_s3d2",
+    "bindings": [
+      "showOn"
+    ]
+  },
+  {
+    "from": "resources\\s3d\\s3d2\\scripts\\templates\\FlybyController.js",
+    "target": "resources\\s3d\\s3d2\\scripts\\templates\\common\\s3d2_Dropdown.js",
+    "specifier": "./common/s3d2_Dropdown",
+    "bindings": [
+      "s3d2_Dropdown"
+    ]
+  }
+]

@@ -1,0 +1,50 @@
+# Залежності та артефакти збірки — ставляться всередині образу
+/vendor
+/node_modules
+/public/build
+/public/hot
+/public/storage
+
+# Скомпільовані кеші фреймворку (providers/services) — генеруються
+# всередині контейнера з його власного --no-dev vendor. Якщо копіювати
+# хостові файли, вони посилаються на dev-пакети (напр. nunomaduro/collision),
+# яких у контейнері немає -> "Class ... not found" при завантаженні.
+/bootstrap/cache/*.php
+
+# Локальне середовище / секрети
+.env
+.env.backup
+.env.production
+auth.json
+
+# VCS та IDE
+.git
+.gitattributes
+.gitignore
+/.idea
+/.vscode
+/.fleet
+/.history
+
+# Кеші тестів/інструментів
+/.phpunit.cache
+.phpunit.result.cache
+
+# Локальна SQLite-БД та storage-сміття (монтуються томами)
+/database/*.sqlite
+/storage/logs/*.log
+/storage/framework/cache/data/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+
+# Docker-файли самі по собі в образі не потрібні
+Dockerfile
+.dockerignore
+docker-compose*.yml
+
+# Кастомні локальні скрипти (див. .gitignore)
+_convert_lang_uk.php
+_list_tables.php
+_scan_broken_db.php
+npm-debug.log
+yarn-error.log

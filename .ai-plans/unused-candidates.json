@@ -1,0 +1,22 @@
+[
+  "resources/s3d/s3d2/scripts/api/api.js",
+  "resources/s3d/s3d2/scripts/features/flat/priceHistoryGraphic.js",
+  "resources/s3d/s3d2/scripts/templates/flat/FlatFinancialTermsCard.js",
+  "resources/s3d/s3d/scripts/libs/libs.js",
+  "resources/s3d/s3d/scripts/libs/payload/Payload.js",
+  "resources/s3d/s3d/scripts/modules/infoBox-hover-active.js",
+  "resources/s3d/s3d/scripts/modules/intro/MusicPlayer/MusicPlayer.js",
+  "resources/s3d/s3d/scripts/modules/intro/components_v3/NavBar.jsx",
+  "resources/s3d/s3d/scripts/modules/templates/filter/.js",
+  "resources/s3d/s3d/scripts/modules/templates/filter/.js",
+  "resources/s3d/s3d/scripts/modules/templates/flatPage/.js",
+  "resources/s3d/s3d/scripts/modules/templates/flatPage/.js",
+  "resources/s3d/s3d/scripts/modules/templates/flatPage/flat/floorPlan/floorPlan.js",
+  "resources/s3d/s3d/scripts/modules/templates/flatPage/flat/floor/flatFllorDetails.js",
+  "resources/s3d/s3d/scripts/modules/templates/flatPage/flat/floor/flatFloor.js",
+  "resources/s3d/s3d/scripts/modules/templates/floorPage/.js",
+  "resources/s3d/s3d/scripts/modules/templates/floorPage/.js",
+  "resources/s3d/s3d/scripts/modules/templates/floorPage/floor.js",
+  "resources/s3d/s3d/scripts/modules/templates/header/-menu-icon.js",
+  "resources/s3d/s3d/scripts/modules/templates/header/header.js"
+]
